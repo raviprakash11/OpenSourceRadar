@@ -1,38 +1,38 @@
 # OpenSourceRadar report
 
-Generated: 2026-11-28T15:27:05.017762+00:00
-Unique issues discovered: 225
+Generated: 2026-11-28T23:38:34.822321+00:00
+Unique issues discovered: 218
 Repositories checked for funding metadata: 12
 
-## [Test on XFCE, Cinnamon, COSMIC or Sway and report what doctor says](https://github.com/ajithakdev/claude-desktop-rpm/issues/15)
-- **Repository:** [ajithakdev/claude-desktop-rpm](https://github.com/ajithakdev/claude-desktop-rpm)
-- **Score:** 100/100
-- **Updated:** 2026-11-26T19:39:39Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 8
-- **Stars:** 68
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** ko_fi: ajithakdev; custom: ["https://github.com/ajithakdev/claude-desktop-rpm#support"]
-
-## [[good first issue, hacktoberfest] 🎴 Add new Dialect Entry 864 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/34800)
+## [[good first issue, hacktoberfest] 🀄 Add new Grammar Point 773 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/34811)
 - **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
 - **Score:** 99/100
-- **Updated:** 2026-11-28T15:10:56Z
+- **Updated:** 2026-11-28T23:01:26Z
 - **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
 - **Comments:** 1
-- **Stars:** 3927
+- **Stars:** 3926
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
 - **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
 
-## [Tests: `generateExample` output must validate against its own schema — round-trip suite across all types and options](https://github.com/abhi478jeetur-rgb/env-saaf/issues/476)
-- **Repository:** [abhi478jeetur-rgb/env-saaf](https://github.com/abhi478jeetur-rgb/env-saaf)
+## [New scraper: `coloag` (Colorado Attorney General opinions)](https://github.com/freelawproject/juriscraper/issues/2404)
+- **Repository:** [freelawproject/juriscraper](https://github.com/freelawproject/juriscraper)
 - **Score:** 99/100
-- **Updated:** 2026-11-28T14:31:19Z
-- **Labels:** enhancement, help wanted, good first issue
+- **Updated:** 2026-11-28T19:08:31Z
+- **Labels:** help wanted, new scraper, colorado, good first issue
 - **Comments:** 1
-- **Stars:** 2
+- **Stars:** 667
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: abhi478jeetur-rgb
+- **Funding signals:** github: freelawproject; custom: https://www.courtlistener.com/donate/?referrer=github-juriscraper
+
+## [Design a mission detail page prototype](https://github.com/gsel001/one-meal-forward/issues/18)
+- **Repository:** [gsel001/one-meal-forward](https://github.com/gsel001/one-meal-forward)
+- **Score:** 95/100
+- **Updated:** 2026-11-28T21:49:06Z
+- **Labels:** help wanted, good first issue, design
+- **Comments:** 4
+- **Stars:** 7
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
 
 ## [[Feature][Connector] Add connectors for these datasources](https://github.com/apache/seatunnel/issues/10443)
 - **Repository:** [apache/seatunnel](https://github.com/apache/seatunnel)
@@ -44,13 +44,53 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Epic] 桌宠：桌面显示、直播、一张图拆成 Live2D（新人欢迎认领）](https://github.com/zuiho-kai/bothouse/issues/2305)
-- **Repository:** [zuiho-kai/bothouse](https://github.com/zuiho-kai/bothouse)
+## [fix(rules): handle unpriced tokens when minUsd threshold is active](https://github.com/oscarbol09/solwatch/issues/29)
+- **Repository:** [oscarbol09/solwatch](https://github.com/oscarbol09/solwatch)
+- **Score:** 94/100
+- **Updated:** 2026-11-28T23:18:19Z
+- **Labels:** bug, help wanted, good first issue
+- **Comments:** 1
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [oscarbol09]; ko_fi: oscarmb09
+
+## [Choose an angle for each point by point rules, not tracks](https://github.com/voantony/OpenCourtVision/issues/87)
+- **Repository:** [voantony/OpenCourtVision](https://github.com/voantony/OpenCourtVision)
 - **Score:** 91/100
-- **Updated:** 2026-11-28T15:08:28Z
-- **Labels:** kind/feature, help wanted, good first issue
-- **Comments:** 2
-- **Stars:** 314
+- **Updated:** 2026-11-28T23:20:17Z
+- **Labels:** help wanted, good first issue, multi-angle
+- **Comments:** 1
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Reject a padel-only stroke on a tennis label](https://github.com/voantony/OpenCourtVision/issues/67)
+- **Repository:** [voantony/OpenCourtVision](https://github.com/voantony/OpenCourtVision)
+- **Score:** 91/100
+- **Updated:** 2026-11-28T23:16:05Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Let shot direction abstain while the stroke is measured](https://github.com/voantony/OpenCourtVision/issues/68)
+- **Repository:** [voantony/OpenCourtVision](https://github.com/voantony/OpenCourtVision)
+- **Score:** 91/100
+- **Updated:** 2026-11-28T23:16:05Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Validator looks up the wrong heritage clause for interface references (_allTypeReferences)](https://github.com/aws/jsii-compiler/issues/3109)
+- **Repository:** [aws/jsii-compiler](https://github.com/aws/jsii-compiler)
+- **Score:** 91/100
+- **Updated:** 2026-11-28T20:54:18Z
+- **Labels:** bug, good first issue, help wanted, p1
+- **Comments:** 1
+- **Stars:** 49
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -80,7 +120,7 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-11-26T22:25:44Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 2
-- **Stars:** 535
+- **Stars:** 537
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -94,63 +134,33 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Shift catalog: what would you run overnight?](https://github.com/orwa-mahmoud/nightshift/issues/21)
-- **Repository:** [orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift)
-- **Score:** 91/100
-- **Updated:** 2026-11-26T22:25:40Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [security(ci): reject new install-time lifecycle scripts by default](https://github.com/Sub-Rosa-Issue/sub-rosa-issue/issues/492)
-- **Repository:** [Sub-Rosa-Issue/sub-rosa-issue](https://github.com/Sub-Rosa-Issue/sub-rosa-issue)
-- **Score:** 90/100
-- **Updated:** 2026-11-28T15:10:30Z
-- **Labels:** help wanted, good first issue, area: ci, Stellar Wave, priority: high, security
-- **Comments:** 9
-- **Stars:** 8
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Docs] update readme to include instructions to use npm link](https://github.com/layer5io/sistent/issues/999)
-- **Repository:** [layer5io/sistent](https://github.com/layer5io/sistent)
+## [Hosted app: a page to download printed sheets and issued sets](https://github.com/permitzip/mutinybim/issues/30)
+- **Repository:** [permitzip/mutinybim](https://github.com/permitzip/mutinybim)
 - **Score:** 87/100
-- **Updated:** 2026-11-28T14:57:39Z
-- **Labels:** area/docs, good first issue, help wanted, language/markdown
-- **Comments:** 10
-- **Stars:** 141
+- **Updated:** 2026-11-28T23:25:01Z
+- **Labels:** enhancement, good first issue, help wanted, area: sheets, area: web-app
+- **Comments:** 3
+- **Stars:** 131
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Test the scripts on macOS and Linux](https://github.com/yatuk/multi-model-orchestra/issues/8)
-- **Repository:** [yatuk/multi-model-orchestra](https://github.com/yatuk/multi-model-orchestra)
-- **Score:** 86/100
-- **Updated:** 2026-11-28T15:07:57Z
+## [Mark the longest rally on a synthetic story](https://github.com/voantony/OpenCourtVision/issues/72)
+- **Repository:** [voantony/OpenCourtVision](https://github.com/voantony/OpenCourtVision)
+- **Score:** 87/100
+- **Updated:** 2026-11-28T23:21:55Z
 - **Labels:** help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 62
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [--add-deprecation-warnings drops the comments at the end of every method body in the emitted .js](https://github.com/aws/jsii-compiler/issues/3001)
-- **Repository:** [aws/jsii-compiler](https://github.com/aws/jsii-compiler)
-- **Score:** 86/100
-- **Updated:** 2026-11-28T15:02:08Z
-- **Labels:** bug, good first issue, help wanted, p2
-- **Comments:** 1
-- **Stars:** 49
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add strict TypeScript compile fixture](https://github.com/draarivpatel-ui/logcage/issues/2)
-- **Repository:** [draarivpatel-ui/logcage](https://github.com/draarivpatel-ui/logcage)
-- **Score:** 86/100
-- **Updated:** 2026-11-28T14:39:35Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 1
+- **Comments:** 3
 - **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [feat(seo): update browser tab document.title dynamically per route for better SEO and UX](https://github.com/TheVicky1/Hema/issues/71)
+- **Repository:** [TheVicky1/Hema](https://github.com/TheVicky1/Hema)
+- **Score:** 86/100
+- **Updated:** 2026-11-28T22:42:12Z
+- **Labels:** help wanted, good first issue, first-timers-only, hacktoberfest, beginner-friendly, seo, contributions-welcome, up-for-grabs, frontend, react, good-first-pr, easy
+- **Comments:** 1
+- **Stars:** 17
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -174,81 +184,71 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Ticket status dropdown resets to Open after updating status](https://github.com/answerLoops/answerLoops/issues/759)
-- **Repository:** [answerLoops/answerLoops](https://github.com/answerLoops/answerLoops)
+## [Example: a Node.js client in examples/](https://github.com/Valid/uefn-agent-bridge/issues/19)
+- **Repository:** [Valid/uefn-agent-bridge](https://github.com/Valid/uefn-agent-bridge)
 - **Score:** 83/100
-- **Updated:** 2026-11-28T15:16:44Z
-- **Labels:** bug, good first issue, help wanted, frontend
+- **Updated:** 2026-11-28T23:24:39Z
+- **Labels:** help wanted, good first issue, examples
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Tests: add a pass/fail trace pair for T1-005](https://github.com/srpadmanabhuni/agentest/issues/471)
-- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+## [Add RFC 3986 as one documentation-corpus source](https://github.com/conorbronsdon/avoid-ai-writing/issues/470)
+- **Repository:** [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)
 - **Score:** 83/100
-- **Updated:** 2026-11-28T15:15:04Z
-- **Labels:** help wanted, good first issue, check: T1, contributor-week
+- **Updated:** 2026-11-28T23:19:01Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Tests: add a pass/fail trace pair for T5-007](https://github.com/srpadmanabhuni/agentest/issues/470)
-- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+## [Add RFC 2119 as one documentation-corpus source](https://github.com/conorbronsdon/avoid-ai-writing/issues/469)
+- **Repository:** [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)
 - **Score:** 83/100
-- **Updated:** 2026-11-28T15:15:00Z
-- **Labels:** help wanted, good first issue, check: T5, contributor-week
+- **Updated:** 2026-11-28T23:19:00Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Tests: add a pass/fail trace pair for X-004](https://github.com/srpadmanabhuni/agentest/issues/469)
-- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+## [Add --help to scripts/fp-measure.js](https://github.com/conorbronsdon/avoid-ai-writing/issues/468)
+- **Repository:** [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)
 - **Score:** 83/100
-- **Updated:** 2026-11-28T15:14:56Z
-- **Labels:** help wanted, good first issue, check: X, contributor-week
+- **Updated:** 2026-11-28T23:18:58Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Good first issue: Verify the Ingot (ZCode) seat launch contract](https://github.com/origin-labs-ai/code/issues/37)
-- **Repository:** [origin-labs-ai/code](https://github.com/origin-labs-ai/code)
+## [Test that the detector README severity table names every detector type](https://github.com/conorbronsdon/avoid-ai-writing/issues/465)
+- **Repository:** [conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)
 - **Score:** 83/100
-- **Updated:** 2026-11-28T15:07:51Z
-- **Labels:** bug, documentation, enhancement, help wanted, good first issue, critical, light, research, tests
+- **Updated:** 2026-11-28T23:18:53Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Good first issue: Add an Onyx (VS Code OSS) editor-seat smoke check](https://github.com/origin-labs-ai/code/issues/38)
-- **Repository:** [origin-labs-ai/code](https://github.com/origin-labs-ai/code)
+## [Add a credential-free LlamaIndex guard example](https://github.com/AdamDiStefanoAI/acr-standard/issues/83)
+- **Repository:** [AdamDiStefanoAI/acr-standard](https://github.com/AdamDiStefanoAI/acr-standard)
 - **Score:** 83/100
-- **Updated:** 2026-11-28T15:07:46Z
-- **Labels:** bug, documentation, enhancement, help wanted, good first issue, critical, light, research, tests
+- **Updated:** 2026-11-28T23:08:38Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Good first issue: Test the Codeix old/new layout selection](https://github.com/origin-labs-ai/code/issues/39)
-- **Repository:** [origin-labs-ai/code](https://github.com/origin-labs-ai/code)
+## [Add direct Rego tests for the shared policy rules in common.rego](https://github.com/AdamDiStefanoAI/acr-standard/issues/82)
+- **Repository:** [AdamDiStefanoAI/acr-standard](https://github.com/AdamDiStefanoAI/acr-standard)
 - **Score:** 83/100
-- **Updated:** 2026-11-28T15:07:41Z
-- **Labels:** bug, documentation, enhancement, help wanted, good first issue, critical, light, research, tests
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Good first issue: Document and test the GSX-CLI (opencode/MiMoCode) seat](https://github.com/origin-labs-ai/code/issues/40)
-- **Repository:** [origin-labs-ai/code](https://github.com/origin-labs-ai/code)
-- **Score:** 83/100
-- **Updated:** 2026-11-28T15:07:36Z
-- **Labels:** bug, documentation, enhancement, help wanted, good first issue, critical, light, research, tests
+- **Updated:** 2026-11-28T23:07:47Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week

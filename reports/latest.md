@@ -1,255 +1,255 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-02T15:05:27.436154+00:00
-Unique issues discovered: 63
+Generated: 2026-12-03T17:15:51.868277+00:00
+Unique issues discovered: 155
 Repositories checked for funding metadata: 12
 
-## [[good first issue, hacktoberfest] 🎎 Add new Dialect Entry 840 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/34970)
-- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
+## [Add background: Warp (Paper Shaders port, TypeGPU + vgpu)](https://github.com/shadcn-labs/shadercn/issues/35)
+- **Repository:** [shadcn-labs/shadercn](https://github.com/shadcn-labs/shadercn)
 - **Score:** 99/100
-- **Updated:** 2026-12-02T15:01:29Z
-- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- **Updated:** 2026-12-03T16:58:05Z
+- **Labels:** enhancement, good first issue, help wanted
 - **Comments:** 1
-- **Stars:** 3945
+- **Stars:** 184
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
+- **Funding signals:** github: [Aniket-508]; buy_me_a_coffee: aniketpawar508
 
-## [docs(npm): the README on npmjs.com is cut at 65,536 B mid-tag, and 9 of its images point at the disabled flisk-sh/flisk repo (404)](https://github.com/flisk-sh/flisk-cli/issues/230)
-- **Repository:** [flisk-sh/flisk-cli](https://github.com/flisk-sh/flisk-cli)
+## [PROPOSALS FOR A MORE USER-FRIENDLY FRONTEND UI](https://github.com/fireform-core/fireform-backend/issues/767)
+- **Repository:** [fireform-core/fireform-backend](https://github.com/fireform-core/fireform-backend)
 - **Score:** 99/100
-- **Updated:** 2026-12-02T15:00:32Z
-- **Labels:** bug, documentation, good first issue, help wanted, priority:medium, docs, community, dogfood, small-fix, discoverability, docs-mismatch
-- **Comments:** 1
-- **Stars:** 3
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: flisk-sh
-
-## [Contributor docs send people and agents to the blocked flisk-sh/flisk repo: 12 links in 6 markdown files, incl. both 'Use with Cursor' prompts](https://github.com/flisk-sh/flisk-cli/issues/209)
-- **Repository:** [flisk-sh/flisk-cli](https://github.com/flisk-sh/flisk-cli)
-- **Score:** 91/100
-- **Updated:** 2026-12-02T14:49:10Z
-- **Labels:** documentation, good first issue, help wanted, priority:medium, docs, area: infrastructure, community, dogfood, has-repro, dx, small-fix, docs-mismatch
+- **Updated:** 2026-12-03T16:49:41Z
+- **Labels:** help wanted, good first issue, to-think, creativity
 - **Comments:** 2
-- **Stars:** not checked
+- **Stars:** 65
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** ko_fi: fireform
+
+## [Feature request: service that notifies users if new deployment is available](https://github.com/ublue-os/aurora/issues/259)
+- **Repository:** [ublue-os/aurora](https://github.com/ublue-os/aurora)
+- **Score:** 98/100
+- **Updated:** 2026-12-03T11:42:28Z
+- **Labels:** enhancement, good first issue, help wanted
+- **Comments:** 14
+- **Stars:** 850
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [NiHaiden]
+
+## [Disable entire ListBox without needing to set disabledKeys](https://github.com/adobe/react-spectrum/issues/5837)
+- **Repository:** [adobe/react-spectrum](https://github.com/adobe/react-spectrum)
+- **Score:** 95/100
+- **Updated:** 2026-12-03T16:46:43Z
+- **Labels:** enhancement, help wanted, good first issue, ListBox, accessibility
+- **Comments:** 4
+- **Stars:** 16101
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Update the list of the unimplemented Docker features (and implement them)](https://github.com/containerd/nerdctl/issues/3867)
+- **Repository:** [containerd/nerdctl](https://github.com/containerd/nerdctl)
+- **Score:** 95/100
+- **Updated:** 2026-12-03T16:46:12Z
+- **Labels:** documentation, help wanted, good first issue, kind/feature
+- **Comments:** 11
+- **Stars:** 10504
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Make my peer-quote playbook skip unless I bring a number or result of my own](https://github.com/tiny-terminal/brain/issues/884)
+- **Repository:** [tiny-terminal/brain](https://github.com/tiny-terminal/brain)
+- **Score:** 91/100
+- **Updated:** 2026-12-03T17:14:43Z
+- **Labels:** help wanted, good first issue, evolve:cycle, cycle:2026-12-04
+- **Comments:** 1
+- **Stars:** 213
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[ Crypto ] Fix PriceOracle missing staleness check and fallback mechanism](https://github.com/UnsafeLabs/Bounty-Hunters/issues/915)
-- **Repository:** [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters)
-- **Score:** 90/100
-- **Updated:** 2026-12-02T15:03:40Z
-- **Labels:** good first issue, help wanted, 💎 Bounty, AI Agent friendly, AI only allowed - no humans, $200
-- **Comments:** 53
-- **Stars:** 59
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[ Crypto ] Fix integer overflow in TokenVesting calculation for large allocations](https://github.com/UnsafeLabs/Bounty-Hunters/issues/917)
-- **Repository:** [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters)
-- **Score:** 90/100
-- **Updated:** 2026-12-02T14:56:28Z
-- **Labels:** good first issue, help wanted, 💎 Bounty, AI Agent friendly, AI only allowed - no humans, $350
-- **Comments:** 42
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[ Crypto ] Fix phantom reward accrual after period expiry in YieldVault](https://github.com/UnsafeLabs/Bounty-Hunters/issues/914)
-- **Repository:** [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters)
-- **Score:** 90/100
-- **Updated:** 2026-12-02T14:52:08Z
-- **Labels:** good first issue, help wanted, 💎 Bounty, AI Agent friendly, AI only allowed - no humans, $550
-- **Comments:** 43
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[UI]: Unwanted border and incorrect Layer5 logo color in “Join the Conversation” box](https://github.com/layer5io/layer5/issues/7958)
-- **Repository:** [layer5io/layer5](https://github.com/layer5io/layer5)
-- **Score:** 90/100
-- **Updated:** 2026-12-02T14:20:05Z
-- **Labels:** kind/bug, help wanted, good first issue, framework/gatsby
-- **Comments:** 18
-- **Stars:** 1159
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Faltan los links de 23 proyectos](https://github.com/arielbenz/civictechar/issues/3)
-- **Repository:** [arielbenz/civictechar](https://github.com/arielbenz/civictechar)
-- **Score:** 86/100
-- **Updated:** 2026-12-02T15:03:31Z
+## [default-font misses Inter set in a Tailwind v3 config](https://github.com/erkamyaman/unslop-anything/issues/564)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 91/100
+- **Updated:** 2026-12-03T16:50:47Z
 - **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** 2564
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [erkamyaman]; buy_me_a_coffee: erkamyaman
+
+## [Add Warp Agent support](https://github.com/Get-Concord-AI/concord-mcp/issues/349)
+- **Repository:** [Get-Concord-AI/concord-mcp](https://github.com/Get-Concord-AI/concord-mcp)
+- **Score:** 91/100
+- **Updated:** 2026-12-03T16:27:52Z
+- **Labels:** enhancement, good first issue, help wanted
+- **Comments:** 2
+- **Stars:** 1803
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[good first issue, hacktoberfest] 🍤 Add new Grammar Point 989 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35019)
+- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
+- **Score:** 88/100
+- **Updated:** 2026-12-03T17:12:39Z
+- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- **Comments:** 3
+- **Stars:** 3958
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time, public funding metadata detected; verify details
+- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
+
+## [Give my mind one changed-since-last-look check so routine rechecks take one call](https://github.com/tiny-terminal/brain/issues/883)
+- **Repository:** [tiny-terminal/brain](https://github.com/tiny-terminal/brain)
+- **Score:** 86/100
+- **Updated:** 2026-12-03T17:14:41Z
+- **Labels:** help wanted, good first issue, evolve:cycle, cycle:2026-12-04
 - **Comments:** 1
-- **Stars:** 0
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[ Crypto ] Fix missing slippage protection and deadline in SimpleSwap](https://github.com/UnsafeLabs/Bounty-Hunters/issues/913)
-- **Repository:** [UnsafeLabs/Bounty-Hunters](https://github.com/UnsafeLabs/Bounty-Hunters)
-- **Score:** 82/100
-- **Updated:** 2026-12-02T15:01:58Z
-- **Labels:** good first issue, help wanted, 💎 Bounty, AI Agent friendly, AI only allowed - no humans, $300
-- **Comments:** 45
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[good first issue, hacktoberfest] 🎍 Add new Japanese Proverb 1331 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/34825)
-- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
-- **Score:** 80/100
-- **Updated:** 2026-12-02T15:00:57Z
-- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- **Comments:** 4
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[good first issue, hacktoberfest] 🍘 Add new Trivia Question 1091 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/34826)
-- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
-- **Score:** 80/100
-- **Updated:** 2026-12-02T15:00:54Z
-- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- **Comments:** 4
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[good first issue, hacktoberfest] 🍚 Add new Video Game Quote 582 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/34828)
-- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
-- **Score:** 80/100
-- **Updated:** 2026-12-02T15:00:53Z
-- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- **Comments:** 4
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[good first issue, hacktoberfest] 🥟 Add new False Friend Pair 460 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/34830)
-- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
-- **Score:** 80/100
-- **Updated:** 2026-12-02T15:00:51Z
-- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
-- **Comments:** 4
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [dx(cli): help lines are worded 3 ways across 35 commands (35 x "display help for command", "Show help", "Show colorful help"); 204 of 206 other options are capitalised](https://github.com/flisk-sh/flisk-cli/issues/231)
-- **Repository:** [flisk-sh/flisk-cli](https://github.com/flisk-sh/flisk-cli)
-- **Score:** 78/100
-- **Updated:** 2026-12-02T15:03:37Z
-- **Labels:** enhancement, good first issue, help wanted, priority:low, area: cli, tech: typescript, dogfood, dx, small-fix, discoverability
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Revisar el estado de 7 proyectos "Sin revisar"](https://github.com/arielbenz/civictechar/issues/4)
-- **Repository:** [arielbenz/civictechar](https://github.com/arielbenz/civictechar)
-- **Score:** 78/100
-- **Updated:** 2026-12-02T15:03:32Z
-- **Labels:** help wanted, good first issue
+## [[UI/UX] Update outdated Docker branding assets across Layer5 website](https://github.com/layer5io/layer5/issues/8630)
+- **Repository:** [layer5io/layer5](https://github.com/layer5io/layer5)
+- **Score:** 86/100
+- **Updated:** 2026-12-03T16:57:45Z
+- **Labels:** help wanted, good first issue, kind/chore
 - **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, updated in the last week
+- **Stars:** 1160
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Bug] Image Slider / Logo Carousel: custom hover opacity, scale and lift are ignored on the frontend](https://github.com/noruzzamans/gslider-blocks/issues/295)
-- **Repository:** [noruzzamans/gslider-blocks](https://github.com/noruzzamans/gslider-blocks)
-- **Score:** 78/100
-- **Updated:** 2026-12-02T14:56:03Z
-- **Labels:** help wanted, good first issue, type: bug, focus: swiper-engine, hacktoberfest, up-for-grabs, winter-of-code, first-timers-only
-- **Comments:** 1
-- **Stars:** 14
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[good first issue] Add auto-connect config path detection for additional MCP clients in hub-mcp/connect.mjs](https://github.com/csa7mdm/mizan/issues/3)
-- **Repository:** [csa7mdm/mizan](https://github.com/csa7mdm/mizan)
-- **Score:** 78/100
-- **Updated:** 2026-12-02T14:45:12Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** 2
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[good first issue] Add a community Drop-In Layout Plugin in action-center/plugins/](https://github.com/csa7mdm/mizan/issues/2)
-- **Repository:** [csa7mdm/mizan](https://github.com/csa7mdm/mizan)
-- **Score:** 78/100
-- **Updated:** 2026-12-02T14:45:10Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [`npm run build-all` under 30 s on the M5 Max](https://github.com/neomjs/neo/issues/21642)
-- **Repository:** [neomjs/neo](https://github.com/neomjs/neo)
-- **Score:** 78/100
-- **Updated:** 2026-12-02T14:40:09Z
-- **Labels:** enhancement, help wanted, ai, performance, build
-- **Comments:** 8
-- **Stars:** 3308
-- **Why it ranked:** maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: [tobiu]
-
-## [Audit scanner UI accessibility and warning clarity](https://github.com/mouadhhhallem/nova/issues/6)
-- **Repository:** [mouadhhhallem/nova](https://github.com/mouadhhhallem/nova)
-- **Score:** 78/100
-- **Updated:** 2026-12-02T14:32:48Z
+## [placeholder-label flags an Angular Material input that has a mat-label](https://github.com/erkamyaman/unslop-anything/issues/563)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 83/100
+- **Updated:** 2026-12-03T16:50:45Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 0
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Good first issue: flag a Corepack packageManager field that points at a URL](https://github.com/cryptostrapon/npm-install-audit/issues/43)
-- **Repository:** [cryptostrapon/npm-install-audit](https://github.com/cryptostrapon/npm-install-audit)
-- **Score:** 76/100
-- **Updated:** 2026-12-02T14:18:07Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 2
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [README has 14 links that return 404 (252 checked): 4 CI badges for disabled workflows, 3 runs/issue/Pages links from the old repo, 2 old-name tool links](https://github.com/flisk-sh/flisk-cli/issues/208)
-- **Repository:** [flisk-sh/flisk-cli](https://github.com/flisk-sh/flisk-cli)
-- **Score:** 73/100
-- **Updated:** 2026-12-02T14:49:00Z
-- **Labels:** documentation, good first issue, ci, priority:medium, docs, area: infrastructure, community, dogfood, has-repro, dx, small-fix, docs-mismatch
-- **Comments:** 2
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[RFC]: Upload files and share artifacts in chat and discussions](https://github.com/aws-samples/sample-collaborative-ai-dlc/issues/591)
-- **Repository:** [aws-samples/sample-collaborative-ai-dlc](https://github.com/aws-samples/sample-collaborative-ai-dlc)
-- **Score:** 73/100
-- **Updated:** 2026-12-02T14:29:12Z
-- **Labels:** good first issue, rfc, area/backend, topic/collaboration
-- **Comments:** 1
-- **Stars:** 141
-- **Why it ranked:** labelled good first issue, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+## [tells.md lists Star as a default-lucide icon, but the rule leaves Star out on purpose](https://github.com/erkamyaman/unslop-anything/issues/556)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 83/100
+- **Updated:** 2026-12-03T16:50:29Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Coverage badges in the README files](https://github.com/kwitsch/claude-code-plugin-tooling/issues/65)
-- **Repository:** [kwitsch/claude-code-plugin-tooling](https://github.com/kwitsch/claude-code-plugin-tooling)
-- **Score:** 70/100
-- **Updated:** 2026-12-02T14:55:55Z
-- **Labels:** enhancement, help wanted
+## [[good first issue, hacktoberfest] 🍵 Add new Video Game Quote 796 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/34889)
+- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
+- **Score:** 80/100
+- **Updated:** 2026-12-03T17:00:57Z
+- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, stale-warning, up-for-grabs, first-timers-only, good-first-issue
+- **Comments:** 4
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Run MPI E2E tests for DeepSpeed and MLX examples](https://github.com/kubeflow/trainer/issues/3781)
+- **Repository:** [kubeflow/trainer](https://github.com/kubeflow/trainer)
+- **Score:** 80/100
+- **Updated:** 2026-12-03T16:32:57Z
+- **Labels:** help wanted, good first issue, area/examples
+- **Comments:** 22
+- **Stars:** 2296
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[good first issue, hacktoberfest] 🪭 Add new Trivia Question 281 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35017)
+- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
+- **Score:** 80/100
+- **Updated:** 2026-12-03T16:32:26Z
+- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
 - **Comments:** 3
-- **Stars:** 1
-- **Why it ranked:** maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [BYOK: fal.ai provider + video for Kling 4.0 and Seedance 2.5](https://github.com/openslop/openslop/issues/1521)
-- **Repository:** [openslop/openslop](https://github.com/openslop/openslop)
-- **Score:** 68/100
-- **Updated:** 2026-12-02T15:00:07Z
-- **Labels:** good first issue, priority: high, size: M, enhancement
-- **Comments:** 1
+## [The links in the guide are not working](https://github.com/kubernetes-sigs/cluster-api-provider-aws/issues/3453)
+- **Repository:** [kubernetes-sigs/cluster-api-provider-aws](https://github.com/kubernetes-sigs/cluster-api-provider-aws)
+- **Score:** 80/100
+- **Updated:** 2026-12-03T16:14:45Z
+- **Labels:** kind/bug, help wanted, good first issue, kind/documentation, priority/important-soon, lifecycle/active, needs-triage
+- **Comments:** 30
+- **Stars:** 732
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [A website that depends on exponential-backoff or export-to-csv is treated as a phone app](https://github.com/erkamyaman/unslop-anything/issues/565)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 78/100
+- **Updated:** 2026-12-03T16:50:50Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [hover-only misses pointerenter and pointerover handlers](https://github.com/erkamyaman/unslop-anything/issues/562)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 78/100
+- **Updated:** 2026-12-03T16:50:43Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [nested-cards does not read Android XML: a MaterialCardView inside a MaterialCardView](https://github.com/erkamyaman/unslop-anything/issues/561)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 78/100
+- **Updated:** 2026-12-03T16:50:41Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [status-dot misses a Flutter dot drawn with a small CircleAvatar](https://github.com/erkamyaman/unslop-anything/issues/560)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 78/100
+- **Updated:** 2026-12-03T16:50:38Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [slop-gradient misses SwiftUI's .purple.gradient](https://github.com/erkamyaman/unslop-anything/issues/559)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 78/100
+- **Updated:** 2026-12-03T16:50:36Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [gradient-text misses SwiftUI's gradient masked by a Text](https://github.com/erkamyaman/unslop-anything/issues/558)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 78/100
+- **Updated:** 2026-12-03T16:50:34Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [drawer-nav misses Font Awesome's bars icon as faBars and fa-bars](https://github.com/erkamyaman/unslop-anything/issues/557)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 78/100
+- **Updated:** 2026-12-03T16:50:32Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [unvirtualized-list misses a SwiftUI ForEach directly inside a ScrollView](https://github.com/erkamyaman/unslop-anything/issues/555)
+- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+- **Score:** 78/100
+- **Updated:** 2026-12-03T16:50:27Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata

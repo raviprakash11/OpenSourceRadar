@@ -1,28 +1,18 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-09T20:45:00.903152+00:00
-Unique issues discovered: 203
+Generated: 2026-12-10T09:30:41.962613+00:00
+Unique issues discovered: 205
 Repositories checked for funding metadata: 12
 
-## [Allow the ZIP_CONTENT_ORIGIN port on any host in the CSP](https://github.com/learningequality/kolibri/issues/16184)
-- **Repository:** [learningequality/kolibri](https://github.com/learningequality/kolibri)
-- **Score:** 100/100
-- **Updated:** 2026-12-09T20:41:21Z
-- **Labels:** bug, DEV: backend, help wanted, good first issue
-- **Comments:** 3
-- **Stars:** 1198
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: learningequality; custom: ["https://learningequality.org/donate/", "https://www.every.org/learningequality"]
-
-## [default-font misses Inter loaded from its own CDN, `https://rsms.me/inter/inter.css`](https://github.com/erkamyaman/unslop-anything/issues/1192)
-- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
+## [[good first issue, hacktoberfest] 🦊 Add new Japanese Proverb 401 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35325)
+- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
 - **Score:** 99/100
-- **Updated:** 2026-12-09T19:45:24Z
-- **Labels:** help wanted, good first issue
+- **Updated:** 2026-12-10T09:01:35Z
+- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
 - **Comments:** 1
-- **Stars:** 3470
+- **Stars:** 3976
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: [erkamyaman]; buy_me_a_coffee: erkamyaman
+- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
 
 ## [config.tf-open-ingress misses aws_vpc_security_group_ingress_rule (cidr_ipv4 / cidr_ipv6)](https://github.com/erkamyaman/safe-anything/issues/370)
 - **Repository:** [erkamyaman/safe-anything](https://github.com/erkamyaman/safe-anything)
@@ -30,7 +20,7 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-09T17:53:55Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 1
-- **Stars:** 1077
+- **Stars:** 1094
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
 - **Funding signals:** github: [erkamyaman]; buy_me_a_coffee: erkamyaman
 
@@ -44,13 +34,53 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
 - **Funding signals:** github: flisk-sh
 
+## [Run demo/demo.py on your own machine and report how your numbers differ from docs/EVALS.md](https://github.com/tonydzi/claw-consensus/issues/2)
+- **Repository:** [tonydzi/claw-consensus](https://github.com/tonydzi/claw-consensus)
+- **Score:** 91/100
+- **Updated:** 2026-12-10T09:26:31Z
+- **Labels:** help wanted, good first issue, accepted
+- **Comments:** 1
+- **Stars:** 7
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [AnimatedRowSorting Pause/Resume E2E flakes when post-resume ticks do not overtake within 5s](https://github.com/neomjs/neo/issues/23922)
+- **Repository:** [neomjs/neo](https://github.com/neomjs/neo)
+- **Score:** 91/100
+- **Updated:** 2026-12-10T09:25:37Z
+- **Labels:** bug, help wanted, good first issue, ai, testing, grid
+- **Comments:** 0
+- **Stars:** 3313
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [tobiu]
+
+## [internal/sources/aider: fix CommonMark fence tracking (`>=4` backticks) and add Aider parser fuzz target](https://github.com/vshulcz/deja-vu/issues/6524)
+- **Repository:** [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
+- **Score:** 91/100
+- **Updated:** 2026-12-10T07:46:35Z
+- **Labels:** bug, help wanted, good first issue
+- **Comments:** 1
+- **Stars:** 1778
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
 ## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
 - **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
 - **Score:** 91/100
-- **Updated:** 2026-12-09T04:14:36Z
+- **Updated:** 2026-12-10T06:51:58Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 2
 - **Stars:** 289
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[GOOD FIRST ISSUE] Add an offline SecretLeakGuardrail sample: mask a pasted API key before the model sees it, block one in the answer](https://github.com/llm4s/llm4s/issues/3568)
+- **Repository:** [llm4s/llm4s](https://github.com/llm4s/llm4s)
+- **Score:** 91/100
+- **Updated:** 2026-12-10T06:28:56Z
+- **Labels:** enhancement, help wanted, good first issue, GSoC
+- **Comments:** 1
+- **Stars:** 290
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -64,101 +94,31 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Hide search History on another device's library](https://github.com/learningequality/kolibri/issues/16180)
-- **Repository:** [learningequality/kolibri](https://github.com/learningequality/kolibri)
+## [Near-duplicate comments in json output for agent](https://github.com/alibaba/open-code-review/issues/709)
+- **Repository:** [alibaba/open-code-review](https://github.com/alibaba/open-code-review)
 - **Score:** 90/100
-- **Updated:** 2026-12-09T20:43:37Z
-- **Labels:** bug, help wanted, good first issue
-- **Comments:** 8
-- **Stars:** not checked
+- **Updated:** 2026-12-10T08:49:33Z
+- **Labels:** bug, enhancement, good first issue, help wanted
+- **Comments:** 9
+- **Stars:** 59145
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Learn Home class practice quiz cards read "0 questions left" until the lesson is opened](https://github.com/learningequality/kolibri/issues/16031)
-- **Repository:** [learningequality/kolibri](https://github.com/learningequality/kolibri)
-- **Score:** 90/100
-- **Updated:** 2026-12-09T20:41:26Z
-- **Labels:** bug, DEV: backend, APP: Learn, DEV: frontend, help wanted, good first issue
-- **Comments:** 3
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Check username availability in one place, ignoring soft-deleted users](https://github.com/learningequality/kolibri/issues/15872)
-- **Repository:** [learningequality/kolibri](https://github.com/learningequality/kolibri)
+## [a11y(bots): restore search focus after clearing no-match results](https://github.com/li4nee/Ailoom/issues/158)
+- **Repository:** [li4nee/Ailoom](https://github.com/li4nee/Ailoom)
 - **Score:** 86/100
-- **Updated:** 2026-12-09T20:41:28Z
-- **Labels:** DEV: backend, APP: Facility, APP: User, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add newest_ads() — most recently started ads first](https://github.com/Brdx47/Ads-Spy/issues/88)
-- **Repository:** [Brdx47/Ads-Spy](https://github.com/Brdx47/Ads-Spy)
-- **Score:** 86/100
-- **Updated:** 2026-12-09T20:31:53Z
-- **Labels:** help wanted, good first issue
+- **Updated:** 2026-12-10T09:18:19Z
+- **Labels:** accessibility, help wanted, good first issue
 - **Comments:** 1
 - **Stars:** 1
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [fix(auth): validate OAuth redirect URLs against allowlist to prevent open redirects](https://github.com/Vera-Protocal/VeraOS/issues/87)
-- **Repository:** [Vera-Protocal/VeraOS](https://github.com/Vera-Protocal/VeraOS)
+## [internal/harness/jsonc: strip UTF-8 BOM in scanner and add JSONC edit/scan fuzz target](https://github.com/vshulcz/deja-vu/issues/6519)
+- **Repository:** [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
 - **Score:** 86/100
-- **Updated:** 2026-12-09T20:22:49Z
-- **Labels:** bug, help wanted, good first issue, frontend, security, wave-task, backlog
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Bug]: Unit tests of requester/coordination flake](https://github.com/llm-d-incubation/llm-d-fast-model-actuation/issues/641)
-- **Repository:** [llm-d-incubation/llm-d-fast-model-actuation](https://github.com/llm-d-incubation/llm-d-fast-model-actuation)
-- **Score:** 86/100
-- **Updated:** 2026-12-09T20:05:10Z
-- **Labels:** bug, good first issue, help wanted, stage/010-actionable, stage/stalled
-- **Comments:** 2
-- **Stars:** 28
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Allow manual acceptance of scaling decisions by inference workload owner](https://github.com/llm-d/llm-d-autoscaling/issues/399)
-- **Repository:** [llm-d/llm-d-autoscaling](https://github.com/llm-d/llm-d-autoscaling)
-- **Score:** 86/100
-- **Updated:** 2026-12-09T20:04:03Z
-- **Labels:** good first issue, help wanted, needs-triage, stage/010-actionable, stage/stalled
-- **Comments:** 1
-- **Stars:** 61
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [rtl-physical misses left and right in a React inline style, like `style={{ marginLeft: 16 }}`](https://github.com/erkamyaman/unslop-anything/issues/1198)
-- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
-- **Score:** 86/100
-- **Updated:** 2026-12-09T19:55:51Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [animate-layout misses the logical sizes `block-size` and `inline-size`](https://github.com/erkamyaman/unslop-anything/issues/1197)
-- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
-- **Score:** 86/100
-- **Updated:** 2026-12-09T19:55:49Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [unverified-claim misses download and install counts like "1M+ downloads" and "Over 500K installs"](https://github.com/erkamyaman/unslop-anything/issues/1189)
-- **Repository:** [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)
-- **Score:** 86/100
-- **Updated:** 2026-12-09T19:45:25Z
-- **Labels:** help wanted, good first issue
+- **Updated:** 2026-12-10T07:59:41Z
+- **Labels:** bug, help wanted, good first issue
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
@@ -184,71 +144,111 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [ci(github): add Vitest frontend test and TypeScript typecheck job to SafaiOS Quality Gates workflow](https://github.com/TheVicky1/Safai_OS/issues/99)
-- **Repository:** [TheVicky1/Safai_OS](https://github.com/TheVicky1/Safai_OS)
-- **Score:** 86/100
-- **Updated:** 2026-12-07T06:28:47Z
-- **Labels:** enhancement, help wanted, good first issue, hacktoberfest, up-for-grabs, area:tooling, area:frontend, area:testing, typescript, javascript
-- **Comments:** 1
-- **Stars:** 20
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Validators only: offline check digits for more countries](https://github.com/b33nthere/corpdex/issues/11)
-- **Repository:** [b33nthere/corpdex](https://github.com/b33nthere/corpdex)
+## [Check that catalogue copy never names a button that no longer exists](https://github.com/MapCairn/mapcairn/issues/1369)
+- **Repository:** [MapCairn/mapcairn](https://github.com/MapCairn/mapcairn)
 - **Score:** 83/100
-- **Updated:** 2026-12-09T20:29:51Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Tests: hostOf, the host helper of the provider summaries](https://github.com/pacocartones/free-llm-api-hub/issues/1353)
-- **Repository:** [pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub)
-- **Score:** 83/100
-- **Updated:** 2026-12-09T20:19:55Z
-- **Labels:** help wanted, good first issue, Easy
+- **Updated:** 2026-12-10T09:24:42Z
+- **Labels:** enhancement, good first issue, help wanted, design-system
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Task: cover the guides section in the documentation example check (0 of 131 today)](https://github.com/Avenx-JS/avenx-js/issues/2341)
-- **Repository:** [Avenx-JS/avenx-js](https://github.com/Avenx-JS/avenx-js)
+## [Write a troubleshooting page for common agent errors](https://github.com/tahir242/scanbridge/issues/10)
+- **Repository:** [tahir242/scanbridge](https://github.com/tahir242/scanbridge)
 - **Score:** 83/100
-- **Updated:** 2026-12-09T19:54:19Z
-- **Labels:** documentation, help wanted, good first issue, difficulty:easy, task, 24 Pull Requests
+- **Updated:** 2026-12-10T09:18:44Z
+- **Labels:** documentation, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Bug: a trailing space in `avenx help` fails cliHelpOptions and turns CI red on main](https://github.com/Avenx-JS/avenx-js/issues/2334)
-- **Repository:** [Avenx-JS/avenx-js](https://github.com/Avenx-JS/avenx-js)
+## [Add a Python (Flask or FastAPI) upload example](https://github.com/tahir242/scanbridge/issues/9)
+- **Repository:** [tahir242/scanbridge](https://github.com/tahir242/scanbridge)
 - **Score:** 83/100
-- **Updated:** 2026-12-09T19:53:34Z
-- **Labels:** bug, help wanted, good first issue, CLI, CI/CD, difficulty:easy, 24 Pull Requests
+- **Updated:** 2026-12-10T09:18:43Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Add tests for `lode config edit` (`cli.ConfigEdit` and `cli.EditorCommand`)](https://github.com/aurelius15/lode/issues/39)
-- **Repository:** [aurelius15/lode](https://github.com/aurelius15/lode)
+## [Add an Angular example](https://github.com/tahir242/scanbridge/issues/8)
+- **Repository:** [tahir242/scanbridge](https://github.com/tahir242/scanbridge)
 - **Score:** 83/100
-- **Updated:** 2026-12-09T18:45:25Z
-- **Labels:** help wanted, good first issue
+- **Updated:** 2026-12-10T09:18:41Z
+- **Labels:** enhancement, help wanted, good first issue, browser-ui
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Test: does satellite reception survive a cold power cycle?](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research/issues/3)
-- **Repository:** [brntosaray/GTX-Combo-CoreELEC-Research](https://github.com/brntosaray/GTX-Combo-CoreELEC-Research)
+## [Add a Svelte example](https://github.com/tahir242/scanbridge/issues/7)
+- **Repository:** [tahir242/scanbridge](https://github.com/tahir242/scanbridge)
 - **Score:** 83/100
-- **Updated:** 2026-12-09T11:30:44Z
-- **Labels:** help wanted, good first issue
+- **Updated:** 2026-12-10T09:18:38Z
+- **Labels:** enhancement, help wanted, good first issue, browser-ui
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Test the agent on Linux (SANE) with a real scanner](https://github.com/tahir242/scanbridge/issues/6)
+- **Repository:** [tahir242/scanbridge](https://github.com/tahir242/scanbridge)
+- **Score:** 83/100
+- **Updated:** 2026-12-10T09:18:36Z
+- **Labels:** help wanted, good first issue, platform-report, agent
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Test the agent on macOS with a real scanner](https://github.com/tahir242/scanbridge/issues/5)
+- **Repository:** [tahir242/scanbridge](https://github.com/tahir242/scanbridge)
+- **Score:** 83/100
+- **Updated:** 2026-12-10T09:18:34Z
+- **Labels:** help wanted, good first issue, platform-report, agent
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Clarify the frontend framework in the README](https://github.com/FlashFlow-Study/NoteMaster/issues/57)
+- **Repository:** [FlashFlow-Study/NoteMaster](https://github.com/FlashFlow-Study/NoteMaster)
+- **Score:** 83/100
+- **Updated:** 2026-12-10T09:16:58Z
+- **Labels:** enhancement, good first issue, help wanted
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[KB-266] Fail release qualification when macOS HVF tests are skipped](https://github.com/junzhengca/karibako/issues/438)
+- **Repository:** [junzhengca/karibako](https://github.com/junzhengca/karibako)
+- **Score:** 83/100
+- **Updated:** 2026-12-10T08:58:41Z
+- **Labels:** help wanted, good first issue, priority: P1, area: platforms, type: stability hardening, area: testing
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [fix(skills): correct stale alert-rule write guidance](https://github.com/grafana/gcx/issues/1248)
+- **Repository:** [grafana/gcx](https://github.com/grafana/gcx)
+- **Score:** 83/100
+- **Updated:** 2026-12-10T08:55:43Z
+- **Labels:** status/accepted, agent/ready, help wanted, good first issue, area/alerting
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[DOCS] Runbook: create the Discord application, forum and permissions](https://github.com/voidxpurple/vacant/issues/57)
+- **Repository:** [voidxpurple/vacant](https://github.com/voidxpurple/vacant)
+- **Score:** 83/100
+- **Updated:** 2026-12-10T01:23:42Z
+- **Labels:** good first issue, help wanted, type: docs, area: docs, priority: medium, size: s, sdd: ready
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week

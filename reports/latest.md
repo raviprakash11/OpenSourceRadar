@@ -1,25 +1,35 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-17T05:43:22.813653+00:00
-Unique issues discovered: 206
+Generated: 2026-12-17T12:54:21.673725+00:00
+Unique issues discovered: 207
 Repositories checked for funding metadata: 12
 
-## [[good first issue, hacktoberfest] 🎐 Add new Japanese Idiom 173 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35659)
-- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
-- **Score:** 99/100
-- **Updated:** 2026-12-17T05:25:46Z
-- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- **Comments:** 1
-- **Stars:** 4008
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
+## [[Template] Create an UML Diagram template](https://github.com/meshery/meshery/issues/12451)
+- **Repository:** [meshery/meshery](https://github.com/meshery/meshery)
+- **Score:** 95/100
+- **Updated:** 2026-12-17T11:58:31Z
+- **Labels:** kind/enhancement, help wanted, good first issue, issue/willfix, component/extensions, type/visual-design
+- **Comments:** 18
+- **Stars:** 12526
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Try the README on a clean machine and tell me where it stalls](https://github.com/gerardrecinto/salesforce-devops/issues/9)
+- **Repository:** [gerardrecinto/salesforce-devops](https://github.com/gerardrecinto/salesforce-devops)
+- **Score:** 95/100
+- **Updated:** 2026-12-17T08:41:11Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 3
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
 
 ## [Render the status-page price list from API pricing metadata](https://github.com/Flamki/stellarmind/issues/169)
 - **Repository:** [Flamki/stellarmind](https://github.com/Flamki/stellarmind)
 - **Score:** 95/100
-- **Updated:** 2026-12-17T00:11:10Z
+- **Updated:** 2026-12-17T06:55:22Z
 - **Labels:** bug, help wanted, good first issue, priority/P2, area/frontend, Stellar Wave
-- **Comments:** 10
+- **Comments:** 11
 - **Stars:** 6
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
@@ -34,222 +44,212 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [🔧 Repository: Community Maintainer Owned Plugin Migration from Material UI (MUI) to Backstage UI (BUI)](https://github.com/backstage/community-plugins/issues/7869)
-- **Repository:** [backstage/community-plugins](https://github.com/backstage/community-plugins)
-- **Score:** 95/100
-- **Updated:** 2026-12-16T04:40:08Z
-- **Labels:** good first issue, help wanted
-- **Comments:** 13
-- **Stars:** 433
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Tests: add a pass/fail trace pair for T6-014 (context survives a tool failure)](https://github.com/srpadmanabhuni/agentest/issues/1002)
-- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+## [Add the missing subscription error messages 27 to 31](https://github.com/stellar-sub/stellar-subscriptions-web/issues/401)
+- **Repository:** [stellar-sub/stellar-subscriptions-web](https://github.com/stellar-sub/stellar-subscriptions-web)
 - **Score:** 91/100
-- **Updated:** 2026-12-17T05:40:21Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 86
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Show a nicer error when Ollama isn't running](https://github.com/MusukulaSriCharanReddy/readmesmith/issues/8)
-- **Repository:** [MusukulaSriCharanReddy/readmesmith](https://github.com/MusukulaSriCharanReddy/readmesmith)
-- **Score:** 91/100
-- **Updated:** 2026-12-17T05:39:21Z
-- **Labels:** help wanted, good first issue
+- **Updated:** 2026-12-17T12:50:30Z
+- **Labels:** bug, good first issue, help wanted, size: S, area: subscriber, Stellar Wave
 - **Comments:** 1
 - **Stars:** 0
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Add a test for `readmesmith --version`](https://github.com/MusukulaSriCharanReddy/readmesmith/issues/1)
-- **Repository:** [MusukulaSriCharanReddy/readmesmith](https://github.com/MusukulaSriCharanReddy/readmesmith)
+## [Add show/hide controls for password fields](https://github.com/jayraj175coder/HireSenseAi/issues/18)
+- **Repository:** [jayraj175coder/HireSenseAi](https://github.com/jayraj175coder/HireSenseAi)
 - **Score:** 91/100
-- **Updated:** 2026-12-17T05:39:09Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [good first issue: add a `gradle-jdk` diagnostic for Java version mismatches](https://github.com/sheryloe/pocketforge-relay/issues/28)
-- **Repository:** [sheryloe/pocketforge-relay](https://github.com/sheryloe/pocketforge-relay)
-- **Score:** 91/100
-- **Updated:** 2026-12-17T04:38:05Z
+- **Updated:** 2026-12-17T12:05:29Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 1
-- **Stars:** 0
+- **Stars:** 2
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
 ## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
 - **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
 - **Score:** 91/100
-- **Updated:** 2026-12-17T04:27:55Z
+- **Updated:** 2026-12-17T12:04:39Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 2
 - **Stars:** 289
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Docs]: Update CONTRIBUTING.md and SECURITY.md to reflect the Node.js server, Orders API, and test suites](https://github.com/Ayaan-20-11/Zentro-/issues/229)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 91/100
-- **Updated:** 2026-12-17T04:18:31Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 6
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add shell completions for Bash, Zsh, Fish and PowerShell](https://github.com/wonderg/kubemask/issues/27)
-- **Repository:** [wonderg/kubemask](https://github.com/wonderg/kubemask)
-- **Score:** 91/100
-- **Updated:** 2026-12-17T03:31:03Z
-- **Labels:** enhancement, help wanted, good first issue, size/S, area/cli
-- **Comments:** 1
-- **Stars:** 3
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add restartPolicy change rule](https://github.com/aniketatgithub/oncall-skills/issues/70)
-- **Repository:** [aniketatgithub/oncall-skills](https://github.com/aniketatgithub/oncall-skills)
+## [[Help wanted] Translations: Parkland in your language](https://github.com/flatpark/parkland/issues/43)
+- **Repository:** [flatpark/parkland](https://github.com/flatpark/parkland)
 - **Score:** 90/100
-- **Updated:** 2026-12-17T05:39:13Z
-- **Labels:** help wanted, good first issue, change-safety
-- **Comments:** 5
-- **Stars:** 0
+- **Updated:** 2026-12-17T12:14:54Z
+- **Labels:** good first issue, help wanted
+- **Comments:** 3
+- **Stars:** 2
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Test: every layout key round-trips through both directions](https://github.com/omarelshamy25x/shamy-tashih/issues/1)
-- **Repository:** [omarelshamy25x/shamy-tashih](https://github.com/omarelshamy25x/shamy-tashih)
-- **Score:** 90/100
-- **Updated:** 2026-12-17T05:38:27Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 5
-- **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add a `typecheck` script and CI step](https://github.com/Yormee-103/PayLoop/issues/321)
-- **Repository:** [Yormee-103/PayLoop](https://github.com/Yormee-103/PayLoop)
+## [AllowanceBanner treats a failed allowance read as zero](https://github.com/stellar-sub/stellar-subscriptions-web/issues/406)
+- **Repository:** [stellar-sub/stellar-subscriptions-web](https://github.com/stellar-sub/stellar-subscriptions-web)
 - **Score:** 86/100
-- **Updated:** 2026-12-17T05:42:17Z
-- **Labels:** help wanted, good first issue, web, dx, difficulty: beginner, Stellar Wave
+- **Updated:** 2026-12-17T12:53:39Z
+- **Labels:** bug, good first issue, help wanted, size: S, area: subscriber, Stellar Wave
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Lint workflows and shell scripts (actionlint, shellcheck)](https://github.com/Yormee-103/PayLoop/issues/328)
-- **Repository:** [Yormee-103/PayLoop](https://github.com/Yormee-103/PayLoop)
+## [Add missing plan and registry error messages](https://github.com/stellar-sub/stellar-subscriptions-web/issues/402)
+- **Repository:** [stellar-sub/stellar-subscriptions-web](https://github.com/stellar-sub/stellar-subscriptions-web)
 - **Score:** 86/100
-- **Updated:** 2026-12-17T05:29:24Z
-- **Labels:** help wanted, good first issue, dx, difficulty: beginner, Stellar Wave
+- **Updated:** 2026-12-17T12:50:22Z
+- **Labels:** bug, good first issue, help wanted, size: S, area: plans, Stellar Wave
 - **Comments:** 2
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [internal/redact/entropy: stop eating assignment = into tokens, keep relative/Windows paths and SRI digests, and add fuzz tests](https://github.com/vshulcz/deja-vu/issues/6754)
-- **Repository:** [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
+## [[Feature]: Add temporary "Added ✓" confirmation state on product card Add To Cart buttons in home.html](https://github.com/Ayaan-20-11/Zentro-/issues/65)
+- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
 - **Score:** 86/100
-- **Updated:** 2026-12-17T05:15:50Z
+- **Updated:** 2026-12-17T12:40:55Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 6
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Rule]: new rule TF025 — Terraform aws_codebuild_project with privileged_mode = true](https://github.com/loophalt/loophalt/issues/1164)
+- **Repository:** [loophalt/loophalt](https://github.com/loophalt/loophalt)
+- **Score:** 86/100
+- **Updated:** 2026-12-17T02:05:15Z
+- **Labels:** enhancement, help wanted, good first issue, new-rule
+- **Comments:** 1
+- **Stars:** 53
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Docs/code mismatch: hierarchy kind-ordering rules (and stale Panel.qml comment)](https://github.com/snowfox-rubait/task-idea/issues/5)
+- **Repository:** [snowfox-rubait/task-idea](https://github.com/snowfox-rubait/task-idea)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T12:46:15Z
+- **Labels:** documentation, help wanted, good first issue
+- **Comments:** 0
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Hook must never block a task operation, even on malformed stdin](https://github.com/snowfox-rubait/task-idea/issues/2)
+- **Repository:** [snowfox-rubait/task-idea](https://github.com/snowfox-rubait/task-idea)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T12:45:45Z
 - **Labels:** bug, help wanted, good first issue
-- **Comments:** 1
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [🐞Any timeline on a fix?](https://github.com/code-charity/youtube/issues/4573)
-- **Repository:** [code-charity/youtube](https://github.com/code-charity/youtube)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T05:02:57Z
-- **Labels:** Bug, help wanted, good first issue, up-for-grabs
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+## [Fix cookie-jar auto-download: Codeberg URL and asset names do not match current releases](https://github.com/snowfox-rubait/yt-dlp-cookie-master/issues/1)
+- **Repository:** [snowfox-rubait/yt-dlp-cookie-master](https://github.com/snowfox-rubait/yt-dlp-cookie-master)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T12:44:25Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Clean up the lint warnings](https://github.com/FlashFlow-Study/FlashFlow/issues/16)
-- **Repository:** [FlashFlow-Study/FlashFlow](https://github.com/FlashFlow-Study/FlashFlow)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T04:28:23Z
-- **Labels:** enhancement, help wanted, good first issue, reduce errors
-- **Comments:** 1
+## [fix: 收口敏感路径规则，补齐 shell 与文件权限](https://github.com/Ashitaka-Laputa-IV/oh-my-minicode/issues/21)
+- **Repository:** [Ashitaka-Laputa-IV/oh-my-minicode](https://github.com/Ashitaka-Laputa-IV/oh-my-minicode)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T08:15:47Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Fix badge icon tooltips](https://github.com/FlashFlow-Study/FlashFlow/issues/17)
-- **Repository:** [FlashFlow-Study/FlashFlow](https://github.com/FlashFlow-Study/FlashFlow)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T04:22:36Z
-- **Labels:** bug, enhancement, help wanted, good first issue
-- **Comments:** 1
+## [[i18n] Native-speaker review welcome: Indonesian README](https://github.com/faizkhairi/claude-code-blueprint/issues/109)
+- **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T05:46:44Z
+- **Labels:** documentation, help wanted, good first issue, i18n
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Testing]: Add dedicated unit test suite tests/script.test.mjs for script.js](https://github.com/Ayaan-20-11/Zentro-/issues/228)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T04:17:44Z
-- **Labels:** help wanted, good first issue, frontend, testing
-- **Comments:** 1
+## [[i18n] Native-speaker review welcome: Traditional Chinese README](https://github.com/faizkhairi/claude-code-blueprint/issues/108)
+- **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T05:46:42Z
+- **Labels:** documentation, help wanted, good first issue, i18n
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Backend/Perf]: Add Last-Modified and If-Modified-Since (304) caching alongside ETag for static assets](https://github.com/Ayaan-20-11/Zentro-/issues/226)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T04:17:33Z
-- **Labels:** enhancement, help wanted, good first issue, backend, testing, performance
-- **Comments:** 1
+## [[i18n] Native-speaker review welcome: Brazilian Portuguese README](https://github.com/faizkhairi/claude-code-blueprint/issues/107)
+- **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T05:46:38Z
+- **Labels:** documentation, help wanted, good first issue, i18n
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Backend/Security]: Add configurable in-memory rate limiting for POST /api/orders](https://github.com/Ayaan-20-11/Zentro-/issues/227)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T04:17:18Z
-- **Labels:** enhancement, help wanted, good first issue, backend, testing, security
-- **Comments:** 1
+## [[i18n] Native-speaker review welcome: Spanish README](https://github.com/faizkhairi/claude-code-blueprint/issues/106)
+- **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T05:46:35Z
+- **Labels:** documentation, help wanted, good first issue, i18n
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[A11y]: Trap keyboard Tab focus inside #product-popup and #cart-sidebar modals while open on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/221)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T04:17:07Z
-- **Labels:** accessibility, enhancement, help wanted, good first issue, frontend, ui/ux
-- **Comments:** 1
+## [[i18n] Native-speaker review welcome: Russian README](https://github.com/faizkhairi/claude-code-blueprint/issues/105)
+- **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T05:46:32Z
+- **Labels:** documentation, help wanted, good first issue, i18n
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[UI/UX]: Add subtle pulse animation to #cart-count badge when items are added on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/222)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T04:16:51Z
-- **Labels:** enhancement, help wanted, good first issue, frontend, ui/ux
-- **Comments:** 1
+## [[i18n] Native-speaker review welcome: German README](https://github.com/faizkhairi/claude-code-blueprint/issues/104)
+- **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T05:46:30Z
+- **Labels:** documentation, help wanted, good first issue, i18n
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Feature]: Add clickable Suggested Search chips inside the empty search state on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/223)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T04:16:39Z
-- **Labels:** enhancement, help wanted, good first issue, frontend, ui/ux
-- **Comments:** 1
+## [[i18n] Native-speaker review welcome: French README](https://github.com/faizkhairi/claude-code-blueprint/issues/103)
+- **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T05:46:25Z
+- **Labels:** documentation, help wanted, good first issue, i18n
+- **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [CI never checks the README's pinned upstream commit, and check-patches.sh cannot test just the recommended patch](https://github.com/tonydzi/telegram-mcp-kit/issues/9)
+- **Repository:** [tonydzi/telegram-mcp-kit](https://github.com/tonydzi/telegram-mcp-kit)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T04:17:22Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Tracking Issue: Community Contributions & Good First Bugs (v1.x Launchpad)](https://github.com/boom-devs/wp-next-automation/issues/21)
+- **Repository:** [boom-devs/wp-next-automation](https://github.com/boom-devs/wp-next-automation)
+- **Score:** 83/100
+- **Updated:** 2026-12-17T04:16:10Z
+- **Labels:** good first issue, help wanted
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata

@@ -1,18 +1,8 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-17T19:42:40.497947+00:00
-Unique issues discovered: 222
+Generated: 2026-12-18T00:30:01.373444+00:00
+Unique issues discovered: 225
 Repositories checked for funding metadata: 12
-
-## [[Problems] prob.comb.birthday](https://github.com/mathua-com/mathua/issues/525)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 99/100
-- **Updated:** 2026-12-17T18:53:50Z
-- **Labels:** help wanted, good first issue, domain:probability_theory, reward:contributor, track:problems, wave:1
-- **Comments:** 1
-- **Stars:** 459
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: [chuma-beep]; custom: ["https://selar.com/showlove/wisddom"]
 
 ## [[i18n] Native-speaker review welcome: French README](https://github.com/faizkhairi/claude-code-blueprint/issues/103)
 - **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
@@ -24,13 +14,13 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
 - **Funding signals:** github: [faizkhairi]
 
-## [[outreach] Document the Pod Health Trend card (Pods suite) in docs/components/ (good first issue)](https://github.com/kubestellar/console/issues/26041)
-- **Repository:** [kubestellar/console](https://github.com/kubestellar/console)
+## [Docs: MCP setup for more clients, and an MCP registry entry](https://github.com/walidboulanouar/freefall/issues/163)
+- **Repository:** [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
 - **Score:** 95/100
-- **Updated:** 2026-12-17T19:42:02Z
-- **Labels:** good first issue, help wanted, agent/outreach
-- **Comments:** 3
-- **Stars:** 158
+- **Updated:** 2026-12-18T00:12:17Z
+- **Labels:** enhancement, help wanted, good first issue, area:docs
+- **Comments:** 14
+- **Stars:** 25825
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -64,64 +54,54 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[outreach] 25 shipped CNCF cards (Cilium, Harbor, Rook, KubeVirt...) have no row in all-cards.md catalog tables (good first issue)](https://github.com/kubestellar/docs/issues/8059)
-- **Repository:** [kubestellar/docs](https://github.com/kubestellar/docs)
+## [[outreach] Falco mission pins chart 8.0.1 while its own resolution shows 9.2.2 - reconcile to the current chart (good first issue)](https://github.com/kubestellar/console-kb/issues/4310)
+- **Repository:** [kubestellar/console-kb](https://github.com/kubestellar/console-kb)
 - **Score:** 91/100
-- **Updated:** 2026-12-17T19:40:02Z
+- **Updated:** 2026-12-18T00:26:52Z
+- **Labels:** good first issue, help wanted, agent/outreach
+- **Comments:** 2
+- **Stars:** 11
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[outreach] Document the Pod Issues card (Pods suite) in docs/components/ (good first issue)](https://github.com/kubestellar/console/issues/26054)
+- **Repository:** [kubestellar/console](https://github.com/kubestellar/console)
+- **Score:** 91/100
+- **Updated:** 2026-12-18T00:26:02Z
 - **Labels:** good first issue, help wanted, agent/outreach
 - **Comments:** 1
-- **Stars:** 27
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Good first issue: detect Javalin HTTP routes in Java](https://github.com/CHAPIBUNNY/repolens/issues/89)
-- **Repository:** [CHAPIBUNNY/repolens](https://github.com/CHAPIBUNNY/repolens)
-- **Score:** 91/100
-- **Updated:** 2026-12-17T19:16:51Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 6
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Docs: Deposit Posted Notification setting](https://github.com/ChurchCRM/docs.churchcrm.io/issues/447)
-- **Repository:** [ChurchCRM/docs.churchcrm.io](https://github.com/ChurchCRM/docs.churchcrm.io)
-- **Score:** 91/100
-- **Updated:** 2026-12-17T17:38:17Z
-- **Labels:** documentation, good first issue, help wanted, tier:standard, follow-up, agent:muse
-- **Comments:** 1
-- **Stars:** 2
+- **Stars:** 158
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
 ## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
 - **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
 - **Score:** 91/100
-- **Updated:** 2026-12-17T12:04:39Z
+- **Updated:** 2026-12-17T23:13:43Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 2
 - **Stars:** 289
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Ignore duplicate requirements](https://github.com/pypa/pip-audit/issues/564)
-- **Repository:** [pypa/pip-audit](https://github.com/pypa/pip-audit)
+## [Help Wanted: UI functionality tests](https://github.com/slaurent22/hk-split-maker/issues/264)
+- **Repository:** [slaurent22/hk-split-maker](https://github.com/slaurent22/hk-split-maker)
 - **Score:** 90/100
-- **Updated:** 2026-12-17T19:34:06Z
-- **Labels:** bug, help wanted, good first issue, component:dep-sources
-- **Comments:** 21
-- **Stars:** 1431
+- **Updated:** 2026-12-18T00:05:20Z
+- **Labels:** help wanted, good first issue, tooling, testing
+- **Comments:** 4
+- **Stars:** 26
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Add synthetic regression cases for dashboard account grouping](https://github.com/jaguzmano09/PlaENC/issues/4)
-- **Repository:** [jaguzmano09/PlaENC](https://github.com/jaguzmano09/PlaENC)
-- **Score:** 86/100
-- **Updated:** 2026-12-17T19:35:38Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+## [Add a "default labels" provider setting](https://github.com/spacelift-io/terraform-provider-spacelift/issues/606)
+- **Repository:** [spacelift-io/terraform-provider-spacelift](https://github.com/spacelift-io/terraform-provider-spacelift)
+- **Score:** 90/100
+- **Updated:** 2026-12-17T22:12:54Z
+- **Labels:** help wanted, good first issue, Stale
+- **Comments:** 3
+- **Stars:** 98
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
 ## [Add JUnit XML reporter (--format junit) for CI integrations](https://github.com/AmerAlali/mutdiff/issues/15)
@@ -130,17 +110,17 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-17T14:48:44Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 1
-- **Stars:** not checked
+- **Stars:** 3
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Docs: document the JSON output schema of the CLI](https://github.com/senanurcetin/nexus-devops-intelligence/issues/175)
-- **Repository:** [senanurcetin/nexus-devops-intelligence](https://github.com/senanurcetin/nexus-devops-intelligence)
+## [Test the installers on Windows and Linux](https://github.com/chethanyadav456/Oppwire/issues/14)
+- **Repository:** [chethanyadav456/Oppwire](https://github.com/chethanyadav456/Oppwire)
 - **Score:** 83/100
-- **Updated:** 2026-12-17T19:39:14Z
+- **Updated:** 2026-12-18T00:28:11Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 0
-- **Stars:** not checked
+- **Stars:** 10
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -224,32 +204,52 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Windows: test the network drive in File Explorer](https://github.com/Saransh-Jainbu/NestNAS/issues/85)
-- **Repository:** [Saransh-Jainbu/NestNAS](https://github.com/Saransh-Jainbu/NestNAS)
-- **Score:** 80/100
-- **Updated:** 2026-12-17T19:23:32Z
-- **Labels:** help wanted, good first issue, woc-2027, wocs, level 1
-- **Comments:** 3
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Docs: add AWS KMS, GCP KMS, and HashiCorp Vault Transit Ed25519 IAM policy templates to docs/key-management.md](https://github.com/corridor-in-a-box/corridor-in-a-box/issues/1005)
-- **Repository:** [corridor-in-a-box/corridor-in-a-box](https://github.com/corridor-in-a-box/corridor-in-a-box)
-- **Score:** 80/100
-- **Updated:** 2026-12-17T12:00:28Z
-- **Labels:** documentation, help wanted, good first issue, Stellar Wave
-- **Comments:** 4
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Write an entry: Hyperparameter](https://github.com/yolo-hipster/Encyclopedia-Automatica/issues/309)
-- **Repository:** [yolo-hipster/Encyclopedia-Automatica](https://github.com/yolo-hipster/Encyclopedia-Automatica)
+## [Raise the 20 interest limit for the classifier](https://github.com/chethanyadav456/Oppwire/issues/30)
+- **Repository:** [chethanyadav456/Oppwire](https://github.com/chethanyadav456/Oppwire)
 - **Score:** 78/100
-- **Updated:** 2026-12-17T19:31:34Z
-- **Labels:** good first issue, help wanted, entry, 3 points
+- **Updated:** 2026-12-18T00:22:05Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add tests for login wall and captcha detection in the extension](https://github.com/chethanyadav456/Oppwire/issues/33)
+- **Repository:** [chethanyadav456/Oppwire](https://github.com/chethanyadav456/Oppwire)
+- **Score:** 78/100
+- **Updated:** 2026-12-18T00:20:19Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [邀请一位工程师试做首题｜p99 从 420 ms 降到 270 ms，你会全量发布吗？](https://github.com/jakezwang/brain-gym/issues/1)
+- **Repository:** [jakezwang/brain-gym](https://github.com/jakezwang/brain-gym)
+- **Score:** 78/100
+- **Updated:** 2026-12-18T00:04:50Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [CloudFromation deployment with custom role fails after upgrading to 4.3.5 (or higher)](https://github.com/cdklabs/cdk-ecr-deployment/issues/1486)
+- **Repository:** [cdklabs/cdk-ecr-deployment](https://github.com/cdklabs/cdk-ecr-deployment)
+- **Score:** 78/100
+- **Updated:** 2026-12-17T13:38:12Z
+- **Labels:** bug, help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [docs(settle): add a runnable example for Trigger](https://github.com/Tallybook-Org/tallybook/issues/278)
+- **Repository:** [Tallybook-Org/tallybook](https://github.com/Tallybook-Org/tallybook)
+- **Score:** 77/100
+- **Updated:** 2026-12-17T23:06:57Z
+- **Labels:** good first issue, complexity: low, type: docs, Stellar Wave
+- **Comments:** 5
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata

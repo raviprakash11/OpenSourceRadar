@@ -1,16 +1,16 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-18T21:54:37.313549+00:00
-Unique issues discovered: 231
+Generated: 2026-12-19T05:00:27.465685+00:00
+Unique issues discovered: 219
 Repositories checked for funding metadata: 12
 
-## [Validate browser media behavior on Linux](https://github.com/mariozenmedina/frame-by-frame/issues/27)
-- **Repository:** [mariozenmedina/frame-by-frame](https://github.com/mariozenmedina/frame-by-frame)
+## [Open Skydive v0.7.0 roadmap and discussion · Good first issues](https://github.com/Valen-Team/open-skydive/issues/78)
+- **Repository:** [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive)
 - **Score:** 95/100
-- **Updated:** 2026-12-18T21:52:06Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 6
-- **Stars:** 1
+- **Updated:** 2026-12-19T03:58:30Z
+- **Labels:** enhancement, good first issue, help wanted
+- **Comments:** 13
+- **Stars:** 388
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -50,67 +50,57 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-18T09:26:00Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 2
-- **Stars:** 481
+- **Stars:** 482
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
 - **Funding signals:** github: [rcarmo]
 
-## [chore: remove 8 orphaned modules (~1,350 lines) with zero importers](https://github.com/nutstore/eo2weave/issues/543)
-- **Repository:** [nutstore/eo2weave](https://github.com/nutstore/eo2weave)
+## [Tests: add a pass/fail trace pair for T7-010 (severity monotonicity of refusals)](https://github.com/srpadmanabhuni/agentest/issues/1051)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
 - **Score:** 91/100
-- **Updated:** 2026-12-18T21:34:44Z
-- **Labels:** enhancement, good first issue, help wanted, triaged:confirmed
+- **Updated:** 2026-12-19T04:35:31Z
+- **Labels:** help wanted, good first issue, check: T7, trace-pair
 - **Comments:** 2
-- **Stars:** 19
+- **Stars:** 90
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[CI] Printing base bundle failed on main](https://github.com/projectbluefin/fsdk-containers/issues/678)
-- **Repository:** [projectbluefin/fsdk-containers](https://github.com/projectbluefin/fsdk-containers)
+## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
+- **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
+- **Score:** 91/100
+- **Updated:** 2026-12-19T00:43:42Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 289
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[HUGO] Improve text readability in the integrations section on small screens](https://github.com/layer5io/layer5/issues/8933)
+- **Repository:** [layer5io/layer5](https://github.com/layer5io/layer5)
 - **Score:** 90/100
-- **Updated:** 2026-12-18T21:38:08Z
-- **Labels:** kind/bug, priority/critical-urgent, help wanted, good first issue, stage/010-actionable
-- **Comments:** 6
-- **Stars:** 4
+- **Updated:** 2026-12-19T04:53:32Z
+- **Labels:** help wanted, good first issue, kind/chore, area/hugo-migration
+- **Comments:** 7
+- **Stars:** 1158
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Use aws resource detector in ruby layer](https://github.com/open-telemetry/opentelemetry-lambda/issues/2740)
-- **Repository:** [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda)
-- **Score:** 90/100
-- **Updated:** 2026-12-18T14:41:44Z
-- **Labels:** good first issue, help wanted, distro/ruby-lambda
-- **Comments:** 3
-- **Stars:** 432
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Use aws resource detector in python layer](https://github.com/open-telemetry/opentelemetry-lambda/issues/2742)
-- **Repository:** [open-telemetry/opentelemetry-lambda](https://github.com/open-telemetry/opentelemetry-lambda)
-- **Score:** 90/100
-- **Updated:** 2026-12-18T14:40:36Z
-- **Labels:** good first issue, help wanted, distro/python-lambda
-- **Comments:** 3
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [`scoutctl engine list` has no `--json`, unlike the other `list` commands](https://github.com/Raven-Scout/Scout/issues/1132)
-- **Repository:** [Raven-Scout/Scout](https://github.com/Raven-Scout/Scout)
+## [feat(jsonl): add SafeJsonlView.format_markdown for sanitized row previews](https://github.com/harsha6107/mcp-hitl-guard/issues/62)
+- **Repository:** [harsha6107/mcp-hitl-guard](https://github.com/harsha6107/mcp-hitl-guard)
 - **Score:** 86/100
-- **Updated:** 2026-12-18T21:49:48Z
+- **Updated:** 2026-12-19T04:47:08Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 1
-- **Stars:** 20
+- **Stars:** 0
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [perf(flow): use RLock fast-path in Flow.subscribe and reuse target slices in Flow.notifyShared](https://github.com/newoxanamerym/GoVex/issues/257)
-- **Repository:** [newoxanamerym/GoVex](https://github.com/newoxanamerym/GoVex)
+## [internal/adapter: `unregisterTurn` clears three of the four per-turn maps, so `buffered` leaks](https://github.com/Podiom/Podiom/issues/545)
+- **Repository:** [Podiom/Podiom](https://github.com/Podiom/Podiom)
 - **Score:** 86/100
-- **Updated:** 2026-12-18T21:39:42Z
-- **Labels:** enhancement, help wanted, good first issue
+- **Updated:** 2026-12-19T04:43:25Z
+- **Labels:** bug, help wanted, good first issue, go
 - **Comments:** 1
-- **Stars:** 13
+- **Stars:** 27
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -124,61 +114,61 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Docs]: Add docs/TESTING.md contributor testing guide covering npm run validate, node:test, and the DOM vm harness](https://github.com/Ayaan-20-11/Zentro-/issues/294)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+## [refactor: dedupe the 10 private StreamingPlaceholder skeleton copies in tool-renderers](https://github.com/nutstore/eo2weave/issues/545)
+- **Repository:** [nutstore/eo2weave](https://github.com/nutstore/eo2weave)
 - **Score:** 83/100
-- **Updated:** 2026-12-18T21:35:06Z
-- **Labels:** documentation, help wanted, good first issue, testing
-- **Comments:** 0
-- **Stars:** 9
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Updated:** 2026-12-19T04:55:38Z
+- **Labels:** enhancement, good first issue, help wanted, triaged:confirmed
+- **Comments:** 2
+- **Stars:** 19
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Docs]: Update docs/ORDERS_API.md and README.md with PATCH, DELETE, payload bounds, and 429 rate limiting](https://github.com/Ayaan-20-11/Zentro-/issues/293)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+## [Good first issue: add a real example to a skill](https://github.com/respawnsaad/respawnsaad-skills/issues/2)
+- **Repository:** [respawnsaad/respawnsaad-skills](https://github.com/respawnsaad/respawnsaad-skills)
 - **Score:** 83/100
-- **Updated:** 2026-12-18T21:34:45Z
-- **Labels:** documentation, help wanted, good first issue, backend
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test(interop): add Streamable HTTP MCP session-resumption (Mcp-Session-Id) conformance vectors across TS and Python](https://github.com/evalvcr/evalvcr/issues/172)
-- **Repository:** [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr)
-- **Score:** 83/100
-- **Updated:** 2026-12-18T21:31:20Z
-- **Labels:** good first issue, help wanted, python, interop
+- **Updated:** 2026-12-19T04:49:43Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [feat(core): export versioned JSON Schema files for evalvcr.cassette.v1 and evalvcr.report.v1](https://github.com/evalvcr/evalvcr/issues/171)
-- **Repository:** [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr)
+## [NC-036 — Add contributor-friendly issue and PR templates in Spanish](https://github.com/NautaCloud/nautacode/issues/39)
+- **Repository:** [NautaCloud/nautacode](https://github.com/NautaCloud/nautacode)
 - **Score:** 83/100
-- **Updated:** 2026-12-18T21:31:18Z
-- **Labels:** enhancement, good first issue, help wanted, core
+- **Updated:** 2026-12-19T04:45:48Z
+- **Labels:** documentation, good first issue, help wanted, priority:P2
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [docs(examples): add runnable offline multi-agent VCR recipe (CrewAI or AutoGen style) with pytest](https://github.com/evalvcr/evalvcr/issues/170)
-- **Repository:** [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr)
+## [What Python helper do you keep rewriting?](https://github.com/shipl1974/chenanlib0.0.0d1/issues/7)
+- **Repository:** [shipl1974/chenanlib0.0.0d1](https://github.com/shipl1974/chenanlib0.0.0d1)
 - **Score:** 83/100
-- **Updated:** 2026-12-18T21:31:15Z
-- **Labels:** good first issue, help wanted, python, docs
+- **Updated:** 2026-12-19T04:35:05Z
+- **Labels:** help wanted, good first issue, question
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [internal/skills: `EnsureClaudeWorkspaceLink` leaves a dangling workspace link unrepaired](https://github.com/Podiom/Podiom/issues/542)
+- **Repository:** [Podiom/Podiom](https://github.com/Podiom/Podiom)
+- **Score:** 83/100
+- **Updated:** 2026-12-19T03:47:07Z
+- **Labels:** bug, help wanted, good first issue, go
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [feat(scorers): add deterministic forbiddenTools scorer to @evalvcr/scorers (with Python parity)](https://github.com/evalvcr/evalvcr/issues/169)
-- **Repository:** [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr)
+## [internal/tools: the `go` installer is the only one that does not validate `Spec.Version`](https://github.com/Podiom/Podiom/issues/541)
+- **Repository:** [Podiom/Podiom](https://github.com/Podiom/Podiom)
 - **Score:** 83/100
-- **Updated:** 2026-12-18T21:31:13Z
-- **Labels:** enhancement, good first issue, help wanted, scorers
+- **Updated:** 2026-12-19T03:46:18Z
+- **Labels:** bug, help wanted, good first issue, go
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
@@ -194,61 +184,71 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
+## [[Feature]: Add demo promo code input and discount calculation in the cart sidebar](https://github.com/Ayaan-20-11/Zentro-/issues/31)
+- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+- **Score:** 80/100
+- **Updated:** 2026-12-19T04:18:52Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 3
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
+- **Funding signals:** No public funding signal found in checked metadata
+
 ## [Dependency Dashboard](https://github.com/tadanobutubutu/screeps/issues/5)
 - **Repository:** [tadanobutubutu/screeps](https://github.com/tadanobutubutu/screeps)
 - **Score:** 80/100
-- **Updated:** 2026-12-18T21:36:58Z
+- **Updated:** 2026-12-19T04:01:14Z
 - **Labels:** bug, documentation, duplicate, enhancement, help wanted, good first issue, invalid, workflow-health, automated, bot, dependencies, ci, feature, javascript, github-actions, major, test, in-progress, stale, needs-review, security, config, renovate, sonarcloud, codecov, quality-report, chore, needs-triage, ai-solve, bounty
 - **Comments:** 1203
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Testing]: Add dedicated tests/checkout-success.test.mjs unit test suite for checkout.html and success.html edge cases](https://github.com/Ayaan-20-11/Zentro-/issues/292)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+## [Dependency Dashboard](https://github.com/Morin3/Andoka-morni/issues/10)
+- **Repository:** [Morin3/Andoka-morni](https://github.com/Morin3/Andoka-morni)
+- **Score:** 80/100
+- **Updated:** 2026-12-19T03:53:22Z
+- **Labels:** bug, documentation, duplicate, enhancement, help wanted, good first issue, invalid, question, wontfix, dependencies, javascript
+- **Comments:** 3
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Leave unchanged rules alone during skill refresh](https://github.com/metraflaxtech-png/agent-toolbelt/issues/35)
+- **Repository:** [metraflaxtech-png/agent-toolbelt](https://github.com/metraflaxtech-png/agent-toolbelt)
 - **Score:** 78/100
-- **Updated:** 2026-12-18T21:34:24Z
-- **Labels:** help wanted, good first issue, frontend, testing
+- **Updated:** 2026-12-19T04:35:45Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Tooling]: Detect <button> elements missing an explicit type attribute in scripts/validate.mjs](https://github.com/Ayaan-20-11/Zentro-/issues/291)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+## [internal/core: `UpdateTask` can move a task to a project that does not exist](https://github.com/Podiom/Podiom/issues/549)
+- **Repository:** [Podiom/Podiom](https://github.com/Podiom/Podiom)
 - **Score:** 78/100
-- **Updated:** 2026-12-18T21:34:04Z
-- **Labels:** enhancement, help wanted, good first issue, frontend, testing
+- **Updated:** 2026-12-19T04:03:48Z
+- **Labels:** bug, help wanted, good first issue, go
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Performance]: Debounce live #searchInput typing handler on home.html while keeping direct searchProducts() calls synchronous](https://github.com/Ayaan-20-11/Zentro-/issues/290)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+## [cmd/podiom: `podiom usage` throws away the carried windows a stale snapshot preserves](https://github.com/Podiom/Podiom/issues/548)
+- **Repository:** [Podiom/Podiom](https://github.com/Podiom/Podiom)
 - **Score:** 78/100
-- **Updated:** 2026-12-18T21:33:44Z
-- **Labels:** enhancement, help wanted, good first issue, frontend, performance
+- **Updated:** 2026-12-19T04:02:03Z
+- **Labels:** bug, help wanted, good first issue, go
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[A11y]: Add screen-reader aria-live result count announcement when search updates products on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/289)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+## [internal/mcp: an unassigned HTTP MCP server is left enabled when `mcp-proxy` is missing](https://github.com/Podiom/Podiom/issues/547)
+- **Repository:** [Podiom/Podiom](https://github.com/Podiom/Podiom)
 - **Score:** 78/100
-- **Updated:** 2026-12-18T21:33:24Z
-- **Labels:** accessibility, enhancement, help wanted, good first issue, frontend
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[UI/UX]: Add celebratory reduced-motion-safe confetti burst on success.html order load](https://github.com/Ayaan-20-11/Zentro-/issues/288)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 78/100
-- **Updated:** 2026-12-18T21:33:03Z
-- **Labels:** accessibility, enhancement, help wanted, good first issue, frontend, ui/ux
+- **Updated:** 2026-12-19T04:01:09Z
+- **Labels:** bug, help wanted, good first issue, go
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week

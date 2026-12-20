@@ -1,28 +1,28 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-20T17:15:30.731340+00:00
-Unique issues discovered: 216
+Generated: 2026-12-20T21:30:16.168824+00:00
+Unique issues discovered: 234
 Repositories checked for funding metadata: 12
 
-## [Call to Action: Apps that need to be documented, or whose documentation needs to be improved](https://github.com/ToastHawaii/osm-apps-catalog/issues/282)
-- **Repository:** [ToastHawaii/osm-apps-catalog](https://github.com/ToastHawaii/osm-apps-catalog)
-- **Score:** 100/100
-- **Updated:** 2026-12-20T17:10:10Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 5
-- **Stars:** 23
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: ToastHawaii; "https: //paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JFWXTYPKBD2YA&source=url",; "https: //creators.brave.com/c/DOetbSqf6o",
-
-## [[good first issue, hacktoberfest] 🎋 Add new False Friend Pair 408 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35911)
+## [[good first issue, hacktoberfest] 🀄 Add new Theme: Kimono Silk (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35928)
 - **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
 - **Score:** 99/100
-- **Updated:** 2026-12-20T17:10:57Z
+- **Updated:** 2026-12-20T21:10:58Z
 - **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
 - **Comments:** 1
-- **Stars:** 4032
+- **Stars:** 4034
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
 - **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
+
+## [QGIS plugin: test on your QGIS and report](https://github.com/palavido-dev/gratis-gis-qgis/issues/2)
+- **Repository:** [palavido-dev/gratis-gis-qgis](https://github.com/palavido-dev/gratis-gis-qgis)
+- **Score:** 95/100
+- **Updated:** 2026-12-20T21:27:35Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 7
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
 
 ## [Render the status-page price list from API pricing metadata](https://github.com/Flamki/stellarmind/issues/169)
 - **Repository:** [Flamki/stellarmind](https://github.com/Flamki/stellarmind)
@@ -34,15 +34,45 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [List OpenClawMU in slavakurilyak/awesome-ai-agents (Personal Assistants)](https://github.com/deputyos/openclawMU/issues/38)
-- **Repository:** [deputyos/openclawMU](https://github.com/deputyos/openclawMU)
+## [Add Microsoft Teams alerts (web edition)](https://github.com/ronaldgoodchild/noc-dashboard/issues/59)
+- **Repository:** [ronaldgoodchild/noc-dashboard](https://github.com/ronaldgoodchild/noc-dashboard)
 - **Score:** 91/100
-- **Updated:** 2026-12-20T17:14:36Z
-- **Labels:** good first issue, help wanted, listing
-- **Comments:** 0
-- **Stars:** 33
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** custom: ["https://github.com/sponsors/steipete"]
+- **Updated:** 2026-12-20T21:08:50Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 1
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add F.photo, F.video, F.audio, F.voice, F.document and F.sticker filters](https://github.com/aiowapy/aiowapy/issues/119)
+- **Repository:** [aiowapy/aiowapy](https://github.com/aiowapy/aiowapy)
+- **Score:** 91/100
+- **Updated:** 2026-12-20T21:08:10Z
+- **Labels:** enhancement, help wanted, good first issue, ready for implementation, area: filters
+- **Comments:** 1
+- **Stars:** 6
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Document the current event path for contributors with an offline test map](https://github.com/aiowapy/aiowapy/issues/130)
+- **Repository:** [aiowapy/aiowapy](https://github.com/aiowapy/aiowapy)
+- **Score:** 91/100
+- **Updated:** 2026-12-20T21:07:56Z
+- **Labels:** documentation, help wanted, good first issue, ready for implementation, area: dispatcher
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add F.group and F.private for message chat types](https://github.com/aiowapy/aiowapy/issues/125)
+- **Repository:** [aiowapy/aiowapy](https://github.com/aiowapy/aiowapy)
+- **Score:** 91/100
+- **Updated:** 2026-12-20T21:07:54Z
+- **Labels:** enhancement, help wanted, good first issue, ready for implementation, area: filters
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
 
 ## [Pain digest: Workers and Pages runtime surprises: fetch 403s, Worker-to-Worker calls, usage spikes, project limits (10 reports)](https://github.com/AIKitLLC/cf-migration-toolkit-public/issues/17)
 - **Repository:** [AIKitLLC/cf-migration-toolkit-public](https://github.com/AIKitLLC/cf-migration-toolkit-public)
@@ -64,6 +94,16 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
+## [feat(contrib): add AWS Cedar `AccessPolicy` adapter](https://github.com/harsha6107/mcp-hitl-guard/issues/23)
+- **Repository:** [harsha6107/mcp-hitl-guard](https://github.com/harsha6107/mcp-hitl-guard)
+- **Score:** 90/100
+- **Updated:** 2026-12-20T19:25:31Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 4
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
 ## [[$40 BOUNTY] [Python] Add diagnostic redaction regression tests](https://github.com/Peter7896/TentOfTrials/issues/1)
 - **Repository:** [Peter7896/TentOfTrials](https://github.com/Peter7896/TentOfTrials)
 - **Score:** 90/100
@@ -74,113 +114,73 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [fix(api): CODEOWNERS parser ignores a later rule that clears ownership, so a repo GitHub treats as unowned gets owners](https://github.com/nazarli-shabnam/clevis/issues/1984)
-- **Repository:** [nazarli-shabnam/clevis](https://github.com/nazarli-shabnam/clevis)
+## [Type pairing platform with PairingPlatform and Literal hints](https://github.com/aiowapy/aiowapy/issues/115)
+- **Repository:** [aiowapy/aiowapy](https://github.com/aiowapy/aiowapy)
 - **Score:** 86/100
-- **Updated:** 2026-12-20T17:04:41Z
-- **Labels:** bug, good first issue, help wanted, API, priority: low
+- **Updated:** 2026-12-20T21:08:08Z
+- **Labels:** enhancement, help wanted, good first issue, ready for implementation, area: typing
 - **Comments:** 1
-- **Stars:** 133
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [List OpenClawMU in alvinreal/awesome-openclaw (Alternative Clients & Runtimes)](https://github.com/deputyos/openclawMU/issues/37)
-- **Repository:** [deputyos/openclawMU](https://github.com/deputyos/openclawMU)
-- **Score:** 83/100
-- **Updated:** 2026-12-20T17:14:16Z
-- **Labels:** good first issue, help wanted, listing
-- **Comments:** 0
+## [Test isolation of two SQLite session files using identical peer IDs](https://github.com/aiowapy/aiowapy/issues/129)
+- **Repository:** [aiowapy/aiowapy](https://github.com/aiowapy/aiowapy)
+- **Score:** 86/100
+- **Updated:** 2026-12-20T21:08:08Z
+- **Labels:** enhancement, help wanted, good first issue, ready for implementation, area: storage, area: testing
+- **Comments:** 1
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Education] Add 5 new interactive scam awareness scenarios (romance, voice clone, fake courier)](https://github.com/qmmughal/OpenScamDefense/issues/10)
-- **Repository:** [qmmughal/OpenScamDefense](https://github.com/qmmughal/OpenScamDefense)
+## [[Bug]: Clean up unused localStorage "cartCount" key in clearCart() and guard missing DOM nodes in showToast() on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/279)
+- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+- **Score:** 86/100
+- **Updated:** 2026-12-20T21:04:31Z
+- **Labels:** bug, help wanted, good first issue, frontend, testing
+- **Comments:** 1
+- **Stars:** 9
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Recognise setext headings when collecting anchors](https://github.com/Aws-Abdulsattar/Linkguard/issues/29)
+- **Repository:** [Aws-Abdulsattar/Linkguard](https://github.com/Aws-Abdulsattar/Linkguard)
 - **Score:** 83/100
-- **Updated:** 2026-12-20T17:11:58Z
+- **Updated:** 2026-12-20T21:26:18Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** 0
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Benchmarks] Add 25 sanitized hard-negative legitimate messages to OpenScamBench](https://github.com/qmmughal/OpenScamDefense/issues/3)
-- **Repository:** [qmmughal/OpenScamDefense](https://github.com/qmmughal/OpenScamDefense)
+## [Extract HTML `<img src>` image references](https://github.com/Aws-Abdulsattar/Linkguard/issues/28)
+- **Repository:** [Aws-Abdulsattar/Linkguard](https://github.com/Aws-Abdulsattar/Linkguard)
 - **Score:** 83/100
-- **Updated:** 2026-12-20T17:11:43Z
+- **Updated:** 2026-12-20T21:26:08Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Country Pack] Add Malaysia (MY) & Singapore (SG) payment and impersonation patterns](https://github.com/qmmughal/OpenScamDefense/issues/2)
-- **Repository:** [qmmughal/OpenScamDefense](https://github.com/qmmughal/OpenScamDefense)
+## [[Feature] MCP Integration](https://github.com/ZieksQ/japt/issues/3)
+- **Repository:** [ZieksQ/japt](https://github.com/ZieksQ/japt)
 - **Score:** 83/100
-- **Updated:** 2026-12-20T17:11:41Z
+- **Updated:** 2026-12-20T19:55:25Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
-- **Stars:** not checked
+- **Stars:** 0
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Country Pack] Add Philippines (PH) regional scam patterns & verified official domains](https://github.com/qmmughal/OpenScamDefense/issues/1)
-- **Repository:** [qmmughal/OpenScamDefense](https://github.com/qmmughal/OpenScamDefense)
+## [Add rule terraform/public-bucket-acl (public S3 bucket ACL)](https://github.com/draarivpatel-ui/sentinel-lint/issues/4)
+- **Repository:** [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint)
 - **Score:** 83/100
-- **Updated:** 2026-12-20T17:11:39Z
-- **Labels:** enhancement, help wanted, good first issue
+- **Updated:** 2026-12-20T19:04:01Z
+- **Labels:** help wanted, good first issue, difficulty: easy
 - **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add promptel to slavakurilyak/awesome-ai-agents (Prompt Engineering)](https://github.com/agentskillspro/promptel/issues/22)
-- **Repository:** [agentskillspro/promptel](https://github.com/agentskillspro/promptel)
-- **Score:** 83/100
-- **Updated:** 2026-12-20T16:59:45Z
-- **Labels:** good first issue, help wanted, listing
-- **Comments:** 0
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add promptel to tensorchord/Awesome-LLMOps (LLMOps)](https://github.com/agentskillspro/promptel/issues/21)
-- **Repository:** [agentskillspro/promptel](https://github.com/agentskillspro/promptel)
-- **Score:** 83/100
-- **Updated:** 2026-12-20T16:59:38Z
-- **Labels:** good first issue, help wanted, listing
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add route-switch to talhaanwarch/awesome-llmops-platforms (LLM gateways and routers)](https://github.com/goodput-dev/route-switch/issues/46)
-- **Repository:** [goodput-dev/route-switch](https://github.com/goodput-dev/route-switch)
-- **Score:** 83/100
-- **Updated:** 2026-12-20T16:41:21Z
-- **Labels:** good first issue, help wanted, listing
-- **Comments:** 0
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add route-switch to ganarajpr/awesome-dspy (Projects)](https://github.com/goodput-dev/route-switch/issues/45)
-- **Repository:** [goodput-dev/route-switch](https://github.com/goodput-dev/route-switch)
-- **Score:** 83/100
-- **Updated:** 2026-12-20T16:41:11Z
-- **Labels:** good first issue, help wanted, listing
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Advocacy] Draft a "Show HN" / Reddit post introducing OpenPulse](https://github.com/IkarusAILabs/OpenPulse/issues/420)
-- **Repository:** [IkarusAILabs/OpenPulse](https://github.com/IkarusAILabs/OpenPulse)
-- **Score:** 83/100
-- **Updated:** 2026-12-19T13:23:05Z
-- **Labels:** help wanted, good first issue, community
-- **Comments:** 0
-- **Stars:** 6
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -194,62 +194,62 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Fix Desktop Navigation Dropdown Background Styling in Light Mode](https://github.com/meshery/meshery.io/issues/3278)
-- **Repository:** [meshery/meshery.io](https://github.com/meshery/meshery.io)
+## [[Catalog] Publish Configuring Prometheus](https://github.com/meshery/meshery/issues/9626)
+- **Repository:** [meshery/meshery](https://github.com/meshery/meshery)
 - **Score:** 80/100
-- **Updated:** 2026-12-20T16:47:13Z
-- **Labels:** kind/bug, good first issue, help wanted
-- **Comments:** 3
+- **Updated:** 2026-12-20T19:57:52Z
+- **Labels:** kind/enhancement, help wanted, good first issue, issue/willfix
+- **Comments:** 28
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[SQL]: Peg shared-component available stock sequentially across competing assembly schedules in vw_bom_line_starvation_risk](https://github.com/tonoplast-labs/tonoplast/issues/46)
-- **Repository:** [tonoplast-labs/tonoplast](https://github.com/tonoplast-labs/tonoplast)
+## [Test video and sticker metadata through the message codec](https://github.com/aiowapy/aiowapy/issues/69)
+- **Repository:** [aiowapy/aiowapy](https://github.com/aiowapy/aiowapy)
 - **Score:** 78/100
-- **Updated:** 2026-12-20T17:13:56Z
-- **Labels:** enhancement, help wanted, good first issue, duckdb, sql, up-for-grabs
+- **Updated:** 2026-12-20T21:08:05Z
+- **Labels:** enhancement, help wanted, good first issue, area: testing
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Perf]: Avoid eagerly materializing HISTORICAL_ARCHIVE rows in asn_lineage_mart inside compute_analytical_marts()](https://github.com/tonoplast-labs/tonoplast/issues/45)
-- **Repository:** [tonoplast-labs/tonoplast](https://github.com/tonoplast-labs/tonoplast)
+## [Add a --json output option to pve-inventory.sh](https://github.com/mgarciia18/homelab/issues/8)
+- **Repository:** [mgarciia18/homelab](https://github.com/mgarciia18/homelab)
 - **Score:** 78/100
-- **Updated:** 2026-12-20T17:13:27Z
-- **Labels:** enhancement, help wanted, good first issue, duckdb, up-for-grabs
+- **Updated:** 2026-12-20T19:40:26Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[CLI] Add --input-file JSONL batch triage command for offline bulk analysis](https://github.com/qmmughal/OpenScamDefense/issues/8)
-- **Repository:** [qmmughal/OpenScamDefense](https://github.com/qmmughal/OpenScamDefense)
-- **Score:** 78/100
-- **Updated:** 2026-12-20T17:11:54Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 0
+## [Make webhook dead-letter retry age and stale-lock threshold configurable](https://github.com/scout-off/scout-off-backend/issues/1974)
+- **Repository:** [scout-off/scout-off-backend](https://github.com/scout-off/scout-off-backend)
+- **Score:** 77/100
+- **Updated:** 2026-12-20T21:28:51Z
+- **Labels:** good first issue, Stellar Wave, difficulty: easy
+- **Comments:** 4
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Browser Extension] Add edge-case unit tests for suspicious login-form and QR warnings](https://github.com/qmmughal/OpenScamDefense/issues/6)
-- **Repository:** [qmmughal/OpenScamDefense](https://github.com/qmmughal/OpenScamDefense)
-- **Score:** 78/100
-- **Updated:** 2026-12-20T17:11:49Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 0
+## [Make IP reputation decay rate, degraded delay and restricted limit configurable](https://github.com/scout-off/scout-off-backend/issues/1975)
+- **Repository:** [scout-off/scout-off-backend](https://github.com/scout-off/scout-off-backend)
+- **Score:** 77/100
+- **Updated:** 2026-12-20T21:27:53Z
+- **Labels:** good first issue, Stellar Wave, difficulty: easy
+- **Comments:** 3
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Accessibility] Add keyboard-navigation and ARIA live-region checks for the React Web PWA](https://github.com/qmmughal/OpenScamDefense/issues/4)
-- **Repository:** [qmmughal/OpenScamDefense](https://github.com/qmmughal/OpenScamDefense)
-- **Score:** 78/100
-- **Updated:** 2026-12-20T17:11:45Z
-- **Labels:** accessibility, help wanted, good first issue
-- **Comments:** 0
+## [Add a JSON mode to noredo status](https://github.com/Tejo0507/noredo/issues/12)
+- **Repository:** [Tejo0507/noredo](https://github.com/Tejo0507/noredo)
+- **Score:** 77/100
+- **Updated:** 2026-12-20T21:15:53Z
+- **Labels:** enhancement, good first issue
+- **Comments:** 3
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata

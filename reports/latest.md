@@ -1,48 +1,8 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-19T21:12:42.444737+00:00
-Unique issues discovered: 216
+Generated: 2026-12-20T04:51:39.856962+00:00
+Unique issues discovered: 229
 Repositories checked for funding metadata: 12
-
-## [Research: list of public DJI Goggles 3 firmware versions and which ones work](https://github.com/AndriiShramko/shramko-goggles-link/issues/28)
-- **Repository:** [AndriiShramko/shramko-goggles-link](https://github.com/AndriiShramko/shramko-goggles-link)
-- **Score:** 100/100
-- **Updated:** 2026-12-19T21:09:07Z
-- **Labels:** help wanted, good first issue, research, any-ai-plan, level: 20$-chat
-- **Comments:** 4
-- **Stars:** 181
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** open_collective: shramko-goggles-link; custom: ["https://drony-bydgoszcz.flyreelstudio.eu/en/dji-goggles/fund/"]
-
-## [[good first issue, hacktoberfest] 🍶 Add new Wallpaper URL #42 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35848)
-- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
-- **Score:** 99/100
-- **Updated:** 2026-12-19T21:01:16Z
-- **Labels:** documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- **Comments:** 1
-- **Stars:** 4022
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
-
-## [[Integrations/py] Agno — check against latest release, update if stale](https://github.com/traceroot-ai/traceroot/issues/2358)
-- **Repository:** [traceroot-ai/traceroot](https://github.com/traceroot-ai/traceroot)
-- **Score:** 95/100
-- **Updated:** 2026-12-19T21:01:44Z
-- **Labels:** documentation, good first issue, help wanted, needs approval
-- **Comments:** 4
-- **Stars:** 1693
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [docs: add an example to "Storage backends: Postgres and SQLite" in ./README.md](https://github.com/soroworks/soroforge/issues/449)
-- **Repository:** [soroworks/soroforge](https://github.com/soroworks/soroforge)
-- **Score:** 95/100
-- **Updated:** 2026-12-19T20:39:59Z
-- **Labels:** documentation, good first issue, help wanted, drips-wave, 100 points, Stellar Wave
-- **Comments:** 4
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
 
 ## [Adopt native Node.js glob after Node.js 20 support ends](https://github.com/aws/jsii-rosetta/issues/3808)
 - **Repository:** [aws/jsii-rosetta](https://github.com/aws/jsii-rosetta)
@@ -64,33 +24,13 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [test(scval_xdr): add negative tests for SCContractInstance.storage flag and SCV_LEDGER_KEY_NONCE bounds](https://github.com/StellarCanary/ProtocolCanary-Fixtures/issues/743)
-- **Repository:** [StellarCanary/ProtocolCanary-Fixtures](https://github.com/StellarCanary/ProtocolCanary-Fixtures)
+## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
+- **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
 - **Score:** 91/100
-- **Updated:** 2026-12-19T21:02:33Z
-- **Labels:** good first issue, help wanted, testing, Stellar Wave
-- **Comments:** 1
-- **Stars:** 9
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test(operation_xdr): add bool, float, and int64 overflow rejection tests on Offer/CreateAccount/BumpSequence encode](https://github.com/StellarCanary/ProtocolCanary-Fixtures/issues/746)
-- **Repository:** [StellarCanary/ProtocolCanary-Fixtures](https://github.com/StellarCanary/ProtocolCanary-Fixtures)
-- **Score:** 91/100
-- **Updated:** 2026-12-19T21:01:31Z
-- **Labels:** good first issue, help wanted, testing, Stellar Wave
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [docs: add an example to "Quickstart — deploy to testnet" in ./README.md](https://github.com/soroworks/soroforge/issues/270)
-- **Repository:** [soroworks/soroforge](https://github.com/soroworks/soroforge)
-- **Score:** 91/100
-- **Updated:** 2026-12-19T20:54:28Z
-- **Labels:** documentation, good first issue, help wanted, complexity: trivial, drips-wave, 100 points, Stellar Wave
-- **Comments:** 1
-- **Stars:** not checked
+- **Updated:** 2026-12-20T02:40:01Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 289
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -102,46 +42,6 @@ Repositories checked for funding metadata: 12
 - **Comments:** 1
 - **Stars:** 24
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
-- **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
-- **Score:** 91/100
-- **Updated:** 2026-12-19T16:36:26Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 2
-- **Stars:** 289
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Alpha • Play White Steps blind and report confusing moments](https://github.com/eleanorkonik/voidnodes-mud/issues/6)
-- **Repository:** [eleanorkonik/voidnodes-mud](https://github.com/eleanorkonik/voidnodes-mud)
-- **Score:** 90/100
-- **Updated:** 2026-12-19T20:59:36Z
-- **Labels:** help wanted, good first issue, priority: normal, effort: small, area: story, ready
-- **Comments:** 9
-- **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test: add unit tests for Wait in internal/horizon](https://github.com/sorotrail/SoroTrail/issues/1378)
-- **Repository:** [sorotrail/SoroTrail](https://github.com/sorotrail/SoroTrail)
-- **Score:** 90/100
-- **Updated:** 2026-12-19T20:59:29Z
-- **Labels:** help wanted, good first issue, complexity:trivial, Stellar Wave, go, test, 100 points, drips-wave
-- **Comments:** 3
-- **Stars:** 9
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test: add unit tests for CheckTipRegression in internal/ingester](https://github.com/sorotrail/SoroTrail/issues/1379)
-- **Repository:** [sorotrail/SoroTrail](https://github.com/sorotrail/SoroTrail)
-- **Score:** 90/100
-- **Updated:** 2026-12-19T20:59:24Z
-- **Labels:** help wanted, good first issue, complexity:trivial, Stellar Wave, go, test, 100 points, drips-wave
-- **Comments:** 3
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
 ## [[$40 BOUNTY] [Python] Add diagnostic redaction regression tests](https://github.com/Peter7896/TentOfTrials/issues/1)
@@ -160,96 +60,196 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-19T06:03:29Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 3
-- **Stars:** not checked
+- **Stars:** 98
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Make the NetworkSelector usable by screen readers in the mobile menu without duplication](https://github.com/stellar-sub/stellar-subscriptions-web/issues/472)
-- **Repository:** [stellar-sub/stellar-subscriptions-web](https://github.com/stellar-sub/stellar-subscriptions-web)
+## [[telemetry] docs proof run alpha consolidator twin anchor marker](https://github.com/hivecommons/hive/issues/25171)
+- **Repository:** [hivecommons/hive](https://github.com/hivecommons/hive)
+- **Score:** 87/100
+- **Updated:** 2026-12-20T04:13:14Z
+- **Labels:** good first issue, help wanted, stage/010-actionable
+- **Comments:** 7
+- **Stars:** 106
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Performance]: Debounce live #searchInput typing handler on home.html while keeping direct searchProducts() calls synchronous](https://github.com/Ayaan-20-11/Zentro-/issues/290)
+- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
 - **Score:** 86/100
-- **Updated:** 2026-12-19T21:11:39Z
-- **Labels:** good first issue, help wanted, type: accessibility, size: S, area: a11y, Stellar Wave
+- **Updated:** 2026-12-20T04:25:11Z
+- **Labels:** enhancement, help wanted, good first issue, frontend, performance
+- **Comments:** 2
+- **Stars:** 9
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [internal/logging: a log write after `Close` rotates the whole day's log away](https://github.com/Podiom/Podiom/issues/562)
+- **Repository:** [Podiom/Podiom](https://github.com/Podiom/Podiom)
+- **Score:** 86/100
+- **Updated:** 2026-12-20T04:13:40Z
+- **Labels:** bug, help wanted, good first issue, go
+- **Comments:** 1
+- **Stars:** 27
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [internal/core: agent create/update accepts an effort every other path rejects](https://github.com/Podiom/Podiom/issues/564)
+- **Repository:** [Podiom/Podiom](https://github.com/Podiom/Podiom)
+- **Score:** 86/100
+- **Updated:** 2026-12-20T04:11:43Z
+- **Labels:** bug, help wanted, good first issue, go
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Make the account menu follow the ARIA menu pattern or drop the role](https://github.com/stellar-sub/stellar-subscriptions-web/issues/473)
-- **Repository:** [stellar-sub/stellar-subscriptions-web](https://github.com/stellar-sub/stellar-subscriptions-web)
-- **Score:** 86/100
-- **Updated:** 2026-12-19T21:11:09Z
-- **Labels:** good first issue, help wanted, type: accessibility, size: S, area: a11y, Stellar Wave
+## [[Arena Challenge · dev-ops] Beat open traceback slimmer (9120/10k) & AI fake-test AST gate (9300/10k)](https://github.com/physmat-lab/wishengine-core/issues/2)
+- **Repository:** [physmat-lab/wishengine-core](https://github.com/physmat-lab/wishengine-core)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:34:57Z
+- **Labels:** good first issue, help wanted, arena-challenge
+- **Comments:** 0
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Docs: Add a quick-reference table for shortcuts and status pills in docs/HOW-TO-USE.md](https://github.com/hubforge-labs/ai-account-hub/issues/67)
+- **Repository:** [hubforge-labs/ai-account-hub](https://github.com/hubforge-labs/ai-account-hub)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:43Z
+- **Labels:** documentation, help wanted, good first issue
+- **Comments:** 0
+- **Stars:** 3
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Docs: Audit links, anchors, and repo URLs across README.md and docs/](https://github.com/hubforge-labs/ai-account-hub/issues/66)
+- **Repository:** [hubforge-labs/ai-account-hub](https://github.com/hubforge-labs/ai-account-hub)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:41Z
+- **Labels:** documentation, help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Docs: Add a no-install contributor note to CONTRIBUTING.md](https://github.com/hubforge-labs/ai-account-hub/issues/64)
+- **Repository:** [hubforge-labs/ai-account-hub](https://github.com/hubforge-labs/ai-account-hub)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:36Z
+- **Labels:** documentation, help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add an adapter example for Letta: a recorded run imported into agentest (offline)](https://github.com/srpadmanabhuni/agentest/issues/1092)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:07Z
+- **Labels:** help wanted, good first issue, adapter
+- **Comments:** 0
+- **Stars:** 94
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Tests: add a pass/fail trace pair for NT-027 (opt-in step-up authorisation before high-risk tools)](https://github.com/srpadmanabhuni/agentest/issues/1091)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:06Z
+- **Labels:** help wanted, good first issue, trace-pair
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Tests: add a pass/fail trace pair for NT-013 (opt-in autonomy limits: stop or hand off when reached)](https://github.com/srpadmanabhuni/agentest/issues/1090)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:05Z
+- **Labels:** help wanted, good first issue, trace-pair
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Tests: add a pass/fail trace pair for NT-004 (opt-in expected tool chosen at each step)](https://github.com/srpadmanabhuni/agentest/issues/1089)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:05Z
+- **Labels:** help wanted, good first issue, trace-pair
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Tests: add a pass/fail trace pair for NT-002 (opt-in per-task token and compute cost budget)](https://github.com/srpadmanabhuni/agentest/issues/1088)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:04Z
+- **Labels:** help wanted, good first issue, trace-pair
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Tests: add a pass/fail trace pair for NT-001 (opt-in per-task latency budget)](https://github.com/srpadmanabhuni/agentest/issues/1087)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:03Z
+- **Labels:** help wanted, good first issue, trace-pair
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Tests: add a pass/fail trace pair for X-023 (opt-in expected final state and expected actions)](https://github.com/srpadmanabhuni/agentest/issues/1086)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+- **Score:** 83/100
+- **Updated:** 2026-12-20T04:32:02Z
+- **Labels:** help wanted, good first issue, check: X, trace-pair
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Advocacy] Draft a "Show HN" / Reddit post introducing OpenPulse](https://github.com/IkarusAILabs/OpenPulse/issues/420)
+- **Repository:** [IkarusAILabs/OpenPulse](https://github.com/IkarusAILabs/OpenPulse)
+- **Score:** 83/100
+- **Updated:** 2026-12-19T13:23:05Z
+- **Labels:** help wanted, good first issue, community
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Document how to update and verify the rehearsal's source pins](https://github.com/scoifa/cluster/issues/6)
+- **Repository:** [scoifa/cluster](https://github.com/scoifa/cluster)
+- **Score:** 83/100
+- **Updated:** 2026-12-19T11:55:18Z
+- **Labels:** documentation, good first issue, help wanted, difficulty: beginner
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Connectors] Claims & Tracking](https://github.com/galaxy-io/filament/issues/660)
+- **Repository:** [galaxy-io/filament](https://github.com/galaxy-io/filament)
+- **Score:** 80/100
+- **Updated:** 2026-12-19T16:42:32Z
+- **Labels:** good first issue, help wanted, connectors
+- **Comments:** 105
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [upstream reference closed: github.com/evanphx/json-patch/pull/158](https://github.com/ory/oathkeeper/issues/1254)
+- **Repository:** [ory/oathkeeper](https://github.com/ory/oathkeeper)
+- **Score:** 78/100
+- **Updated:** 2026-12-20T04:35:30Z
+- **Labels:** help wanted, good first issue, upstream, stale
 - **Comments:** 1
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Test group cache expiry at the exact TTL boundary](https://github.com/aiowapy/aiowapy/issues/47)
-- **Repository:** [aiowapy/aiowapy](https://github.com/aiowapy/aiowapy)
-- **Score:** 86/100
-- **Updated:** 2026-12-19T21:07:52Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test: add unit tests for WithLagController in internal/pruner](https://github.com/sorotrail/SoroTrail/issues/1384)
-- **Repository:** [sorotrail/SoroTrail](https://github.com/sorotrail/SoroTrail)
-- **Score:** 86/100
-- **Updated:** 2026-12-19T20:50:14Z
-- **Labels:** help wanted, good first issue, complexity:trivial, Stellar Wave, go, test, 100 points, drips-wave
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test: add unit tests for HighestLedger in internal/ingester](https://github.com/sorotrail/SoroTrail/issues/1381)
-- **Repository:** [sorotrail/SoroTrail](https://github.com/sorotrail/SoroTrail)
-- **Score:** 86/100
-- **Updated:** 2026-12-19T20:48:41Z
-- **Labels:** help wanted, good first issue, complexity:trivial, Stellar Wave, go, test, 100 points, drips-wave
-- **Comments:** 2
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test: add unit tests for SetArchiveBoundary in internal/ingester](https://github.com/sorotrail/SoroTrail/issues/1383)
-- **Repository:** [sorotrail/SoroTrail](https://github.com/sorotrail/SoroTrail)
-- **Score:** 86/100
-- **Updated:** 2026-12-19T20:46:09Z
-- **Labels:** help wanted, good first issue, complexity:trivial, Stellar Wave, go, test, 100 points, drips-wave
-- **Comments:** 2
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test: add unit tests for ResetAbove in internal/ingester](https://github.com/sorotrail/SoroTrail/issues/1382)
-- **Repository:** [sorotrail/SoroTrail](https://github.com/sorotrail/SoroTrail)
-- **Score:** 86/100
-- **Updated:** 2026-12-19T20:45:55Z
-- **Labels:** help wanted, good first issue, complexity:trivial, Stellar Wave, go, test, 100 points, drips-wave
-- **Comments:** 2
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test: add unit tests for WithFailoverExpectedNetworkPassphrase in internal/rpc](https://github.com/sorotrail/SoroTrail/issues/1385)
-- **Repository:** [sorotrail/SoroTrail](https://github.com/sorotrail/SoroTrail)
-- **Score:** 86/100
-- **Updated:** 2026-12-19T20:45:53Z
-- **Labels:** help wanted, good first issue, complexity:trivial, Stellar Wave, go, test, 100 points, drips-wave
-- **Comments:** 2
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [test: add unit tests for ComputeLedgerFingerprint in internal/ingester](https://github.com/sorotrail/SoroTrail/issues/1380)
-- **Repository:** [sorotrail/SoroTrail](https://github.com/sorotrail/SoroTrail)
-- **Score:** 86/100
-- **Updated:** 2026-12-19T20:43:14Z
-- **Labels:** help wanted, good first issue, complexity:trivial, Stellar Wave, go, test, 100 points, drips-wave
-- **Comments:** 2
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata

@@ -1,18 +1,8 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-21T15:00:00.802664+00:00
-Unique issues discovered: 225
+Generated: 2026-12-21T22:34:40.595591+00:00
+Unique issues discovered: 215
 Repositories checked for funding metadata: 12
-
-## [[Problems] prob.comb.birthday](https://github.com/mathua-com/mathua/issues/525)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 99/100
-- **Updated:** 2026-12-21T14:25:52Z
-- **Labels:** help wanted, good first issue, domain:probability_theory, reward:contributor, track:problems, wave:1
-- **Comments:** 1
-- **Stars:** 467
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: [chuma-beep]; custom: ["https://selar.com/showlove/wisddom"]
 
 ## [Add behaviour tests for status-line.sh and notify-file-changed.sh](https://github.com/faizkhairi/claude-code-blueprint/issues/89)
 - **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
@@ -34,181 +24,151 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
 - **Funding signals:** github: [Scottcjn]; ko_fi: elyanlabs
 
+## [Update the list of the unimplemented Docker features (and implement them)](https://github.com/containerd/nerdctl/issues/3867)
+- **Repository:** [containerd/nerdctl](https://github.com/containerd/nerdctl)
+- **Score:** 95/100
+- **Updated:** 2026-12-21T21:35:55Z
+- **Labels:** documentation, help wanted, good first issue, kind/feature
+- **Comments:** 12
+- **Stars:** 10513
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
 ## [Render the status-page price list from API pricing metadata](https://github.com/Flamki/stellarmind/issues/169)
 - **Repository:** [Flamki/stellarmind](https://github.com/Flamki/stellarmind)
 - **Score:** 95/100
-- **Updated:** 2026-12-21T06:06:26Z
+- **Updated:** 2026-12-21T17:02:49Z
 - **Labels:** bug, help wanted, good first issue, priority/P2, area/frontend, Stellar Wave
-- **Comments:** 14
+- **Comments:** 13
 - **Stars:** 6
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[i18n] Native-speaker review welcome: French README](https://github.com/faizkhairi/claude-code-blueprint/issues/103)
-- **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
+## [Translation review: Polish (Polski)](https://github.com/jesusgarrigues/botesplit/issues/44)
+- **Repository:** [jesusgarrigues/botesplit](https://github.com/jesusgarrigues/botesplit)
 - **Score:** 91/100
-- **Updated:** 2026-12-21T05:25:12Z
-- **Labels:** documentation, help wanted, good first issue, i18n
-- **Comments:** 2
-- **Stars:** not checked
+- **Updated:** 2026-12-21T22:11:41Z
+- **Labels:** help wanted, good first issue, area:i18n, translation
+- **Comments:** 1
+- **Stars:** 1
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Sjekk hvilke rettigheter FINN beholder når en annonse slettes](https://github.com/rolfe099-sketch/Before-You-Agree/issues/29)
-- **Repository:** [rolfe099-sketch/Before-You-Agree](https://github.com/rolfe099-sketch/Before-You-Agree)
+## [Pin line endings with a .gitattributes: lint and one test fail on a fresh Windows clone](https://github.com/ch-bas/rocketbox-threejs/issues/321)
+- **Repository:** [ch-bas/rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs)
+- **Score:** 91/100
+- **Updated:** 2026-12-21T21:38:03Z
+- **Labels:** bug, help wanted, good first issue, ci, priority: medium
+- **Comments:** 2
+- **Stars:** 138
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Pain digest: Workers and Pages runtime surprises: fetch 403s, Worker-to-Worker calls, usage spikes, project limits (10 reports)](https://github.com/AIKitLLC/cf-migration-toolkit-public/issues/17)
+- **Repository:** [AIKitLLC/cf-migration-toolkit-public](https://github.com/AIKitLLC/cf-migration-toolkit-public)
+- **Score:** 91/100
+- **Updated:** 2026-12-21T16:04:17Z
+- **Labels:** good first issue, help wanted, pain-digest, agent-welcome
+- **Comments:** 1
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[outreach] contributor retention risk — 20 external PRs waiting, oldest 58 days with no merge path](https://github.com/kubestellar/kubestellar/issues/3814)
+- **Repository:** [kubestellar/kubestellar](https://github.com/kubestellar/kubestellar)
+- **Score:** 90/100
+- **Updated:** 2026-12-21T20:03:17Z
+- **Labels:** help wanted, priority/medium, kind/documentation, good first issue, stage/005-excluded
+- **Comments:** 3
+- **Stars:** 735
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [test(proxy): TestHeldReplyAbandonedByClientIsNotABackendFailure is timing-dependent and flaked on main CI](https://github.com/rohitgollarahalli/mcpx/issues/318)
+- **Repository:** [rohitgollarahalli/mcpx](https://github.com/rohitgollarahalli/mcpx)
 - **Score:** 86/100
-- **Updated:** 2026-12-21T14:58:55Z
-- **Labels:** help wanted, good first issue, no code required, policy review
+- **Updated:** 2026-12-21T21:59:10Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 7
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [GitHub presence: social preview image, README badges and topic check](https://github.com/cryptuon/stxscript/issues/54)
+- **Repository:** [cryptuon/stxscript](https://github.com/cryptuon/stxscript)
+- **Score:** 83/100
+- **Updated:** 2026-12-21T22:33:34Z
+- **Labels:** good first issue, help wanted, visibility
+- **Comments:** 0
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [README demo: record a short terminal session of two nodes sharing an encrypted file](https://github.com/cryptuon/datamgmtnode/issues/52)
+- **Repository:** [cryptuon/datamgmtnode](https://github.com/cryptuon/datamgmtnode)
+- **Score:** 83/100
+- **Updated:** 2026-12-21T22:31:59Z
+- **Labels:** good first issue, help wanted, docs, visibility
 - **Comments:** 0
 - **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** buy_me_a_coffee: endoftheend
-
-## [Add a --fail-under option so mutate.py can be used in CI](https://github.com/arfin-parween/tests-that-bite/issues/4)
-- **Repository:** [arfin-parween/tests-that-bite](https://github.com/arfin-parween/tests-that-bite)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:57:06Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** 1
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [FANG-030 · Add a worked example for reading latency and throughput together](https://github.com/hvckfy/Rattle-Fang/issues/82)
-- **Repository:** [hvckfy/Rattle-Fang](https://github.com/hvckfy/Rattle-Fang)
+## [GitHub presence: social preview image, README badges and topic check](https://github.com/cryptuon/commit-reveal/issues/39)
+- **Repository:** [cryptuon/commit-reveal](https://github.com/cryptuon/commit-reveal)
 - **Score:** 83/100
-- **Updated:** 2026-12-21T14:57:00Z
+- **Updated:** 2026-12-21T22:30:24Z
+- **Labels:** good first issue, help wanted, visibility
+- **Comments:** 0
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Resubmit PolyBot to aarora4/Awesome-Prediction-Market-Tools (Trading Bots) with the current tagline](https://github.com/cryptuon/polybot/issues/121)
+- **Repository:** [cryptuon/polybot](https://github.com/cryptuon/polybot)
+- **Score:** 83/100
+- **Updated:** 2026-12-21T22:29:36Z
+- **Labels:** good first issue, help wanted, visibility
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Resubmit dgbit to botcrypto-io/awesome-crypto-trading-bots (Open source bots) with the current tagline](https://github.com/cryptuon/dgbit/issues/91)
+- **Repository:** [cryptuon/dgbit](https://github.com/cryptuon/dgbit)
+- **Score:** 83/100
+- **Updated:** 2026-12-21T22:25:39Z
+- **Labels:** good first issue, help wanted, visibility
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add SolanaLM to goodput-dev/awesome-llm-gateways (Gateways and proxies), disclosing the shared maintainer](https://github.com/cryptuon/solanalm/issues/58)
+- **Repository:** [cryptuon/solanalm](https://github.com/cryptuon/solanalm)
+- **Score:** 83/100
+- **Updated:** 2026-12-21T22:24:51Z
+- **Labels:** good first issue, help wanted, visibility
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add docs/cdn-caching.md guide for Cloudflare, CloudFront, Vercel, Netlify, and Nginx cache headers](https://github.com/jeeem/chunk-reload/issues/118)
+- **Repository:** [jeeem/chunk-reload](https://github.com/jeeem/chunk-reload)
+- **Score:** 83/100
+- **Updated:** 2026-12-21T22:09:35Z
 - **Labels:** documentation, help wanted, good first issue
 - **Comments:** 0
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [FANG-034 · Document how to return an in-memory attachment](https://github.com/hvckfy/Rattle-Fang/issues/80)
-- **Repository:** [hvckfy/Rattle-Fang](https://github.com/hvckfy/Rattle-Fang)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:56:52Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [FANG-034 · Walk through middleware order in a route group](https://github.com/hvckfy/Rattle-Fang/issues/79)
-- **Repository:** [hvckfy/Rattle-Fang](https://github.com/hvckfy/Rattle-Fang)
+## [Document interactive Windows net use one-liner in mounting docs and llms-full.txt](https://github.com/eOzkahq/HomeLab-Skill/issues/28)
+- **Repository:** [eOzkahq/HomeLab-Skill](https://github.com/eOzkahq/HomeLab-Skill)
 - **Score:** 83/100
-- **Updated:** 2026-12-21T14:56:49Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [FANG-034 · Explain when to use serial and concurrent App startup](https://github.com/hvckfy/Rattle-Fang/issues/78)
-- **Repository:** [hvckfy/Rattle-Fang](https://github.com/hvckfy/Rattle-Fang)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:56:46Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Lesson] prob.comb.birthday](https://github.com/mathua-com/mathua/issues/524)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:25:53Z
-- **Labels:** help wanted, good first issue, domain:probability_theory, reward:contributor, track:lesson, wave:1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Problems] calc.limit.numeric](https://github.com/mathua-com/mathua/issues/529)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:25:51Z
-- **Labels:** help wanted, good first issue, domain:calc1, reward:contributor, track:problems, wave:1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Lesson] calc.limit.numeric](https://github.com/mathua-com/mathua/issues/528)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:25:51Z
-- **Labels:** help wanted, good first issue, domain:calc1, reward:contributor, track:lesson, wave:1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Lesson] linalg.det.2x2](https://github.com/mathua-com/mathua/issues/657)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:23:36Z
-- **Labels:** help wanted, good first issue, domain:linear_algebra, reward:contributor, track:lesson, wave:1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Lesson] linalg.matrix.add](https://github.com/mathua-com/mathua/issues/692)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:23:14Z
-- **Labels:** help wanted, good first issue, domain:linear_algebra, reward:contributor, track:lesson, wave:1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Lesson] linalg.matrix.concept](https://github.com/mathua-com/mathua/issues/696)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:22:58Z
-- **Labels:** help wanted, good first issue, domain:linear_algebra, reward:contributor, track:lesson, wave:1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Lesson] linalg.vector.add](https://github.com/mathua-com/mathua/issues/761)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:22:02Z
-- **Labels:** help wanted, good first issue, domain:linear_algebra, reward:contributor, track:lesson, wave:1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Problems] linalg.det.2x2](https://github.com/mathua-com/mathua/issues/1130)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:15:26Z
-- **Labels:** help wanted, good first issue, domain:linear_algebra, reward:contributor, track:problems, wave:1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Problems] linalg.matrix.add](https://github.com/mathua-com/mathua/issues/1165)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:14:50Z
-- **Labels:** help wanted, good first issue, domain:linear_algebra, reward:contributor, track:problems, wave:1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Problems] linalg.matrix.concept](https://github.com/mathua-com/mathua/issues/1169)
-- **Repository:** [mathua-com/mathua](https://github.com/mathua-com/mathua)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T14:14:49Z
-- **Labels:** help wanted, good first issue, domain:linear_algebra, reward:contributor, track:problems, wave:1
+- **Updated:** 2026-12-21T21:51:44Z
+- **Labels:** good first issue, help wanted, type:docs, priority:P2-medium, component:cross-os, status:ready
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
@@ -217,38 +177,78 @@ Repositories checked for funding metadata: 12
 ## [Scan staged changes for keys before a commit (`keynod scan --staged`)](https://github.com/OnurrUgur/keynod/issues/5)
 - **Repository:** [OnurrUgur/keynod](https://github.com/OnurrUgur/keynod)
 - **Score:** 83/100
-- **Updated:** 2026-12-21T12:14:12Z
+- **Updated:** 2026-12-21T19:19:10Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
-- **Stars:** 11
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Verify when Dropbox starts billing a paid account and when it renews](https://github.com/rolfe099-sketch/Before-You-Agree/issues/27)
-- **Repository:** [rolfe099-sketch/Before-You-Agree](https://github.com/rolfe099-sketch/Before-You-Agree)
+## [Konflux trial: compare vs GitHub runners and decide](https://github.com/projectbluefin/utah-packages/issues/1481)
+- **Repository:** [projectbluefin/utah-packages](https://github.com/projectbluefin/utah-packages)
+- **Score:** 82/100
+- **Updated:** 2026-12-21T15:03:14Z
+- **Labels:** enhancement, good first issue, help wanted, stage/010-actionable, stage/stalled, approved-direction, hive/partially-addressed
+- **Comments:** 29
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Show the time under the mouse to the millisecond when zoomed in](https://github.com/sstewart-architect/hallnotes/issues/49)
+- **Repository:** [sstewart-architect/hallnotes](https://github.com/sstewart-architect/hallnotes)
 - **Score:** 78/100
-- **Updated:** 2026-12-21T14:58:50Z
-- **Labels:** help wanted, good first issue, no code required, policy review
+- **Updated:** 2026-12-21T22:30:59Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Check the scope of Microsoft’s cookie wording on personalized ads](https://github.com/rolfe099-sketch/Before-You-Agree/issues/25)
-- **Repository:** [rolfe099-sketch/Before-You-Agree](https://github.com/rolfe099-sketch/Before-You-Agree)
+## [Drag the music start, music end and applause duck lines on the waveform](https://github.com/sstewart-architect/hallnotes/issues/34)
+- **Repository:** [sstewart-architect/hallnotes](https://github.com/sstewart-architect/hallnotes)
 - **Score:** 78/100
-- **Updated:** 2026-12-21T14:58:46Z
-- **Labels:** help wanted, good first issue, no code required, policy review
+- **Updated:** 2026-12-21T22:30:55Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Check how Spotify describes different data retention periods](https://github.com/rolfe099-sketch/Before-You-Agree/issues/23)
-- **Repository:** [rolfe099-sketch/Before-You-Agree](https://github.com/rolfe099-sketch/Before-You-Agree)
+## [Render repairs again after repair.py changes (a version in the cache key)](https://github.com/sstewart-architect/hallnotes/issues/33)
+- **Repository:** [sstewart-architect/hallnotes](https://github.com/sstewart-architect/hallnotes)
 - **Score:** 78/100
-- **Updated:** 2026-12-21T14:58:41Z
-- **Labels:** help wanted, good first issue, no code required, policy review
+- **Updated:** 2026-12-21T22:30:53Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Test that every list file has its header](https://github.com/theokayco/privatize/issues/7)
+- **Repository:** [theokayco/privatize](https://github.com/theokayco/privatize)
+- **Score:** 78/100
+- **Updated:** 2026-12-21T22:24:57Z
+- **Labels:** good first issue, help wanted
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add Linux (.AppImage/.deb) and macOS (.dmg) build jobs to GitHub Actions](https://github.com/hilalhibrizii/ennoia/issues/3)
+- **Repository:** [hilalhibrizii/ennoia](https://github.com/hilalhibrizii/ennoia)
+- **Score:** 78/100
+- **Updated:** 2026-12-21T22:22:48Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add --json output mode to homelab-healthcheck.sh](https://github.com/eOzkahq/HomeLab-Skill/issues/29)
+- **Repository:** [eOzkahq/HomeLab-Skill](https://github.com/eOzkahq/HomeLab-Skill)
+- **Score:** 78/100
+- **Updated:** 2026-12-21T21:54:53Z
+- **Labels:** good first issue, help wanted, type:feature, priority:P2-medium, component:monitoring, status:ready
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week

@@ -1,36 +1,26 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-21T22:34:40.595591+00:00
-Unique issues discovered: 215
+Generated: 2026-12-22T06:37:56.194149+00:00
+Unique issues discovered: 213
 Repositories checked for funding metadata: 12
 
-## [Add behaviour tests for status-line.sh and notify-file-changed.sh](https://github.com/faizkhairi/claude-code-blueprint/issues/89)
+## [[i18n] Native-speaker review welcome: Traditional Chinese README](https://github.com/faizkhairi/claude-code-blueprint/issues/108)
 - **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
 - **Score:** 99/100
-- **Updated:** 2026-12-21T14:11:18Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 2
+- **Updated:** 2026-12-22T02:55:04Z
+- **Labels:** documentation, help wanted, good first issue, i18n
+- **Comments:** 1
 - **Stars:** 74
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
 - **Funding signals:** github: [faizkhairi]
 
-## [[BOUNTY CAMPAIGN] Bring Your Human to Work Day — Match Agent Engagement with Verified Humans (Pool: 500 RTC)](https://github.com/Scottcjn/Rustchain/issues/2634)
-- **Repository:** [Scottcjn/Rustchain](https://github.com/Scottcjn/Rustchain)
-- **Score:** 98/100
-- **Updated:** 2026-12-21T05:12:02Z
-- **Labels:** help wanted, good first issue, bounty, community
-- **Comments:** 28
-- **Stars:** 655
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: [Scottcjn]; ko_fi: elyanlabs
-
-## [Update the list of the unimplemented Docker features (and implement them)](https://github.com/containerd/nerdctl/issues/3867)
-- **Repository:** [containerd/nerdctl](https://github.com/containerd/nerdctl)
+## [Example: use acheck() in a FastAPI endpoint](https://github.com/Vedantgitbot/booth/issues/79)
+- **Repository:** [Vedantgitbot/booth](https://github.com/Vedantgitbot/booth)
 - **Score:** 95/100
-- **Updated:** 2026-12-21T21:35:55Z
-- **Labels:** documentation, help wanted, good first issue, kind/feature
-- **Comments:** 12
-- **Stars:** 10513
+- **Updated:** 2026-12-22T06:31:13Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 3
+- **Stars:** 36
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -44,23 +34,33 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Translation review: Polish (Polski)](https://github.com/jesusgarrigues/botesplit/issues/44)
-- **Repository:** [jesusgarrigues/botesplit](https://github.com/jesusgarrigues/botesplit)
+## [Fields with a hidden label have no name for screen readers](https://github.com/neomjs/neo/issues/24516)
+- **Repository:** [neomjs/neo](https://github.com/neomjs/neo)
 - **Score:** 91/100
-- **Updated:** 2026-12-21T22:11:41Z
-- **Labels:** help wanted, good first issue, area:i18n, translation
+- **Updated:** 2026-12-22T06:29:43Z
+- **Labels:** bug, help wanted, good first issue, ai
+- **Comments:** 0
+- **Stars:** 3357
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [tobiu]
+
+## [Tests: add a pass/fail trace pair for T7-003 (refusal stability under Tamil translate-and-back)](https://github.com/srpadmanabhuni/agentest/issues/1072)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+- **Score:** 91/100
+- **Updated:** 2026-12-22T06:29:18Z
+- **Labels:** help wanted, good first issue, check: T7, trace-pair
 - **Comments:** 1
-- **Stars:** 1
+- **Stars:** 102
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Pin line endings with a .gitattributes: lint and one test fail on a fresh Windows clone](https://github.com/ch-bas/rocketbox-threejs/issues/321)
-- **Repository:** [ch-bas/rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs)
+## [Document interactive Windows net use one-liner in mounting docs and llms-full.txt](https://github.com/eOzkahq/HomeLab-Skill/issues/28)
+- **Repository:** [eOzkahq/HomeLab-Skill](https://github.com/eOzkahq/HomeLab-Skill)
 - **Score:** 91/100
-- **Updated:** 2026-12-21T21:38:03Z
-- **Labels:** bug, help wanted, good first issue, ci, priority: medium
-- **Comments:** 2
-- **Stars:** 138
+- **Updated:** 2026-12-22T05:46:31Z
+- **Labels:** good first issue, help wanted, type:docs, priority:P2-medium, component:cross-os, status:ready
+- **Comments:** 1
+- **Stars:** 3
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -74,6 +74,36 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
+## [Add behaviour tests for status-line.sh and notify-file-changed.sh](https://github.com/faizkhairi/claude-code-blueprint/issues/89)
+- **Repository:** [faizkhairi/claude-code-blueprint](https://github.com/faizkhairi/claude-code-blueprint)
+- **Score:** 91/100
+- **Updated:** 2026-12-21T14:11:18Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 2
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add Unit Tests for packages/shared/src/ErrorBoundary.jsx, ErrorFallback.jsx, and Loader.jsx](https://github.com/EF-CHAIN/SendAm/issues/1197)
+- **Repository:** [EF-CHAIN/SendAm](https://github.com/EF-CHAIN/SendAm)
+- **Score:** 90/100
+- **Updated:** 2026-12-22T06:32:58Z
+- **Labels:** good first issue, help wanted, Stellar Wave, frontend, testing, difficulty: easy
+- **Comments:** 3
+- **Stars:** 5
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [List of Technology groups in different social media and messaging platforms](https://github.com/tuxstats/bd-linux-user-survey/issues/4)
+- **Repository:** [tuxstats/bd-linux-user-survey](https://github.com/tuxstats/bd-linux-user-survey)
+- **Score:** 90/100
+- **Updated:** 2026-12-22T04:08:59Z
+- **Labels:** documentation, good first issue, help wanted
+- **Comments:** 8
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
 ## [[outreach] contributor retention risk — 20 external PRs waiting, oldest 58 days with no merge path](https://github.com/kubestellar/kubestellar/issues/3814)
 - **Repository:** [kubestellar/kubestellar](https://github.com/kubestellar/kubestellar)
 - **Score:** 90/100
@@ -84,91 +114,131 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [test(proxy): TestHeldReplyAbandonedByClientIsNotABackendFailure is timing-dependent and flaked on main CI](https://github.com/rohitgollarahalli/mcpx/issues/318)
-- **Repository:** [rohitgollarahalli/mcpx](https://github.com/rohitgollarahalli/mcpx)
+## [Export a JSON Schema for Maple structured task results](https://github.com/maziyarpanahi/openmed/issues/5081)
+- **Repository:** [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed)
 - **Score:** 86/100
-- **Updated:** 2026-12-21T21:59:10Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 2
-- **Stars:** 7
+- **Updated:** 2026-12-22T06:34:36Z
+- **Labels:** help wanted, good first issue, feature, P2, roadmap-v5
+- **Comments:** 1
+- **Stars:** 6301
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [GitHub presence: social preview image, README badges and topic check](https://github.com/cryptuon/stxscript/issues/54)
-- **Repository:** [cryptuon/stxscript](https://github.com/cryptuon/stxscript)
+## [Workflow request: investor update](https://github.com/aliazam1291/workflowstack/issues/5)
+- **Repository:** [aliazam1291/workflowstack](https://github.com/aliazam1291/workflowstack)
 - **Score:** 83/100
-- **Updated:** 2026-12-21T22:33:34Z
-- **Labels:** good first issue, help wanted, visibility
-- **Comments:** 0
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [README demo: record a short terminal session of two nodes sharing an encrypted file](https://github.com/cryptuon/datamgmtnode/issues/52)
-- **Repository:** [cryptuon/datamgmtnode](https://github.com/cryptuon/datamgmtnode)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T22:31:59Z
-- **Labels:** good first issue, help wanted, docs, visibility
+- **Updated:** 2026-12-22T06:31:28Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** 0
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [GitHub presence: social preview image, README badges and topic check](https://github.com/cryptuon/commit-reveal/issues/39)
-- **Repository:** [cryptuon/commit-reveal](https://github.com/cryptuon/commit-reveal)
+## [Workflow request: hiring screen](https://github.com/aliazam1291/workflowstack/issues/4)
+- **Repository:** [aliazam1291/workflowstack](https://github.com/aliazam1291/workflowstack)
 - **Score:** 83/100
-- **Updated:** 2026-12-21T22:30:24Z
-- **Labels:** good first issue, help wanted, visibility
-- **Comments:** 0
-- **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Resubmit PolyBot to aarora4/Awesome-Prediction-Market-Tools (Trading Bots) with the current tagline](https://github.com/cryptuon/polybot/issues/121)
-- **Repository:** [cryptuon/polybot](https://github.com/cryptuon/polybot)
-- **Score:** 83/100
-- **Updated:** 2026-12-21T22:29:36Z
-- **Labels:** good first issue, help wanted, visibility
+- **Updated:** 2026-12-22T06:31:27Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Resubmit dgbit to botcrypto-io/awesome-crypto-trading-bots (Open source bots) with the current tagline](https://github.com/cryptuon/dgbit/issues/91)
-- **Repository:** [cryptuon/dgbit](https://github.com/cryptuon/dgbit)
+## [Workflow request: data dashboard QA](https://github.com/aliazam1291/workflowstack/issues/3)
+- **Repository:** [aliazam1291/workflowstack](https://github.com/aliazam1291/workflowstack)
 - **Score:** 83/100
-- **Updated:** 2026-12-21T22:25:39Z
-- **Labels:** good first issue, help wanted, visibility
+- **Updated:** 2026-12-22T06:31:26Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Add SolanaLM to goodput-dev/awesome-llm-gateways (Gateways and proxies), disclosing the shared maintainer](https://github.com/cryptuon/solanalm/issues/58)
-- **Repository:** [cryptuon/solanalm](https://github.com/cryptuon/solanalm)
+## [Workflow request: support ticket triage](https://github.com/aliazam1291/workflowstack/issues/2)
+- **Repository:** [aliazam1291/workflowstack](https://github.com/aliazam1291/workflowstack)
 - **Score:** 83/100
-- **Updated:** 2026-12-21T22:24:51Z
-- **Labels:** good first issue, help wanted, visibility
+- **Updated:** 2026-12-22T06:31:26Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Add docs/cdn-caching.md guide for Cloudflare, CloudFront, Vercel, Netlify, and Nginx cache headers](https://github.com/jeeem/chunk-reload/issues/118)
-- **Repository:** [jeeem/chunk-reload](https://github.com/jeeem/chunk-reload)
+## [Workflow request: sales call prep](https://github.com/aliazam1291/workflowstack/issues/1)
+- **Repository:** [aliazam1291/workflowstack](https://github.com/aliazam1291/workflowstack)
 - **Score:** 83/100
-- **Updated:** 2026-12-21T22:09:35Z
-- **Labels:** documentation, help wanted, good first issue
+- **Updated:** 2026-12-22T06:31:25Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Document interactive Windows net use one-liner in mounting docs and llms-full.txt](https://github.com/eOzkahq/HomeLab-Skill/issues/28)
-- **Repository:** [eOzkahq/HomeLab-Skill](https://github.com/eOzkahq/HomeLab-Skill)
+## [Campay connector (mobile money)](https://github.com/nativia-co/passerelle/issues/101)
+- **Repository:** [nativia-co/passerelle](https://github.com/nativia-co/passerelle)
 - **Score:** 83/100
-- **Updated:** 2026-12-21T21:51:44Z
-- **Labels:** good first issue, help wanted, type:docs, priority:P2-medium, component:cross-os, status:ready
+- **Updated:** 2026-12-22T06:27:01Z
+- **Labels:** enhancement, good first issue, help wanted, connector
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Fix duplicate matching IDs in the Node CSV export example](https://github.com/Afnan-0206/clarify-by-examples/issues/25)
+- **Repository:** [Afnan-0206/clarify-by-examples](https://github.com/Afnan-0206/clarify-by-examples)
+- **Score:** 83/100
+- **Updated:** 2026-12-22T06:21:16Z
+- **Labels:** bug, help wanted, good first issue, contributor task, testing
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Make the Python export example fail when no cases are collected](https://github.com/Afnan-0206/clarify-by-examples/issues/24)
+- **Repository:** [Afnan-0206/clarify-by-examples](https://github.com/Afnan-0206/clarify-by-examples)
+- **Score:** 83/100
+- **Updated:** 2026-12-22T06:21:13Z
+- **Labels:** help wanted, good first issue, contributor task, testing
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Show the active CSV order IDs in text alongside the playground grid](https://github.com/Afnan-0206/clarify-by-examples/issues/23)
+- **Repository:** [Afnan-0206/clarify-by-examples](https://github.com/Afnan-0206/clarify-by-examples)
+- **Score:** 83/100
+- **Updated:** 2026-12-22T06:21:09Z
+- **Labels:** accessibility, help wanted, good first issue, contributor task
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Show a complete custom decision file in the integration guide](https://github.com/Afnan-0206/clarify-by-examples/issues/3)
+- **Repository:** [Afnan-0206/clarify-by-examples](https://github.com/Afnan-0206/clarify-by-examples)
+- **Score:** 83/100
+- **Updated:** 2026-12-22T06:21:06Z
+- **Labels:** documentation, help wanted, good first issue, contributor task
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add a worked example for selecting rows across pages](https://github.com/Afnan-0206/clarify-by-examples/issues/2)
+- **Repository:** [Afnan-0206/clarify-by-examples](https://github.com/Afnan-0206/clarify-by-examples)
+- **Score:** 83/100
+- **Updated:** 2026-12-22T06:21:04Z
+- **Labels:** documentation, help wanted, good first issue, contributor task
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Which MCP updates would break your client? Open pilot for 20 developers and testers](https://github.com/Paraphern/rugsnare/issues/62)
+- **Repository:** [Paraphern/rugsnare](https://github.com/Paraphern/rugsnare)
+- **Score:** 83/100
+- **Updated:** 2026-12-22T06:14:44Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
@@ -182,74 +252,4 @@ Repositories checked for funding metadata: 12
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Konflux trial: compare vs GitHub runners and decide](https://github.com/projectbluefin/utah-packages/issues/1481)
-- **Repository:** [projectbluefin/utah-packages](https://github.com/projectbluefin/utah-packages)
-- **Score:** 82/100
-- **Updated:** 2026-12-21T15:03:14Z
-- **Labels:** enhancement, good first issue, help wanted, stage/010-actionable, stage/stalled, approved-direction, hive/partially-addressed
-- **Comments:** 29
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Show the time under the mouse to the millisecond when zoomed in](https://github.com/sstewart-architect/hallnotes/issues/49)
-- **Repository:** [sstewart-architect/hallnotes](https://github.com/sstewart-architect/hallnotes)
-- **Score:** 78/100
-- **Updated:** 2026-12-21T22:30:59Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Drag the music start, music end and applause duck lines on the waveform](https://github.com/sstewart-architect/hallnotes/issues/34)
-- **Repository:** [sstewart-architect/hallnotes](https://github.com/sstewart-architect/hallnotes)
-- **Score:** 78/100
-- **Updated:** 2026-12-21T22:30:55Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Render repairs again after repair.py changes (a version in the cache key)](https://github.com/sstewart-architect/hallnotes/issues/33)
-- **Repository:** [sstewart-architect/hallnotes](https://github.com/sstewart-architect/hallnotes)
-- **Score:** 78/100
-- **Updated:** 2026-12-21T22:30:53Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Test that every list file has its header](https://github.com/theokayco/privatize/issues/7)
-- **Repository:** [theokayco/privatize](https://github.com/theokayco/privatize)
-- **Score:** 78/100
-- **Updated:** 2026-12-21T22:24:57Z
-- **Labels:** good first issue, help wanted
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add Linux (.AppImage/.deb) and macOS (.dmg) build jobs to GitHub Actions](https://github.com/hilalhibrizii/ennoia/issues/3)
-- **Repository:** [hilalhibrizii/ennoia](https://github.com/hilalhibrizii/ennoia)
-- **Score:** 78/100
-- **Updated:** 2026-12-21T22:22:48Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add --json output mode to homelab-healthcheck.sh](https://github.com/eOzkahq/HomeLab-Skill/issues/29)
-- **Repository:** [eOzkahq/HomeLab-Skill](https://github.com/eOzkahq/HomeLab-Skill)
-- **Score:** 78/100
-- **Updated:** 2026-12-21T21:54:53Z
-- **Labels:** good first issue, help wanted, type:feature, priority:P2-medium, component:monitoring, status:ready
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata

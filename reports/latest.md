@@ -1,26 +1,96 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-22T16:42:12.951178+00:00
-Unique issues discovered: 201
+Generated: 2026-12-22T22:59:14.589378+00:00
+Unique issues discovered: 208
 Repositories checked for funding metadata: 12
 
-## [WebSocket and gRPC message log: the Copy button gives no feedback and can fail silently](https://github.com/kunalgoesbyken/gostman/issues/212)
-- **Repository:** [kunalgoesbyken/gostman](https://github.com/kunalgoesbyken/gostman)
+## [[good first issue, hacktoberfest] 🀄 Add new Dialect Entry 383 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36103)
+- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
 - **Score:** 99/100
-- **Updated:** 2026-12-22T16:40:21Z
-- **Labels:** bug, help wanted, good first issue
+- **Updated:** 2026-12-22T22:55:50Z
+- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
 - **Comments:** 1
-- **Stars:** 109
+- **Stars:** 4044
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: kunalgoesbyken
+- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
 
-## [[Template] Create a Brainstorming template](https://github.com/meshery/meshery/issues/12503)
-- **Repository:** [meshery/meshery](https://github.com/meshery/meshery)
+## [Prompts: warn about near-duplicate prompts before they are added](https://github.com/ansvisor/ansvisor/issues/3626)
+- **Repository:** [ansvisor/ansvisor](https://github.com/ansvisor/ansvisor)
+- **Score:** 99/100
+- **Updated:** 2026-12-22T22:51:20Z
+- **Labels:** enhancement, good first issue, help wanted, prompts
+- **Comments:** 1
+- **Stars:** 284
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: ansvisor
+
+## [راجع النصوص البنغالية الجديدة / Review the new Bengali strings](https://github.com/jssrom/kashif/issues/39)
+- **Repository:** [jssrom/kashif](https://github.com/jssrom/kashif)
 - **Score:** 95/100
-- **Updated:** 2026-12-22T16:36:27Z
-- **Labels:** kind/enhancement, help wanted, good first issue, issue/willfix, component/extensions, type/visual-design
-- **Comments:** 23
-- **Stars:** 12629
+- **Updated:** 2026-12-22T22:49:35Z
+- **Labels:** documentation, help wanted, good first issue, translation, no code needed
+- **Comments:** 4
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [راجع الترجمة الفلبينية / Review the Filipino translation](https://github.com/jssrom/kashif/issues/9)
+- **Repository:** [jssrom/kashif](https://github.com/jssrom/kashif)
+- **Score:** 95/100
+- **Updated:** 2026-12-22T22:49:34Z
+- **Labels:** documentation, help wanted, good first issue, translation, no code needed
+- **Comments:** 4
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [راجع الترجمة الهندية / Review the Hindi translation](https://github.com/jssrom/kashif/issues/8)
+- **Repository:** [jssrom/kashif](https://github.com/jssrom/kashif)
+- **Score:** 95/100
+- **Updated:** 2026-12-22T22:49:34Z
+- **Labels:** documentation, help wanted, good first issue, translation, no code needed
+- **Comments:** 4
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [راجع الترجمة الأردية / Review the Urdu translation](https://github.com/jssrom/kashif/issues/7)
+- **Repository:** [jssrom/kashif](https://github.com/jssrom/kashif)
+- **Score:** 95/100
+- **Updated:** 2026-12-22T22:49:33Z
+- **Labels:** documentation, help wanted, good first issue, translation, no code needed
+- **Comments:** 4
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Help Wanted] Cap. 41 Insurance Authority Policyholders' Levy Caps (HK$100 Life / HK$5,000 General, >12m Pro-Rata) & HKMA Code s. 32.3 HK$500 Card Liability Cap (Python + Lean 4)](https://github.com/DUCKJAIII/hk-rules-mcp/issues/192)
+- **Repository:** [DUCKJAIII/hk-rules-mcp](https://github.com/DUCKJAIII/hk-rules-mcp)
+- **Score:** 95/100
+- **Updated:** 2026-12-22T22:37:05Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 3
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Help Wanted] Cap. 115A Specified Talent & Capital Scheme Two-Tier Visa Fees (26 Feb 2025 HK$600 Application + HK$600 / HK$1,300 180-Day Issuance Cliff) (Python + Lean 4)](https://github.com/DUCKJAIII/hk-rules-mcp/issues/200)
+- **Repository:** [DUCKJAIII/hk-rules-mcp](https://github.com/DUCKJAIII/hk-rules-mcp)
+- **Score:** 95/100
+- **Updated:** 2026-12-22T22:37:04Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 3
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [🔧 Repository: Community Maintainer Owned Plugin Migration from Material UI (MUI) to Backstage UI (BUI)](https://github.com/backstage/community-plugins/issues/7869)
+- **Repository:** [backstage/community-plugins](https://github.com/backstage/community-plugins)
+- **Score:** 95/100
+- **Updated:** 2026-12-22T18:38:49Z
+- **Labels:** good first issue, help wanted
+- **Comments:** 15
+- **Stars:** 433
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -40,67 +110,77 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-21T17:02:49Z
 - **Labels:** bug, help wanted, good first issue, priority/P2, area/frontend, Stellar Wave
 - **Comments:** 13
-- **Stars:** 6
+- **Stars:** 7
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Cookies: ask before "Clear all" deletes every stored cookie](https://github.com/kunalgoesbyken/gostman/issues/207)
-- **Repository:** [kunalgoesbyken/gostman](https://github.com/kunalgoesbyken/gostman)
-- **Score:** 91/100
-- **Updated:** 2026-12-22T16:37:50Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[outreach] Document the Service Topology card (Services suite, card 6, the SVG graph specimen) in docs/components/ (good first issue)](https://github.com/kubestellar/console/issues/26340)
+## [[outreach] Document the Event Summary card (Alerts suite, card 5; the event family's last undocumented card) in docs/components/ (good first issue)](https://github.com/kubestellar/console/issues/26349)
 - **Repository:** [kubestellar/console](https://github.com/kubestellar/console)
 - **Score:** 91/100
-- **Updated:** 2026-12-22T16:34:50Z
-- **Labels:** good first issue, help wanted, stage/010-actionable, agent/outreach
+- **Updated:** 2026-12-22T22:58:41Z
+- **Labels:** good first issue, help wanted, hive/claimed-by-scanner, agent/outreach
 - **Comments:** 1
 - **Stars:** 161
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Replace Native Alerts with Sonner Toasts](https://github.com/shivanginigupta573-dev/Study-Sphere/issues/20)
-- **Repository:** [shivanginigupta573-dev/Study-Sphere](https://github.com/shivanginigupta573-dev/Study-Sphere)
+## [[outreach] Refresh the BFE install mission: every image pin is a phantom Docker Hub tag (the project publishes to ghcr.io) (good first issue)](https://github.com/kubestellar/console-kb/issues/4405)
+- **Repository:** [kubestellar/console-kb](https://github.com/kubestellar/console-kb)
 - **Score:** 91/100
-- **Updated:** 2026-12-22T16:31:40Z
-- **Labels:** help wanted, good first issue, frontend, Easy
-- **Comments:** 1
-- **Stars:** 5
+- **Updated:** 2026-12-22T22:45:27Z
+- **Labels:** good first issue, help wanted, agent/outreach
+- **Comments:** 2
+- **Stars:** 11
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Environments: the copy's name is always "... copy", and a blanked name field stays blank](https://github.com/kunalgoesbyken/gostman/issues/213)
+## [Add a branded not-found page to the marketing site](https://github.com/stelfin/stelfin/issues/74)
+- **Repository:** [stelfin/stelfin](https://github.com/stelfin/stelfin)
+- **Score:** 91/100
+- **Updated:** 2026-12-22T22:39:36Z
+- **Labels:** enhancement, good first issue, help wanted, area: marketing, difficulty: easy, Stellar Wave
+- **Comments:** 1
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Good First Issue] Add a suspicious-fixture writing tip [MC-008]](https://github.com/Berserk-hub150/skillhawk/issues/329)
+- **Repository:** [Berserk-hub150/skillhawk](https://github.com/Berserk-hub150/skillhawk)
+- **Score:** 91/100
+- **Updated:** 2026-12-22T22:18:27Z
+- **Labels:** enhancement, help wanted, good first issue, community, low hanging fruit, up-for-grabs, first-timers-only, micro-contribution, type: task, beginner-friendly, category:fixtures
+- **Comments:** 2
+- **Stars:** 123
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add cited cloud price rows for DetectPHI and Sensitive Data Protection](https://github.com/maziyarpanahi/openmed/issues/4980)
+- **Repository:** [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed)
+- **Score:** 91/100
+- **Updated:** 2026-12-22T20:48:46Z
+- **Labels:** help wanted, good first issue, improvement, P2, roadmap-v5
+- **Comments:** 1
+- **Stars:** 6304
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Docs: fix two broken links and the list of scanned token formats](https://github.com/kunalgoesbyken/gostman/issues/157)
 - **Repository:** [kunalgoesbyken/gostman](https://github.com/kunalgoesbyken/gostman)
 - **Score:** 91/100
-- **Updated:** 2026-12-22T16:30:11Z
-- **Labels:** bug, help wanted, good first issue
+- **Updated:** 2026-12-22T19:06:37Z
+- **Labels:** documentation, help wanted, good first issue
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Docs/CLI]: Remove stale Kotlin question-mode exclusion and document archify changes in --help](https://github.com/tt-a1i/archify/issues/2082)
-- **Repository:** [tt-a1i/archify](https://github.com/tt-a1i/archify)
+## [[Good first issue] Show why one passing rule and one unchecked rule leave a scan incomplete](https://github.com/invicton/bakex/issues/130)
+- **Repository:** [invicton/bakex](https://github.com/invicton/bakex)
 - **Score:** 91/100
-- **Updated:** 2026-12-22T16:23:18Z
-- **Labels:** documentation, help wanted, good first issue, ready-for-agent, accepted
+- **Updated:** 2026-12-22T17:23:14Z
+- **Labels:** documentation, help wanted, good first issue
 - **Comments:** 1
-- **Stars:** 113305
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add profile and logout access to the mobile navigation](https://github.com/jayraj175coder/HireSenseAi/issues/16)
-- **Repository:** [jayraj175coder/HireSenseAi](https://github.com/jayraj175coder/HireSenseAi)
-- **Score:** 91/100
-- **Updated:** 2026-12-22T16:14:10Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 4
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -110,17 +190,7 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-22T16:07:33Z
 - **Labels:** good first issue, help wanted, pain-digest, agent-welcome
 - **Comments:** 1
-- **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add rule terraform/public-bucket-acl (public S3 bucket ACL)](https://github.com/draarivpatel-ui/sentinel-lint/issues/4)
-- **Repository:** [draarivpatel-ui/sentinel-lint](https://github.com/draarivpatel-ui/sentinel-lint)
-- **Score:** 91/100
-- **Updated:** 2026-12-22T15:15:21Z
-- **Labels:** help wanted, good first issue, difficulty: easy
-- **Comments:** 1
-- **Stars:** 1
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -130,26 +200,16 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-22T14:01:23Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 2
-- **Stars:** 289
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Document interactive Windows net use one-liner in mounting docs and llms-full.txt](https://github.com/eOzkahq/HomeLab-Skill/issues/28)
-- **Repository:** [eOzkahq/HomeLab-Skill](https://github.com/eOzkahq/HomeLab-Skill)
-- **Score:** 91/100
-- **Updated:** 2026-12-22T05:46:31Z
-- **Labels:** good first issue, help wanted, type:docs, priority:P2-medium, component:cross-os, status:ready
-- **Comments:** 1
-- **Stars:** 3
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Tests] v6 test failure on 7c4a838](https://github.com/hivecommons/hive/issues/26010)
-- **Repository:** [hivecommons/hive](https://github.com/hivecommons/hive)
+## [Proof read machine translations](https://github.com/cboard-org/cboard/issues/89)
+- **Repository:** [cboard-org/cboard](https://github.com/cboard-org/cboard)
 - **Score:** 90/100
-- **Updated:** 2026-12-22T16:39:31Z
-- **Labels:** good first issue, help wanted, kind/bug, ci-failure
-- **Comments:** 4
+- **Updated:** 2026-12-22T22:20:42Z
+- **Labels:** good first issue, help wanted, i18n
+- **Comments:** 59
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
@@ -184,72 +244,12 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Bug]: Make product card images clickable to open the Quick View modal on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/283)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-22T16:35:25Z
-- **Labels:** bug, help wanted, good first issue, frontend, ui/ux, testing
-- **Comments:** 1
+## [docs: document the check make target](https://github.com/soroworks/soroprobe/issues/465)
+- **Repository:** [soroworks/soroprobe](https://github.com/soroworks/soroprobe)
+- **Score:** 87/100
+- **Updated:** 2026-12-22T21:55:20Z
+- **Labels:** documentation, good first issue, help wanted, drips-wave, 100 points, Stellar Wave
+- **Comments:** 3
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Feature]: Add "Save for Later" list inside #cart-sidebar with one-click "Move to Cart" on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/284)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-22T16:35:07Z
-- **Labels:** enhancement, help wanted, good first issue, frontend, ui/ux
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[UI/UX]: Add accessible Checkout Progress Stepper (Cart → Checkout → Confirmation) on checkout.html and success.html](https://github.com/Ayaan-20-11/Zentro-/issues/285)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-22T16:34:57Z
-- **Labels:** accessibility, enhancement, help wanted, good first issue, frontend, ui/ux
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Feature]: Add optional Delivery Notes textarea with 200-character live counter on checkout.html and display safely on success.html](https://github.com/Ayaan-20-11/Zentro-/issues/286)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-22T16:34:46Z
-- **Labels:** enhancement, help wanted, good first issue, frontend, ui/ux
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[UI/UX]: Add interactive Zentro Bot reactions on index.html for inline validation errors and valid login](https://github.com/Ayaan-20-11/Zentro-/issues/287)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-22T16:34:35Z
-- **Labels:** enhancement, help wanted, good first issue, frontend, ui/ux
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[UI/UX]: Add celebratory reduced-motion-safe confetti burst on success.html order load](https://github.com/Ayaan-20-11/Zentro-/issues/288)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-22T16:34:07Z
-- **Labels:** accessibility, enhancement, help wanted, good first issue, frontend, ui/ux
-- **Comments:** 2
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [History: add a "Clear filters" button to the empty result of a search](https://github.com/kunalgoesbyken/gostman/issues/211)
-- **Repository:** [kunalgoesbyken/gostman](https://github.com/kunalgoesbyken/gostman)
-- **Score:** 86/100
-- **Updated:** 2026-12-22T16:33:28Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata

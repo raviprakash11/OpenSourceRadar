@@ -1,46 +1,26 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-23T13:38:20.275069+00:00
-Unique issues discovered: 224
+Generated: 2026-12-23T20:38:45.241236+00:00
+Unique issues discovered: 233
 Repositories checked for funding metadata: 12
 
-## [content(clf-c02): explain the wrong options in q179](https://github.com/nastaso/cloudcertprep/issues/522)
-- **Repository:** [nastaso/cloudcertprep](https://github.com/nastaso/cloudcertprep)
-- **Score:** 99/100
-- **Updated:** 2026-12-23T04:50:55Z
-- **Labels:** help wanted, good first issue, question-bank, questions:clf-c02, up-for-grabs
-- **Comments:** 1
-- **Stars:** 310
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** ko_fi: alexsantonastaso; github: [nastaso]
-
-## [Native speakers wanted: review the app in your language](https://github.com/Radovar-com/Codevalanche/issues/17)
-- **Repository:** [Radovar-com/Codevalanche](https://github.com/Radovar-com/Codevalanche)
-- **Score:** 95/100
-- **Updated:** 2026-12-23T13:37:24Z
-- **Labels:** good first issue, help wanted, translation
-- **Comments:** 6
-- **Stars:** 3
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Fix Conatiner size](https://github.com/meshery/play/issues/265)
-- **Repository:** [meshery/play](https://github.com/meshery/play)
-- **Score:** 95/100
-- **Updated:** 2026-12-23T13:31:53Z
-- **Labels:** good first issue, help wanted, kind/bug
+## [Test on XFCE, Cinnamon, COSMIC or Sway and report what doctor says](https://github.com/ajithakdev/claude-desktop-rpm/issues/15)
+- **Repository:** [ajithakdev/claude-desktop-rpm](https://github.com/ajithakdev/claude-desktop-rpm)
+- **Score:** 100/100
+- **Updated:** 2026-12-23T20:10:05Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 11
-- **Stars:** 131
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
+- **Stars:** 122
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** ko_fi: ajithakdev; custom: ["https://github.com/ajithakdev/claude-desktop-rpm#support"]
 
-## [HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛](https://github.com/XHToken/spark-ace-harness/issues/7)
-- **Repository:** [XHToken/spark-ace-harness](https://github.com/XHToken/spark-ace-harness)
+## [data: fix one official link reported as redirected](https://github.com/pacocartones/free-llm-api-hub/issues/1060)
+- **Repository:** [pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub)
 - **Score:** 95/100
-- **Updated:** 2026-12-23T13:23:12Z
-- **Labels:** good first issue, help wanted, area/community, bounty, effort/unknown, HER Hack-Astron, priority/p2, reward, risk/unknown, triage/core
-- **Comments:** 37
-- **Stars:** 151
+- **Updated:** 2026-12-23T19:43:19Z
+- **Labels:** help wanted, good first issue, SWoC27, Easy
+- **Comments:** 11
+- **Stars:** 216
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -74,11 +54,21 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Windows: skip or fix tests that assume a Unix shell, Unix binaries, or an unlocked SQLite file](https://github.com/rbalachandar/proef/issues/16)
-- **Repository:** [rbalachandar/proef](https://github.com/rbalachandar/proef)
+## [Test and document another S3-compatible store](https://github.com/slatedb/slatedb-etcd/issues/207)
+- **Repository:** [slatedb/slatedb-etcd](https://github.com/slatedb/slatedb-etcd)
 - **Score:** 91/100
-- **Updated:** 2026-12-23T13:30:10Z
+- **Updated:** 2026-12-23T19:44:37Z
 - **Labels:** help wanted, good first issue
+- **Comments:** 1
+- **Stars:** 74
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Pain digest: Workers and Pages runtime surprises: fetch 403s, Worker-to-Worker calls, usage spikes, project limits (10 reports)](https://github.com/AIKitLLC/cf-migration-toolkit-public/issues/17)
+- **Repository:** [AIKitLLC/cf-migration-toolkit-public](https://github.com/AIKitLLC/cf-migration-toolkit-public)
+- **Score:** 91/100
+- **Updated:** 2026-12-23T16:13:15Z
+- **Labels:** good first issue, help wanted, pain-digest, agent-welcome
 - **Comments:** 1
 - **Stars:** 0
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
@@ -114,14 +104,14 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [content(clf-c02): correct the AWS X-Ray sentence in the explanation of q991](https://github.com/nastaso/cloudcertprep/issues/521)
-- **Repository:** [nastaso/cloudcertprep](https://github.com/nastaso/cloudcertprep)
-- **Score:** 91/100
-- **Updated:** 2026-12-23T03:55:01Z
-- **Labels:** help wanted, good first issue, question-bank, questions:clf-c02, up-for-grabs
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+## [[TEST] Refactor test smells in unit tests](https://github.com/microsoft/apm/issues/3450)
+- **Repository:** [microsoft/apm](https://github.com/microsoft/apm)
+- **Score:** 90/100
+- **Updated:** 2026-12-23T20:25:47Z
+- **Labels:** help wanted, good first issue, type/feature, status/in-flight, priority/p3
+- **Comments:** 12
+- **Stars:** 4650
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
 ## [Adding probes to the cert-manager pods](https://github.com/cert-manager/cert-manager/issues/3103)
@@ -144,62 +134,32 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[outreach] contributor retention risk — 20 external PRs waiting, oldest 58 days with no merge path](https://github.com/kubestellar/kubestellar/issues/3814)
-- **Repository:** [kubestellar/kubestellar](https://github.com/kubestellar/kubestellar)
-- **Score:** 90/100
-- **Updated:** 2026-12-21T20:03:17Z
-- **Labels:** help wanted, priority/medium, kind/documentation, good first issue, stage/005-excluded
-- **Comments:** 3
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Website: Consolidate duplicative and unused CSS](https://github.com/meshery/meshery.io/issues/896)
-- **Repository:** [meshery/meshery.io](https://github.com/meshery/meshery.io)
-- **Score:** 87/100
-- **Updated:** 2026-12-23T13:31:39Z
-- **Labels:** kind/enhancement, good first issue, help wanted, issue/willfix, framework/jekyll, area/website, language/css
-- **Comments:** 30
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[P2] 语言模型列表获取成功但对话测试失败时缺少可操作诊断](https://github.com/ThinkFlowLab/OpenDirector/issues/1293)
-- **Repository:** [ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)
+## [CLI e assistente de IA não respondem sobre a NFS-e Nacional](https://github.com/felipesauer/monitor-sefaz/issues/469)
+- **Repository:** [felipesauer/monitor-sefaz](https://github.com/felipesauer/monitor-sefaz)
 - **Score:** 86/100
-- **Updated:** 2026-12-23T13:32:59Z
-- **Labels:** good first issue, help wanted, type:bug, area:provider, area:i18n, priority:p2, bot-reviewed, bot-developing
-- **Comments:** 2
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[shared-ci] suite failing across AI-native-Systems-Research/ascender](https://github.com/AI-native-Systems-Research/ascender/issues/488)
-- **Repository:** [AI-native-Systems-Research/ascender](https://github.com/AI-native-Systems-Research/ascender)
-- **Score:** 86/100
-- **Updated:** 2026-12-23T13:32:39Z
-- **Labels:** good first issue, help wanted, origin/governor, stage/010-actionable, agent/ci-maintainer, kind/bug
+- **Updated:** 2026-12-23T20:23:27Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Accept numeric zero strings like "0.0" when filtering free OpenRouter models](https://github.com/AryanPatelx/free-model-aggregator/issues/68)
-- **Repository:** [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator)
+## [Resumo diário não diz quais serviços estão fora do ar](https://github.com/felipesauer/monitor-sefaz/issues/471)
+- **Repository:** [felipesauer/monitor-sefaz](https://github.com/felipesauer/monitor-sefaz)
 - **Score:** 86/100
-- **Updated:** 2026-12-23T13:31:34Z
-- **Labels:** bug, help wanted, good first issue
+- **Updated:** 2026-12-23T20:23:07Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [🐞"YouTube Homepage 'Empty', Without video previews" [NOT WORKING]](https://github.com/code-charity/youtube/issues/4586)
-- **Repository:** [code-charity/youtube](https://github.com/code-charity/youtube)
+## [Add unit tests for the company name rules (company.NormalizeName)](https://github.com/hansjlachmann/goeasyerp/issues/396)
+- **Repository:** [hansjlachmann/goeasyerp](https://github.com/hansjlachmann/goeasyerp)
 - **Score:** 86/100
-- **Updated:** 2026-12-23T13:22:52Z
-- **Labels:** Bug, help wanted, good first issue, up-for-grabs
-- **Comments:** 2
+- **Updated:** 2026-12-23T20:14:39Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
@@ -224,31 +184,71 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [content(clf-c02): make the explanation of q970 match its options](https://github.com/nastaso/cloudcertprep/issues/523)
-- **Repository:** [nastaso/cloudcertprep](https://github.com/nastaso/cloudcertprep)
-- **Score:** 86/100
-- **Updated:** 2026-12-23T06:40:04Z
-- **Labels:** help wanted, good first issue, question-bank, questions:clf-c02, up-for-grabs
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add security check: Flask's debug mode is switched on in the code](https://github.com/ultradevx/oopsdex/issues/20)
-- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
+## [Add httptest-based tests for the REST API handlers in pkg/api](https://github.com/neul-labs/stratafs/issues/9)
+- **Repository:** [neul-labs/stratafs](https://github.com/neul-labs/stratafs)
 - **Score:** 83/100
-- **Updated:** 2026-12-23T13:24:35Z
-- **Labels:** help wanted, good first issue, new security check
+- **Updated:** 2026-12-23T20:21:59Z
+- **Labels:** good first issue, help wanted, agent-ready, track: agent-infra
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Add security check: Python loads YAML in a way that can run code](https://github.com/ultradevx/oopsdex/issues/19)
-- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
+## [Docs list GCS and Azure as supported backends, but both are placeholders that always error](https://github.com/neul-labs/stratafs/issues/15)
+- **Repository:** [neul-labs/stratafs](https://github.com/neul-labs/stratafs)
 - **Score:** 83/100
-- **Updated:** 2026-12-23T13:24:35Z
-- **Labels:** help wanted, good first issue, new security check
+- **Updated:** 2026-12-23T20:21:54Z
+- **Labels:** documentation, good first issue, help wanted, agent-ready, track: agent-infra
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Submit StrataFS to the mcp.so MCP directory](https://github.com/neul-labs/stratafs/issues/42)
+- **Repository:** [neul-labs/stratafs](https://github.com/neul-labs/stratafs)
+- **Score:** 83/100
+- **Updated:** 2026-12-23T20:21:45Z
+- **Labels:** good first issue, help wanted, listing, track: docs-and-content
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add StrataFS to punkpeye/awesome-mcp-servers](https://github.com/neul-labs/stratafs/issues/41)
+- **Repository:** [neul-labs/stratafs](https://github.com/neul-labs/stratafs)
+- **Score:** 83/100
+- **Updated:** 2026-12-23T20:21:41Z
+- **Labels:** good first issue, help wanted, listing, track: docs-and-content
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [List StrataFS on Glama's MCP server directory and link it from the README](https://github.com/neul-labs/stratafs/issues/40)
+- **Repository:** [neul-labs/stratafs](https://github.com/neul-labs/stratafs)
+- **Score:** 83/100
+- **Updated:** 2026-12-23T20:21:37Z
+- **Labels:** good first issue, help wanted, listing, track: docs-and-content
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Remove the unused internal/utils chunker](https://github.com/neul-labs/stratafs/issues/10)
+- **Repository:** [neul-labs/stratafs](https://github.com/neul-labs/stratafs)
+- **Score:** 83/100
+- **Updated:** 2026-12-23T20:20:25Z
+- **Labels:** good first issue, help wanted, chore, agent-ready, track: agent-infra
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Try the Cursor adapter on a real install](https://github.com/YashasviThakur/agent-huddle/issues/2)
+- **Repository:** [YashasviThakur/agent-huddle](https://github.com/YashasviThakur/agent-huddle)
+- **Score:** 83/100
+- **Updated:** 2026-12-23T20:14:41Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week

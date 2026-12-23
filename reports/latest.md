@@ -1,7 +1,7 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-23T05:53:21.470353+00:00
-Unique issues discovered: 199
+Generated: 2026-12-23T13:38:20.275069+00:00
+Unique issues discovered: 224
 Repositories checked for funding metadata: 12
 
 ## [content(clf-c02): explain the wrong options in q179](https://github.com/nastaso/cloudcertprep/issues/522)
@@ -10,19 +10,39 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-23T04:50:55Z
 - **Labels:** help wanted, good first issue, question-bank, questions:clf-c02, up-for-grabs
 - **Comments:** 1
-- **Stars:** 307
+- **Stars:** 310
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
 - **Funding signals:** ko_fi: alexsantonastaso; github: [nastaso]
 
-## [Docs: fix two broken links and the list of scanned token formats](https://github.com/kunalgoesbyken/gostman/issues/157)
-- **Repository:** [kunalgoesbyken/gostman](https://github.com/kunalgoesbyken/gostman)
-- **Score:** 99/100
-- **Updated:** 2026-12-22T19:06:37Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 110
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: kunalgoesbyken
+## [Native speakers wanted: review the app in your language](https://github.com/Radovar-com/Codevalanche/issues/17)
+- **Repository:** [Radovar-com/Codevalanche](https://github.com/Radovar-com/Codevalanche)
+- **Score:** 95/100
+- **Updated:** 2026-12-23T13:37:24Z
+- **Labels:** good first issue, help wanted, translation
+- **Comments:** 6
+- **Stars:** 3
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Fix Conatiner size](https://github.com/meshery/play/issues/265)
+- **Repository:** [meshery/play](https://github.com/meshery/play)
+- **Score:** 95/100
+- **Updated:** 2026-12-23T13:31:53Z
+- **Labels:** good first issue, help wanted, kind/bug
+- **Comments:** 11
+- **Stars:** 131
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛](https://github.com/XHToken/spark-ace-harness/issues/7)
+- **Repository:** [XHToken/spark-ace-harness](https://github.com/XHToken/spark-ace-harness)
+- **Score:** 95/100
+- **Updated:** 2026-12-23T13:23:12Z
+- **Labels:** good first issue, help wanted, area/community, bounty, effort/unknown, HER Hack-Astron, priority/p2, reward, risk/unknown, triage/core
+- **Comments:** 37
+- **Stars:** 151
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
 
 ## [Render the status-page price list from API pricing metadata](https://github.com/Flamki/stellarmind/issues/169)
 - **Repository:** [Flamki/stellarmind](https://github.com/Flamki/stellarmind)
@@ -54,33 +74,43 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Update connector comments for off-chain grants and shared limits](https://github.com/stelfin/stelfin/issues/52)
-- **Repository:** [stelfin/stelfin](https://github.com/stelfin/stelfin)
+## [Windows: skip or fix tests that assume a Unix shell, Unix binaries, or an unlocked SQLite file](https://github.com/rbalachandar/proef/issues/16)
+- **Repository:** [rbalachandar/proef](https://github.com/rbalachandar/proef)
 - **Score:** 91/100
-- **Updated:** 2026-12-23T05:49:48Z
-- **Labels:** documentation, good first issue, help wanted, area: connectors, difficulty: easy, Stellar Wave
+- **Updated:** 2026-12-23T13:30:10Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 1
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Good first issue] Show why one passing rule and one unchecked rule leave a scan incomplete](https://github.com/invicton/bakex/issues/130)
+- **Repository:** [invicton/bakex](https://github.com/invicton/bakex)
+- **Score:** 91/100
+- **Updated:** 2026-12-23T13:07:08Z
+- **Labels:** documentation, help wanted, good first issue
+- **Comments:** 1
+- **Stars:** 5
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
+- **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
+- **Score:** 91/100
+- **Updated:** 2026-12-23T10:45:04Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 2
-- **Stars:** 1
+- **Stars:** 289
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [feat(vfe): improve telemetry import report scanability, disabled Agent labels, and zh-CN copy](https://github.com/antgroup/ai-vision/issues/491)
-- **Repository:** [antgroup/ai-vision](https://github.com/antgroup/ai-vision)
+## [Sync CONTRIBUTING.md test commands with CI, document env overrides, and generalize GLM-5.3 banners](https://github.com/omerdeb/colab-llm-launcher/issues/19)
+- **Repository:** [omerdeb/colab-llm-launcher](https://github.com/omerdeb/colab-llm-launcher)
 - **Score:** 91/100
-- **Updated:** 2026-12-23T05:49:47Z
-- **Labels:** enhancement, good first issue, help wanted, area: traces
+- **Updated:** 2026-12-23T09:50:13Z
+- **Labels:** documentation, help wanted, good first issue
 - **Comments:** 1
-- **Stars:** 87
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [extraVolumes and extraVolumeMounts are not applied to the klusterlet-agent Deployment](https://github.com/open-cluster-management-io/ocm/issues/1892)
-- **Repository:** [open-cluster-management-io/ocm](https://github.com/open-cluster-management-io/ocm)
-- **Score:** 91/100
-- **Updated:** 2026-12-23T05:36:46Z
-- **Labels:** bug, good first issue, help wanted
-- **Comments:** 1
-- **Stars:** 1157
+- **Stars:** 4
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -91,26 +121,6 @@ Repositories checked for funding metadata: 12
 - **Labels:** help wanted, good first issue, question-bank, questions:clf-c02, up-for-grabs
 - **Comments:** 1
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [docs(github): name Microsoft in the "Report a question error" form](https://github.com/nastaso/cloudcertprep/issues/527)
-- **Repository:** [nastaso/cloudcertprep](https://github.com/nastaso/cloudcertprep)
-- **Score:** 91/100
-- **Updated:** 2026-12-23T02:50:28Z
-- **Labels:** help wanted, good first issue, docs, up-for-grabs
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add cited cloud price rows for DetectPHI and Sensitive Data Protection](https://github.com/maziyarpanahi/openmed/issues/4980)
-- **Repository:** [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed)
-- **Score:** 91/100
-- **Updated:** 2026-12-22T20:48:46Z
-- **Labels:** help wanted, good first issue, improvement, P2, roadmap-v5
-- **Comments:** 1
-- **Stars:** 6304
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -130,7 +140,7 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-22T04:08:59Z
 - **Labels:** documentation, good first issue, help wanted
 - **Comments:** 8
-- **Stars:** 1
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -140,115 +150,105 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-21T20:03:17Z
 - **Labels:** help wanted, priority/medium, kind/documentation, good first issue, stage/005-excluded
 - **Comments:** 3
-- **Stars:** 735
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Feature]: Add Grid / List view toggle for the product catalog with localStorage persistence on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/68)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+## [Website: Consolidate duplicative and unused CSS](https://github.com/meshery/meshery.io/issues/896)
+- **Repository:** [meshery/meshery.io](https://github.com/meshery/meshery.io)
+- **Score:** 87/100
+- **Updated:** 2026-12-23T13:31:39Z
+- **Labels:** kind/enhancement, good first issue, help wanted, issue/willfix, framework/jekyll, area/website, language/css
+- **Comments:** 30
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[P2] 语言模型列表获取成功但对话测试失败时缺少可操作诊断](https://github.com/ThinkFlowLab/OpenDirector/issues/1293)
+- **Repository:** [ThinkFlowLab/OpenDirector](https://github.com/ThinkFlowLab/OpenDirector)
 - **Score:** 86/100
-- **Updated:** 2026-12-23T05:43:14Z
+- **Updated:** 2026-12-23T13:32:59Z
+- **Labels:** good first issue, help wanted, type:bug, area:provider, area:i18n, priority:p2, bot-reviewed, bot-developing
+- **Comments:** 2
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[shared-ci] suite failing across AI-native-Systems-Research/ascender](https://github.com/AI-native-Systems-Research/ascender/issues/488)
+- **Repository:** [AI-native-Systems-Research/ascender](https://github.com/AI-native-Systems-Research/ascender)
+- **Score:** 86/100
+- **Updated:** 2026-12-23T13:32:39Z
+- **Labels:** good first issue, help wanted, origin/governor, stage/010-actionable, agent/ci-maintainer, kind/bug
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Accept numeric zero strings like "0.0" when filtering free OpenRouter models](https://github.com/AryanPatelx/free-model-aggregator/issues/68)
+- **Repository:** [AryanPatelx/free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator)
+- **Score:** 86/100
+- **Updated:** 2026-12-23T13:31:34Z
+- **Labels:** bug, help wanted, good first issue
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [🐞"YouTube Homepage 'Empty', Without video previews" [NOT WORKING]](https://github.com/code-charity/youtube/issues/4586)
+- **Repository:** [code-charity/youtube](https://github.com/code-charity/youtube)
+- **Score:** 86/100
+- **Updated:** 2026-12-23T13:22:52Z
+- **Labels:** Bug, help wanted, good first issue, up-for-grabs
+- **Comments:** 2
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add mocked behavioral tests for launch.sh, tunnel.sh, and stop.sh in CI](https://github.com/omerdeb/colab-llm-launcher/issues/26)
+- **Repository:** [omerdeb/colab-llm-launcher](https://github.com/omerdeb/colab-llm-launcher)
+- **Score:** 86/100
+- **Updated:** 2026-12-23T10:37:25Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Feature]: Add "Continue as Guest" quick-entry option on index.html](https://github.com/Ayaan-20-11/Zentro-/issues/58)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
+## [Add --stream SSE check, --model override, and --json summary output to test_api.sh](https://github.com/omerdeb/colab-llm-launcher/issues/24)
+- **Repository:** [omerdeb/colab-llm-launcher](https://github.com/omerdeb/colab-llm-launcher)
 - **Score:** 86/100
-- **Updated:** 2026-12-23T05:38:07Z
+- **Updated:** 2026-12-23T10:01:47Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Test] 补充文件夹第二批读取失败的测试 / Cover a failed second directory batch](https://github.com/corpdock-ai/corpdock/issues/33)
-- **Repository:** [corpdock-ai/corpdock](https://github.com/corpdock-ai/corpdock)
+## [content(clf-c02): make the explanation of q970 match its options](https://github.com/nastaso/cloudcertprep/issues/523)
+- **Repository:** [nastaso/cloudcertprep](https://github.com/nastaso/cloudcertprep)
 - **Score:** 86/100
-- **Updated:** 2026-12-23T05:20:12Z
-- **Labels:** help wanted, good first issue, frontend, testing, rag, difficulty: easy
+- **Updated:** 2026-12-23T06:40:04Z
+- **Labels:** help wanted, good first issue, question-bank, questions:clf-c02, up-for-grabs
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Enrich SN113 Elo — add public data artifact](https://github.com/JSONbored/metagraphed/issues/14190)
-- **Repository:** [JSONbored/metagraphed](https://github.com/JSONbored/metagraphed)
+## [Add security check: Flask's debug mode is switched on in the code](https://github.com/ultradevx/oopsdex/issues/20)
+- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
 - **Score:** 83/100
-- **Updated:** 2026-12-23T05:52:28Z
-- **Labels:** gittensor:priority, help wanted, good first issue
+- **Updated:** 2026-12-23T13:24:35Z
+- **Labels:** help wanted, good first issue, new security check
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Enrich SN99 Axonry — add public data artifact](https://github.com/JSONbored/metagraphed/issues/14189)
-- **Repository:** [JSONbored/metagraphed](https://github.com/JSONbored/metagraphed)
+## [Add security check: Python loads YAML in a way that can run code](https://github.com/ultradevx/oopsdex/issues/19)
+- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
 - **Score:** 83/100
-- **Updated:** 2026-12-23T05:52:28Z
-- **Labels:** gittensor:priority, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Enrich SN76 Ormas — add public API endpoint](https://github.com/JSONbored/metagraphed/issues/14192)
-- **Repository:** [JSONbored/metagraphed](https://github.com/JSONbored/metagraphed)
-- **Score:** 83/100
-- **Updated:** 2026-12-23T05:52:28Z
-- **Labels:** gittensor:priority, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Enrich SN26 Pocket — add public data artifact](https://github.com/JSONbored/metagraphed/issues/14191)
-- **Repository:** [JSONbored/metagraphed](https://github.com/JSONbored/metagraphed)
-- **Score:** 83/100
-- **Updated:** 2026-12-23T05:52:28Z
-- **Labels:** gittensor:priority, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Enrich SN58 Attune — add public API endpoint](https://github.com/JSONbored/metagraphed/issues/14186)
-- **Repository:** [JSONbored/metagraphed](https://github.com/JSONbored/metagraphed)
-- **Score:** 83/100
-- **Updated:** 2026-12-23T05:52:27Z
-- **Labels:** gittensor:priority, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Enrich SN137 Prexon AI — add public API endpoint](https://github.com/JSONbored/metagraphed/issues/14187)
-- **Repository:** [JSONbored/metagraphed](https://github.com/JSONbored/metagraphed)
-- **Score:** 83/100
-- **Updated:** 2026-12-23T05:52:27Z
-- **Labels:** gittensor:priority, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Enrich SN86 RacksDock — add public API endpoint + OpenAPI/Swagger spec](https://github.com/JSONbored/metagraphed/issues/14188)
-- **Repository:** [JSONbored/metagraphed](https://github.com/JSONbored/metagraphed)
-- **Score:** 83/100
-- **Updated:** 2026-12-23T05:52:27Z
-- **Labels:** gittensor:priority, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Enrich SN108 ChipForge — add public API endpoint + public data artifact](https://github.com/JSONbored/metagraphed/issues/14181)
-- **Repository:** [JSONbored/metagraphed](https://github.com/JSONbored/metagraphed)
-- **Score:** 83/100
-- **Updated:** 2026-12-23T05:52:26Z
-- **Labels:** gittensor:priority, help wanted, good first issue
+- **Updated:** 2026-12-23T13:24:35Z
+- **Labels:** help wanted, good first issue, new security check
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week

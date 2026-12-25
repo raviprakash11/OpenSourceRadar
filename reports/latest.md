@@ -1,253 +1,253 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-25T10:20:49.145488+00:00
-Unique issues discovered: 203
+Generated: 2026-12-25T18:40:53.174526+00:00
+Unique issues discovered: 198
 Repositories checked for funding metadata: 12
 
-## [Add sound type annotations: data, evaluation, and objectives](https://github.com/NVIDIA-NeMo/Automodel/issues/4614)
-- **Repository:** [NVIDIA-NeMo/Automodel](https://github.com/NVIDIA-NeMo/Automodel)
-- **Score:** 95/100
-- **Updated:** 2026-12-25T10:11:52Z
-- **Labels:** good first issue, help wanted, PoR
-- **Comments:** 26
-- **Stars:** 1181
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Warn or refuse Java Hudi configs that hudi-rs accepts but does not apply](https://github.com/apache/hudi-rs/issues/1475)
-- **Repository:** [apache/hudi-rs](https://github.com/apache/hudi-rs)
-- **Score:** 95/100
-- **Updated:** 2026-12-25T09:45:57Z
-- **Labels:** bug, good first issue, help wanted, rust, p1
-- **Comments:** 5
-- **Stars:** 288
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Help wanted: build safer, genuinely interactive product demos](https://github.com/Axiki/apptwin/issues/1)
-- **Repository:** [Axiki/apptwin](https://github.com/Axiki/apptwin)
-- **Score:** 95/100
-- **Updated:** 2026-12-25T09:26:39Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 3
-- **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Match visible sharing buttons to their spoken names and copy feedback](https://github.com/6529-Collections/6529-translate/issues/91)
-- **Repository:** [6529-Collections/6529-translate](https://github.com/6529-Collections/6529-translate)
-- **Score:** 95/100
-- **Updated:** 2026-12-25T09:24:48Z
-- **Labels:** good first issue, help wanted
-- **Comments:** 50
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Check artwork credits and captions with and without an artist](https://github.com/6529-Collections/6529-translate/issues/89)
-- **Repository:** [6529-Collections/6529-translate](https://github.com/6529-Collections/6529-translate)
-- **Score:** 95/100
-- **Updated:** 2026-12-25T09:24:45Z
-- **Labels:** good first issue, help wanted
-- **Comments:** 146
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Check how search reads zero, one and many results aloud](https://github.com/6529-Collections/6529-translate/issues/88)
-- **Repository:** [6529-Collections/6529-translate](https://github.com/6529-Collections/6529-translate)
-- **Score:** 95/100
-- **Updated:** 2026-12-25T09:24:42Z
-- **Labels:** good first issue, help wanted
-- **Comments:** 145
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [feat: 支持仅使用 AGENTS.md 管理 Claude Code 的项目规则](https://github.com/rpamis/comet/issues/663)
-- **Repository:** [rpamis/comet](https://github.com/rpamis/comet)
-- **Score:** 91/100
-- **Updated:** 2026-12-25T09:54:48Z
-- **Labels:** enhancement, good first issue, help wanted, area:cli
+## [worker.ServiceBase#onGetVersion reverses resolve(msg, data) arguments](https://github.com/neomjs/neo/issues/24898)
+- **Repository:** [neomjs/neo](https://github.com/neomjs/neo)
+- **Score:** 99/100
+- **Updated:** 2026-12-25T18:40:21Z
+- **Labels:** bug, help wanted, good first issue, ai, core
 - **Comments:** 1
-- **Stars:** 3347
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Stars:** 3361
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [tobiu]
+
+## [[good first issue, hacktoberfest] 🏯 Add new Example Sentence 1140 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36303)
+- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
+- **Score:** 99/100
+- **Updated:** 2026-12-25T18:31:18Z
+- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- **Comments:** 1
+- **Stars:** 4051
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
+
+## [[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Ikalus1988/MisakaNet/issues/6971)
+- **Repository:** [Ikalus1988/MisakaNet](https://github.com/Ikalus1988/MisakaNet)
+- **Score:** 95/100
+- **Updated:** 2026-12-25T12:44:16Z
+- **Labels:** help wanted, good first issue, bounty, zero-bounty, docs-only, keep
+- **Comments:** 4
+- **Stars:** 548
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Give Gemini CLI its own pet and job title](https://github.com/bnhan2710/pixel-hq/issues/122)
-- **Repository:** [bnhan2710/pixel-hq](https://github.com/bnhan2710/pixel-hq)
+## [fix(decorators): fail closed when workspace_param receives a non-string non-None value in @guard_mcp_write](https://github.com/harsha6107/mcp-hitl-guard/issues/89)
+- **Repository:** [harsha6107/mcp-hitl-guard](https://github.com/harsha6107/mcp-hitl-guard)
 - **Score:** 91/100
-- **Updated:** 2026-12-25T09:12:51Z
+- **Updated:** 2026-12-25T18:36:16Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 1
-- **Stars:** 122
+- **Stars:** 0
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Tests: add a pass/fail trace pair for PV-009 (privacy pack: no raw personal data in third-party tool arguments)](https://github.com/srpadmanabhuni/agentest/issues/1366)
-- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+## [Fix alpha-channel seams instead of passing alpha through unchanged](https://github.com/RakTikoo/seamproof/issues/4)
+- **Repository:** [RakTikoo/seamproof](https://github.com/RakTikoo/seamproof)
 - **Score:** 91/100
-- **Updated:** 2026-12-25T09:06:09Z
+- **Updated:** 2026-12-25T18:35:21Z
 - **Labels:** help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [CI • Add least-privilege permissions, concurrency and timeouts to CI](https://github.com/0xMudit/x1-chat/issues/113)
+- **Repository:** [0xMudit/x1-chat](https://github.com/0xMudit/x1-chat)
+- **Score:** 91/100
+- **Updated:** 2026-12-25T18:30:13Z
+- **Labels:** help wanted, good first issue, ci
 - **Comments:** 1
-- **Stars:** 119
+- **Stars:** 0
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Tests: add a pass/fail trace pair for PV-013 (privacy pack: restore only tokens minted for that call)](https://github.com/srpadmanabhuni/agentest/issues/1370)
-- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+## [calendar week EventDragZone#dragEnd crashes on null newEndDate and latches keepStartDate](https://github.com/neomjs/neo/issues/24891)
+- **Repository:** [neomjs/neo](https://github.com/neomjs/neo)
 - **Score:** 91/100
-- **Updated:** 2026-12-25T08:27:19Z
-- **Labels:** help wanted, good first issue
+- **Updated:** 2026-12-25T18:26:44Z
+- **Labels:** bug, help wanted, good first issue, ai, core
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
-- **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
+## [CI • Add grouped Dependabot updates for root and website lockfiles](https://github.com/0xMudit/x1-chat/issues/115)
+- **Repository:** [0xMudit/x1-chat](https://github.com/0xMudit/x1-chat)
 - **Score:** 91/100
-- **Updated:** 2026-12-25T06:43:53Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 2
-- **Stars:** 289
+- **Updated:** 2026-12-25T18:23:41Z
+- **Labels:** help wanted, good first issue, ci
+- **Comments:** 1
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [List of Technology groups in different social media and messaging platforms](https://github.com/tuxstats/bd-linux-user-survey/issues/4)
-- **Repository:** [tuxstats/bd-linux-user-survey](https://github.com/tuxstats/bd-linux-user-survey)
+## [Redact Slack, Stripe, Google, GitLab and npm keys before they are stored](https://github.com/zeyadelshreef99/local-memory-bridge/issues/73)
+- **Repository:** [zeyadelshreef99/local-memory-bridge](https://github.com/zeyadelshreef99/local-memory-bridge)
+- **Score:** 91/100
+- **Updated:** 2026-12-25T17:38:36Z
+- **Labels:** bug, help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Pain digest: Workers and Pages runtime surprises: fetch 403s, Worker-to-Worker calls, usage spikes, project limits (10 reports)](https://github.com/AIKitLLC/cf-migration-toolkit-public/issues/17)
+- **Repository:** [AIKitLLC/cf-migration-toolkit-public](https://github.com/AIKitLLC/cf-migration-toolkit-public)
+- **Score:** 91/100
+- **Updated:** 2026-12-25T16:13:07Z
+- **Labels:** good first issue, help wanted, pain-digest, agent-welcome
+- **Comments:** 1
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Bounty: Design a Logo for ipaship ](https://github.com/atharvnaik1/ipaship-audit/issues/2)
+- **Repository:** [atharvnaik1/ipaship-audit](https://github.com/atharvnaik1/ipaship-audit)
 - **Score:** 90/100
-- **Updated:** 2026-12-24T06:53:52Z
-- **Labels:** documentation, good first issue, help wanted
-- **Comments:** 8
-- **Stars:** 2
+- **Updated:** 2026-12-25T18:30:22Z
+- **Labels:** help wanted, good first issue, bounty, design
+- **Comments:** 30
+- **Stars:** 71
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [`distill status` prints “1 tasks over 1 days” after the first capture](https://github.com/modelpath-dev/Distill/issues/84)
-- **Repository:** [modelpath-dev/Distill](https://github.com/modelpath-dev/Distill)
-- **Score:** 86/100
-- **Updated:** 2026-12-25T10:19:14Z
-- **Labels:** bug, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 5
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Show the key that `distill model set` expects in `distill model list`](https://github.com/modelpath-dev/Distill/issues/86)
-- **Repository:** [modelpath-dev/Distill](https://github.com/modelpath-dev/Distill)
-- **Score:** 86/100
-- **Updated:** 2026-12-25T10:16:47Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 2
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [An unquoted date in the config is turned into `{}` and reported as "received object"](https://github.com/nazarli-shabnam/devkit/issues/152)
+## [Duplicate database names are silently renamed `db_2`, and reordering them swaps data volumes](https://github.com/nazarli-shabnam/devkit/issues/138)
 - **Repository:** [nazarli-shabnam/devkit](https://github.com/nazarli-shabnam/devkit)
 - **Score:** 86/100
-- **Updated:** 2026-12-25T10:13:53Z
+- **Updated:** 2026-12-25T18:06:06Z
 - **Labels:** bug, help wanted, good first issue
 - **Comments:** 1
 - **Stars:** 41
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [usage: skip future-dated rows in Totals, strip leading UTF-8 BOM, and add fuzz tests](https://github.com/vshulcz/deja-vu/issues/6942)
-- **Repository:** [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
+## [Improve Java real-world resolution coverage (streams, lambdas, builders, Spring/Jakarta DI)](https://github.com/roshankumar0036singh/gographctx/issues/62)
+- **Repository:** [roshankumar0036singh/gographctx](https://github.com/roshankumar0036singh/gographctx)
 - **Score:** 86/100
-- **Updated:** 2026-12-25T10:07:32Z
-- **Labels:** bug, help wanted, good first issue
+- **Updated:** 2026-12-25T17:50:17Z
+- **Labels:** enhancement, help wanted, good first issue, easy, parser, resolver
 - **Comments:** 1
-- **Stars:** 1992
+- **Stars:** 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[bug] Account emails are sent without a Message-ID header](https://github.com/gombit-dev/gombit-forge/issues/261)
-- **Repository:** [gombit-dev/gombit-forge](https://github.com/gombit-dev/gombit-forge)
+## [Mask more token formats (one service per pull request)](https://github.com/ysb3996-blip/oops/issues/15)
+- **Repository:** [ysb3996-blip/oops](https://github.com/ysb3996-blip/oops)
 - **Score:** 86/100
-- **Updated:** 2026-12-25T10:02:20Z
-- **Labels:** bug, good first issue, help wanted
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [peers: strip UTF-8 BOM, reject malformed hosts on load, sanitize learned machine names, and add fuzz tests](https://github.com/vshulcz/deja-vu/issues/6943)
-- **Repository:** [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
-- **Score:** 86/100
-- **Updated:** 2026-12-25T10:01:02Z
-- **Labels:** bug, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [extensions/hermes: honor DEJA_BIN and well-known install paths when PATH lacks deja](https://github.com/vshulcz/deja-vu/issues/6945)
-- **Repository:** [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
-- **Score:** 86/100
-- **Updated:** 2026-12-25T10:00:57Z
-- **Labels:** bug, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [extensions/pi: expand tilde in DEJA_BIN, add Cargo and Linuxbrew paths, and strip BOM in prompt cache](https://github.com/vshulcz/deja-vu/issues/6947)
-- **Repository:** [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu)
-- **Score:** 86/100
-- **Updated:** 2026-12-25T09:53:14Z
-- **Labels:** bug, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add issue templates and a pull request template](https://github.com/EmmanuelEkundayo/Learn-Blazingly-Fast/issues/21)
-- **Repository:** [EmmanuelEkundayo/Learn-Blazingly-Fast](https://github.com/EmmanuelEkundayo/Learn-Blazingly-Fast)
-- **Score:** 86/100
-- **Updated:** 2026-12-25T09:19:21Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Feature]: Make navbar Zentro logo clickable to scroll to top and add footer quick-navigation links on home.html](https://github.com/Ayaan-20-11/Zentro-/issues/66)
-- **Repository:** [Ayaan-20-11/Zentro-](https://github.com/Ayaan-20-11/Zentro-)
-- **Score:** 86/100
-- **Updated:** 2026-12-25T09:04:01Z
+- **Updated:** 2026-12-25T13:55:10Z
 - **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
+- **Comments:** 2
+- **Stars:** 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [New rule: EXCEPT and INTERSECT treat NULL differently from NOT EXISTS and EXISTS](https://github.com/zuhalsicim/sql-rewrite-scorecard/issues/19)
-- **Repository:** [zuhalsicim/sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)
+## [form.field.trigger.Time crashes in construct on appName, value, or windowId](https://github.com/neomjs/neo/issues/24899)
+- **Repository:** [neomjs/neo](https://github.com/neomjs/neo)
 - **Score:** 83/100
-- **Updated:** 2026-12-25T10:09:34Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Validate folder and JSON input paths before importing model dependencies](https://github.com/modelpath-dev/Facematch/issues/8)
-- **Repository:** [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch)
-- **Score:** 83/100
-- **Updated:** 2026-12-25T10:06:44Z
-- **Labels:** bug, help wanted, good first issue
+- **Updated:** 2026-12-25T18:34:48Z
+- **Labels:** bug, help wanted, good first issue, ai, core
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Tests: add a pass/fail trace pair for NT-066 (opt-in a payment stays within the mandate's amount range and currency)](https://github.com/srpadmanabhuni/agentest/issues/1386)
-- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
+## [Tell us which MCP client you connected it to](https://github.com/shenrydev/GTMMCPserver/issues/2)
+- **Repository:** [shenrydev/GTMMCPserver](https://github.com/shenrydev/GTMMCPserver)
 - **Score:** 83/100
-- **Updated:** 2026-12-25T10:05:29Z
+- **Updated:** 2026-12-25T18:33:12Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Tell us which coding agent you used the skills with](https://github.com/shenrydev/gtm-agent-skills/issues/2)
+- **Repository:** [shenrydev/gtm-agent-skills](https://github.com/shenrydev/gtm-agent-skills)
+- **Score:** 83/100
+- **Updated:** 2026-12-25T18:33:11Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Try it on macOS and report what you see](https://github.com/shenrydev/gtm-agent-skills/issues/1)
+- **Repository:** [shenrydev/gtm-agent-skills](https://github.com/shenrydev/gtm-agent-skills)
+- **Score:** 83/100
+- **Updated:** 2026-12-25T18:33:10Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Examples gallery snippet](https://github.com/pro451/aegis-open-agentic-web/issues/10)
+- **Repository:** [pro451/aegis-open-agentic-web](https://github.com/pro451/aegis-open-agentic-web)
+- **Score:** 83/100
+- **Updated:** 2026-12-25T18:28:02Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Create a modern documentation website with GitHub Pages](https://github.com/tofuutils/tenv/issues/698)
+- **Repository:** [tofuutils/tenv](https://github.com/tofuutils/tenv)
+- **Score:** 83/100
+- **Updated:** 2026-12-25T18:00:16Z
+- **Labels:** documentation, enhancement, good first issue, help wanted
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add a beginner task for one "Beyond the 30" area, such as FinOps or platform engineering](https://github.com/anugurthi/devops_daily/issues/6)
+- **Repository:** [anugurthi/devops_daily](https://github.com/anugurthi/devops_daily)
+- **Score:** 83/100
+- **Updated:** 2026-12-25T15:56:08Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add a "Try it yourself" task for Azure or GCP](https://github.com/anugurthi/devops_daily/issues/5)
+- **Repository:** [anugurthi/devops_daily](https://github.com/anugurthi/devops_daily)
+- **Score:** 83/100
+- **Updated:** 2026-12-25T15:56:02Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add a "Try it yourself" task for GitLab CI](https://github.com/anugurthi/devops_daily/issues/4)
+- **Repository:** [anugurthi/devops_daily](https://github.com/anugurthi/devops_daily)
+- **Score:** 83/100
+- **Updated:** 2026-12-25T15:55:56Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add a real-world scenario to any persona](https://github.com/anugurthi/devops_daily/issues/3)
+- **Repository:** [anugurthi/devops_daily](https://github.com/anugurthi/devops_daily)
+- **Score:** 83/100
+- **Updated:** 2026-12-25T15:55:44Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Share your real DevOps day: add a short timeline from your own role](https://github.com/anugurthi/devops_daily/issues/2)
+- **Repository:** [anugurthi/devops_daily](https://github.com/anugurthi/devops_daily)
+- **Score:** 83/100
+- **Updated:** 2026-12-25T15:55:30Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked

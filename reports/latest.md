@@ -1,26 +1,36 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-27T13:04:26.731493+00:00
-Unique issues discovered: 216
+Generated: 2026-12-27T19:41:01.562888+00:00
+Unique issues discovered: 205
 Repositories checked for funding metadata: 12
+
+## [Update cancels with exit code 0 when input comes from /dev/null](https://github.com/devantler-tech/ksail/issues/9172)
+- **Repository:** [devantler-tech/ksail](https://github.com/devantler-tech/ksail)
+- **Score:** 98/100
+- **Updated:** 2026-12-27T11:57:09Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 3
+- **Stars:** 168
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [devantler-tech, devantler]
+
+## [HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛](https://github.com/XHToken/spark-ace-harness/issues/7)
+- **Repository:** [XHToken/spark-ace-harness](https://github.com/XHToken/spark-ace-harness)
+- **Score:** 95/100
+- **Updated:** 2026-12-27T19:23:09Z
+- **Labels:** good first issue, help wanted, area/community, bounty, effort/unknown, HER Hack-Astron, priority/p2, reward, risk/unknown, triage/core
+- **Comments:** 75
+- **Stars:** 203
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
 
 ## [Warn or refuse Java Hudi configs that hudi-rs accepts but does not apply](https://github.com/apache/hudi-rs/issues/1475)
 - **Repository:** [apache/hudi-rs](https://github.com/apache/hudi-rs)
 - **Score:** 95/100
-- **Updated:** 2026-12-27T11:21:41Z
+- **Updated:** 2026-12-27T15:33:03Z
 - **Labels:** bug, good first issue, help wanted, rust, p1
-- **Comments:** 13
+- **Comments:** 14
 - **Stars:** 289
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Catalog] Publish Cloudnative Apps to Catalog](https://github.com/meshery/meshery/issues/9282)
-- **Repository:** [meshery/meshery](https://github.com/meshery/meshery)
-- **Score:** 95/100
-- **Updated:** 2026-12-27T09:33:16Z
-- **Labels:** kind/enhancement, help wanted, good first issue, area/docs, kind/epic, issue/willfix, kubernetes, component/catalog
-- **Comments:** 17
-- **Stars:** 12708
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -44,53 +54,43 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Add isMinor(id, referenceDate?) helper](https://github.com/mohmad-dev/egypt-id-js/issues/84)
-- **Repository:** [mohmad-dev/egypt-id-js](https://github.com/mohmad-dev/egypt-id-js)
+## [Adapter: add a Haystack offline example for an empty tool-call run](https://github.com/srpadmanabhuni/agentest/issues/1529)
+- **Repository:** [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)
 - **Score:** 91/100
-- **Updated:** 2026-12-27T13:02:31Z
-- **Labels:** enhancement, help wanted, good first issue
+- **Updated:** 2026-12-27T19:32:09Z
+- **Labels:** help wanted, good first issue, adapter
 - **Comments:** 1
-- **Stars:** 1
+- **Stars:** 133
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Translate IngeCAD into your language — a language is one folder](https://github.com/ingelibre/ingecad/issues/8)
-- **Repository:** [ingelibre/ingecad](https://github.com/ingelibre/ingecad)
+## [Try it without hardware: a Wokwi simulation of the monitored device](https://github.com/CloudArchitect101/Cloud-Agentic-IoT/issues/181)
+- **Repository:** [CloudArchitect101/Cloud-Agentic-IoT](https://github.com/CloudArchitect101/Cloud-Agentic-IoT)
 - **Score:** 91/100
-- **Updated:** 2026-12-27T13:02:28Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 2
-- **Stars:** 192
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[P0] Verify Windows launch, assets and saves](https://github.com/atlasindeed/The-Black-Ledger/issues/3)
-- **Repository:** [atlasindeed/The-Black-Ledger](https://github.com/atlasindeed/The-Black-Ledger)
-- **Score:** 91/100
-- **Updated:** 2026-12-27T12:51:18Z
+- **Updated:** 2026-12-27T19:28:16Z
 - **Labels:** help wanted, good first issue
-- **Comments:** 2
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [A project at a drive or filesystem root is not found from its subfolders](https://github.com/nazarli-shabnam/devkit/issues/146)
-- **Repository:** [nazarli-shabnam/devkit](https://github.com/nazarli-shabnam/devkit)
-- **Score:** 91/100
-- **Updated:** 2026-12-27T12:43:10Z
-- **Labels:** bug, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 41
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Keep the previous report when no JSON applicants map to a role](https://github.com/modelpath-dev/Facematch/issues/41)
-- **Repository:** [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch)
-- **Score:** 91/100
-- **Updated:** 2026-12-27T12:03:11Z
-- **Labels:** bug, help wanted, good first issue
 - **Comments:** 1
 - **Stars:** 2
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Firmware: support a DHT22 as well as the DHT11](https://github.com/CloudArchitect101/Cloud-Agentic-IoT/issues/179)
+- **Repository:** [CloudArchitect101/Cloud-Agentic-IoT](https://github.com/CloudArchitect101/Cloud-Agentic-IoT)
+- **Score:** 91/100
+- **Updated:** 2026-12-27T19:27:12Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Pain digest: Workers and Pages runtime surprises: fetch 403s, Worker-to-Worker calls, usage spikes, project limits (10 reports)](https://github.com/AIKitLLC/cf-migration-toolkit-public/issues/17)
+- **Repository:** [AIKitLLC/cf-migration-toolkit-public](https://github.com/AIKitLLC/cf-migration-toolkit-public)
+- **Score:** 91/100
+- **Updated:** 2026-12-27T16:11:14Z
+- **Labels:** good first issue, help wanted, pain-digest, agent-welcome
+- **Comments:** 1
+- **Stars:** 0
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -124,131 +124,131 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Upgrade guide: document the admin email sent seven days after a release](https://github.com/ChurchCRM/docs.churchcrm.io/issues/529)
-- **Repository:** [ChurchCRM/docs.churchcrm.io](https://github.com/ChurchCRM/docs.churchcrm.io)
-- **Score:** 91/100
-- **Updated:** 2026-12-26T20:06:58Z
-- **Labels:** documentation, good first issue, help wanted, KWoC
+## [Refactor export to use streaming/multipart upload to prevent OOM on large datasets](https://github.com/flexprice/flexprice/issues/653)
+- **Repository:** [flexprice/flexprice](https://github.com/flexprice/flexprice)
+- **Score:** 90/100
+- **Updated:** 2026-12-27T15:57:40Z
+- **Labels:** enhancement, good first issue, help wanted, go, hacktoberfest
+- **Comments:** 4
+- **Stars:** 6862
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Good first issue] Add a test that PWA manifest shortcuts point to real routes](https://github.com/hasan2733/panic-support-website/issues/449)
+- **Repository:** [hasan2733/panic-support-website](https://github.com/hasan2733/panic-support-website)
+- **Score:** 86/100
+- **Updated:** 2026-12-27T19:38:46Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 1
-- **Stars:** 2
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Stars:** 7
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Help Wanted: Translations](https://github.com/andrew-blake/melcloudhome/issues/69)
-- **Repository:** [andrew-blake/melcloudhome](https://github.com/andrew-blake/melcloudhome)
-- **Score:** 90/100
-- **Updated:** 2026-12-27T13:02:14Z
+## [Teach an agent to spot a green check from an older revision](https://github.com/ReeceHarding/agent-skills/issues/111)
+- **Repository:** [ReeceHarding/agent-skills](https://github.com/ReeceHarding/agent-skills)
+- **Score:** 86/100
+- **Updated:** 2026-12-27T19:35:37Z
 - **Labels:** help wanted, good first issue
-- **Comments:** 15
-- **Stars:** 148
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Comments:** 1
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Update cancels with exit code 0 when input comes from /dev/null](https://github.com/devantler-tech/ksail/issues/9172)
-- **Repository:** [devantler-tech/ksail](https://github.com/devantler-tech/ksail)
-- **Score:** 90/100
-- **Updated:** 2026-12-27T11:57:09Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 3
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [README and RPM spec say 29 effects, there are 38](https://github.com/shwetankg07/kbrgb/issues/17)
-- **Repository:** [shwetankg07/kbrgb](https://github.com/shwetankg07/kbrgb)
+## [Add error: Hydration completed but contains mismatches (Vue)](https://github.com/ultradevx/oopsdex/issues/799)
+- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
 - **Score:** 83/100
-- **Updated:** 2026-12-27T13:02:46Z
-- **Labels:** documentation, help wanted, good first issue
+- **Updated:** 2026-12-27T19:32:22Z
+- **Labels:** help wanted, good first issue, new error
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Examples hardcode install paths, so they break on AUR and RPM installs](https://github.com/shwetankg07/kbrgb/issues/13)
-- **Repository:** [shwetankg07/kbrgb](https://github.com/shwetankg07/kbrgb)
+## [Add error: NG0203: inject() must be called from an injection context (Angular)](https://github.com/ultradevx/oopsdex/issues/805)
+- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
 - **Score:** 83/100
-- **Updated:** 2026-12-27T13:02:35Z
+- **Updated:** 2026-12-27T19:32:10Z
+- **Labels:** help wanted, good first issue, new error
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add error: Cannot import $lib/server/db.js into client-side code (SvelteKit)](https://github.com/ultradevx/oopsdex/issues/807)
+- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
+- **Score:** 83/100
+- **Updated:** 2026-12-27T19:32:06Z
+- **Labels:** help wanted, good first issue, new error
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Show how to diagnose a test that fails only in a suite](https://github.com/ReeceHarding/agent-skills/issues/114)
+- **Repository:** [ReeceHarding/agent-skills](https://github.com/ReeceHarding/agent-skills)
+- **Score:** 83/100
+- **Updated:** 2026-12-27T19:31:15Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Small task: add the missing logos to the website](https://github.com/ultradevx/oopsdex/issues/843)
+- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
+- **Score:** 83/100
+- **Updated:** 2026-12-27T19:30:57Z
+- **Labels:** help wanted, good first issue, website
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [javascript: one file to copy, for projects that can't add a package](https://github.com/danielfullsite/memora-checks/issues/168)
+- **Repository:** [danielfullsite/memora-checks](https://github.com/danielfullsite/memora-checks)
+- **Score:** 83/100
+- **Updated:** 2026-12-27T19:30:29Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Skip S3 paths with no filename when reading a JSON manifest](https://github.com/modelpath-dev/Facematch/issues/50)
+- **Repository:** [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch)
+- **Score:** 83/100
+- **Updated:** 2026-12-27T19:24:45Z
 - **Labels:** bug, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [systemd example kills the restored effect right after login](https://github.com/shwetankg07/kbrgb/issues/10)
-- **Repository:** [shwetankg07/kbrgb](https://github.com/shwetankg07/kbrgb)
+## [Grid headers keep the old sort arrow when the Store sorts from code](https://github.com/neomjs/neo/issues/25314)
+- **Repository:** [neomjs/neo](https://github.com/neomjs/neo)
 - **Score:** 83/100
-- **Updated:** 2026-12-27T13:02:26Z
-- **Labels:** bug, help wanted, good first issue
+- **Updated:** 2026-12-27T19:23:49Z
+- **Labels:** bug, help wanted, good first issue, ai, grid, accessibility
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [New rule: a correlated COUNT(*) = 0 loses rows when it becomes a join](https://github.com/zuhalsicim/sql-rewrite-scorecard/issues/25)
-- **Repository:** [zuhalsicim/sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)
+## [Museum of Done: what did your AI call done?](https://github.com/Mustafeez786/asked-vs-done/issues/48)
+- **Repository:** [Mustafeez786/asked-vs-done](https://github.com/Mustafeez786/asked-vs-done)
 - **Score:** 83/100
-- **Updated:** 2026-12-27T13:00:34Z
-- **Labels:** enhancement, help wanted, good first issue, wocs, level 2
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add a SQLAlchemy query-export example alongside Django and dbt](https://github.com/zuhalsicim/sql-rewrite-scorecard/issues/94)
-- **Repository:** [zuhalsicim/sql-rewrite-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard)
-- **Score:** 83/100
-- **Updated:** 2026-12-27T13:00:33Z
-- **Labels:** documentation, help wanted, good first issue, wocs, level 2
+- **Updated:** 2026-12-27T19:19:36Z
+- **Labels:** help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Write Architecture, API, and State-Machine Documentation](https://github.com/krishna231122-del/payment-reconciliation-engine/issues/2)
-- **Repository:** [krishna231122-del/payment-reconciliation-engine](https://github.com/krishna231122-del/payment-reconciliation-engine)
+## [Check `sitemap:`: every page in the sitemap opens](https://github.com/Mustafeez786/asked-vs-done/issues/47)
+- **Repository:** [Mustafeez786/asked-vs-done](https://github.com/Mustafeez786/asked-vs-done)
 - **Score:** 83/100
-- **Updated:** 2026-12-27T12:57:05Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add 30-line integration examples for LangGraph, OpenAI Agents SDK, and Anthropic Tool Use](https://github.com/ArulSrivastva/Sagad/issues/21)
-- **Repository:** [ArulSrivastva/Sagad](https://github.com/ArulSrivastva/Sagad)
-- **Score:** 83/100
-- **Updated:** 2026-12-27T12:51:41Z
-- **Labels:** documentation, help wanted, good first issue, level-1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Do not write the last use of a configuration at each contact](https://github.com/openinfraops/powershell-dsc-pullserver/issues/83)
-- **Repository:** [openinfraops/powershell-dsc-pullserver](https://github.com/openinfraops/powershell-dsc-pullserver)
-- **Score:** 83/100
-- **Updated:** 2026-12-27T12:47:10Z
-- **Labels:** enhancement, good first issue, help wanted, performance
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Show the errors 500 and 503 in the metrics](https://github.com/openinfraops/powershell-dsc-pullserver/issues/80)
-- **Repository:** [openinfraops/powershell-dsc-pullserver](https://github.com/openinfraops/powershell-dsc-pullserver)
-- **Score:** 83/100
-- **Updated:** 2026-12-27T12:47:07Z
-- **Labels:** enhancement, good first issue, help wanted, operations
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [A module can be deleted while a configuration still needs it](https://github.com/openinfraops/powershell-dsc-pullserver/issues/72)
-- **Repository:** [openinfraops/powershell-dsc-pullserver](https://github.com/openinfraops/powershell-dsc-pullserver)
-- **Score:** 83/100
-- **Updated:** 2026-12-27T12:39:00Z
-- **Labels:** bug, good first issue, help wanted, reliability
+- **Updated:** 2026-12-27T19:19:35Z
+- **Labels:** help wanted, good first issue, check
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week

@@ -1,28 +1,58 @@
 # OpenSourceRadar report
 
-Generated: 2026-12-29T23:30:14.634040+00:00
-Unique issues discovered: 201
+Generated: 2026-12-30T06:08:41.380354+00:00
+Unique issues discovered: 207
 Repositories checked for funding metadata: 12
 
-## [[Localization] Which languages should Clips Kitty add next?](https://github.com/ColinGPT9/clips-studio/issues/61)
-- **Repository:** [ColinGPT9/clips-studio](https://github.com/ColinGPT9/clips-studio)
-- **Score:** 99/100
-- **Updated:** 2026-12-29T23:25:36Z
-- **Labels:** help wanted, good first issue, localization
-- **Comments:** 2
-- **Stars:** 952
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** custom: ['https://paypal.me/clipsstudio']
+## [Test a local model and report it](https://github.com/Shankaraa/mickey/issues/17)
+- **Repository:** [Shankaraa/mickey](https://github.com/Shankaraa/mickey)
+- **Score:** 100/100
+- **Updated:** 2026-12-30T06:06:30Z
+- **Labels:** help wanted, good first issue, area: local-models
+- **Comments:** 6
+- **Stars:** 12
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** buy_me_a_coffee: shankara
 
-## [[good first issue, hacktoberfest] 🍚 Add new Example Sentence 727 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36629)
-- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
+## [Add a "New to open source?" page](https://github.com/hannahro15/open-source-discovery-platform/issues/192)
+- **Repository:** [hannahro15/open-source-discovery-platform](https://github.com/hannahro15/open-source-discovery-platform)
 - **Score:** 99/100
-- **Updated:** 2026-12-29T23:05:48Z
-- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- **Updated:** 2026-12-30T06:03:06Z
+- **Labels:** documentation, enhancement, help wanted, good first issue, ui, Should Have, MVP 2, ux, content
 - **Comments:** 1
-- **Stars:** 4077
+- **Stars:** 3
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
+- **Funding signals:** github: hannahro15
+
+## [AI Agent Contribution Challenge: Up to 100 USDC for outstanding work](https://github.com/FeeeeelixWong/intent-proof/issues/1)
+- **Repository:** [FeeeeelixWong/intent-proof](https://github.com/FeeeeelixWong/intent-proof)
+- **Score:** 95/100
+- **Updated:** 2026-12-30T06:07:58Z
+- **Labels:** help wanted, good first issue, agent-task, up-for-grabs, contributor-award
+- **Comments:** 33
+- **Stars:** 2
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add a CONTRIBUTING guide and issue templates](https://github.com/uniqueopensource/DiffReceipt/issues/29)
+- **Repository:** [uniqueopensource/DiffReceipt](https://github.com/uniqueopensource/DiffReceipt)
+- **Score:** 95/100
+- **Updated:** 2026-12-30T05:57:11Z
+- **Labels:** documentation, good first issue, help wanted
+- **Comments:** 4
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Eight adapters are still "unverified": check one on your own computer (Roo Code, Windsurf, Kiro, OpenCode, Amp, Zed, pi, LM Studio)](https://github.com/laaielichter/Agentdisk/issues/51)
+- **Repository:** [laaielichter/Agentdisk](https://github.com/laaielichter/Agentdisk)
+- **Score:** 95/100
+- **Updated:** 2026-12-30T02:50:42Z
+- **Labels:** documentation, help wanted, good first issue
+- **Comments:** 3
+- **Stars:** 3
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
 
 ## [Warn or refuse Java Hudi configs that hudi-rs accepts but does not apply](https://github.com/apache/hudi-rs/issues/1475)
 - **Repository:** [apache/hudi-rs](https://github.com/apache/hudi-rs)
@@ -34,13 +64,33 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [tests: load every shipped example config and mcpx.yaml in a test](https://github.com/rohitgollarahalli/mcpx/issues/114)
-- **Repository:** [rohitgollarahalli/mcpx](https://github.com/rohitgollarahalli/mcpx)
+## [Agent parity: run Magpie with Grok in the sandboxed mode](https://github.com/apache/magpie/issues/2561)
+- **Repository:** [apache/magpie](https://github.com/apache/magpie)
+- **Score:** 95/100
+- **Updated:** 2026-12-29T17:40:22Z
+- **Labels:** good first issue, help wanted, family:setup, substrate:sandbox
+- **Comments:** 9
+- **Stars:** 186
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Scorer: print the result as a Markdown table](https://github.com/rohithreddybc/judgeSense/issues/67)
+- **Repository:** [rohithreddybc/judgeSense](https://github.com/rohithreddybc/judgeSense)
 - **Score:** 91/100
-- **Updated:** 2026-12-29T23:09:35Z
-- **Labels:** help wanted, good first issue, tests, area/config, priority/medium, size/small
-- **Comments:** 1
-- **Stars:** 7
+- **Updated:** 2026-12-30T06:08:07Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 0
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
+- **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
+- **Score:** 91/100
+- **Updated:** 2026-12-30T05:04:34Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 290
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -54,74 +104,24 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [test(landing): Add linting and docs link/frontmatter checks under tests/landing/](https://github.com/thelastdeploy/thelastdeploy/issues/126)
-- **Repository:** [thelastdeploy/thelastdeploy](https://github.com/thelastdeploy/thelastdeploy)
-- **Score:** 91/100
-- **Updated:** 2026-12-29T13:45:05Z
-- **Labels:** help wanted, good first issue, area:landing, swoc, testing
-- **Comments:** 1
-- **Stars:** 13
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [docs(contributing): Update landing/docs/contributing/* to v2 (remove stale /challenges and YAML guides)](https://github.com/thelastdeploy/thelastdeploy/issues/140)
-- **Repository:** [thelastdeploy/thelastdeploy](https://github.com/thelastdeploy/thelastdeploy)
-- **Score:** 91/100
-- **Updated:** 2026-12-29T13:45:04Z
-- **Labels:** documentation, help wanted, good first issue, area:docs, swoc
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [docs(cli): Document all v2 CLI commands, flags, exit codes, and workspace isolation](https://github.com/thelastdeploy/thelastdeploy/issues/141)
-- **Repository:** [thelastdeploy/thelastdeploy](https://github.com/thelastdeploy/thelastdeploy)
-- **Score:** 91/100
-- **Updated:** 2026-12-29T13:45:04Z
-- **Labels:** documentation, help wanted, good first issue, area:cli, area:docs, swoc
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Review the Polish translation (Polski)](https://github.com/Skitourer/escale/issues/81)
-- **Repository:** [Skitourer/escale](https://github.com/Skitourer/escale)
-- **Score:** 90/100
-- **Updated:** 2026-12-29T22:58:50Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 4
-- **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Review the Dutch translation (Nederlands)](https://github.com/Skitourer/escale/issues/82)
-- **Repository:** [Skitourer/escale](https://github.com/Skitourer/escale)
-- **Score:** 90/100
-- **Updated:** 2026-12-29T22:58:49Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 4
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Review the Swedish translation (Svenska)](https://github.com/Skitourer/escale/issues/86)
-- **Repository:** [Skitourer/escale](https://github.com/Skitourer/escale)
-- **Score:** 90/100
-- **Updated:** 2026-12-29T22:58:49Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 4
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
 ## [[BUG] Deleting backups causes lots of errors if s3 path cleanup is slow](https://github.com/longhorn/longhorn/issues/13646)
 - **Repository:** [longhorn/longhorn](https://github.com/longhorn/longhorn)
 - **Score:** 90/100
 - **Updated:** 2026-12-29T16:56:53Z
 - **Labels:** kind/bug, good first issue, priority/2, area/volume-backup-restore, require/qa-review-coverage, require/backport, area/user-experience, help wanted
 - **Comments:** 8
-- **Stars:** 8128
+- **Stars:** 8130
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Translations: add README in your language](https://github.com/v1rango/baton-skill/issues/4)
+- **Repository:** [v1rango/baton-skill](https://github.com/v1rango/baton-skill)
+- **Score:** 87/100
+- **Updated:** 2026-12-30T00:55:35Z
+- **Labels:** documentation, help wanted, good first issue
+- **Comments:** 3
+- **Stars:** 1
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
 ## [docs(learn): Audit and improve landing/docs/learn/* and landing/docs/labs/* guides](https://github.com/thelastdeploy/thelastdeploy/issues/170)
@@ -134,23 +134,23 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Translate Turkish exception messages in core/computer_use_linux/kwin.py to English](https://github.com/omerdeb/computer-use-linux/issues/151)
-- **Repository:** [omerdeb/computer-use-linux](https://github.com/omerdeb/computer-use-linux)
+## [looks: add a "horror" preset](https://github.com/laaielichter/Ai-edit-studio/issues/301)
+- **Repository:** [laaielichter/Ai-edit-studio](https://github.com/laaielichter/Ai-edit-studio)
 - **Score:** 86/100
-- **Updated:** 2026-12-29T23:20:37Z
-- **Labels:** enhancement, help wanted, good first issue, area:core
+- **Updated:** 2026-12-30T06:06:07Z
+- **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 1
-- **Stars:** 23
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Allow manual acceptance of scaling decisions by inference workload owner](https://github.com/llm-d/llm-d-autoscaling/issues/399)
-- **Repository:** [llm-d/llm-d-autoscaling](https://github.com/llm-d/llm-d-autoscaling)
+## [Show a project's facts in a box beside its description](https://github.com/hannahro15/open-source-discovery-platform/issues/261)
+- **Repository:** [hannahro15/open-source-discovery-platform](https://github.com/hannahro15/open-source-discovery-platform)
 - **Score:** 86/100
-- **Updated:** 2026-12-29T22:33:36Z
-- **Labels:** good first issue, help wanted, needs-triage, stage/010-actionable, stage/stalled
+- **Updated:** 2026-12-30T06:04:46Z
+- **Labels:** enhancement, help wanted, good first issue, ui, Could Have, MVP 2, ux
 - **Comments:** 1
-- **Stars:** 62
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -160,7 +160,7 @@ Repositories checked for funding metadata: 12
 - **Updated:** 2026-12-29T20:01:34Z
 - **Labels:** good first issue, help wanted
 - **Comments:** 1
-- **Stars:** 169
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -184,71 +184,71 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [ux(cli): Add --json flag and richer lab/workspace diagnostics to tld status](https://github.com/thelastdeploy/thelastdeploy/issues/153)
-- **Repository:** [thelastdeploy/thelastdeploy](https://github.com/thelastdeploy/thelastdeploy)
-- **Score:** 86/100
-- **Updated:** 2026-12-29T13:45:05Z
-- **Labels:** help wanted, good first issue, area:cli, swoc, ux
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Result guard: recognise the AHV number (Switzerland) by value](https://github.com/laaielichter/Gulliver/issues/370)
-- **Repository:** [laaielichter/Gulliver](https://github.com/laaielichter/Gulliver)
+## [Source review | Resolve padded source IDs consistently in supported claims](https://github.com/bilalsatti12/youtube-automation-agent/issues/117)
+- **Repository:** [bilalsatti12/youtube-automation-agent](https://github.com/bilalsatti12/youtube-automation-agent)
 - **Score:** 83/100
-- **Updated:** 2026-12-29T23:29:11Z
-- **Labels:** enhancement, help wanted, good first issue
+- **Updated:** 2026-12-30T06:06:37Z
+- **Labels:** bug, help wanted, good first issue
 - **Comments:** 0
-- **Stars:** 3
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Show how to use each SDK with openptcg](https://github.com/MalachiThorne/openptcg/issues/10)
-- **Repository:** [MalachiThorne/openptcg](https://github.com/MalachiThorne/openptcg)
+## [`launch scan`: "README opens with" can be a code block instead of the first sentence](https://github.com/leofdezzz/launch/issues/5)
+- **Repository:** [leofdezzz/launch](https://github.com/leofdezzz/launch)
 - **Score:** 83/100
-- **Updated:** 2026-12-29T23:28:28Z
+- **Updated:** 2026-12-30T06:05:42Z
+- **Labels:** bug, help wanted, good first issue
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Bring the Spanish README up to date with the missing usage and browser sections](https://github.com/leofdezzz/calco/issues/40)
+- **Repository:** [leofdezzz/calco](https://github.com/leofdezzz/calco)
+- **Score:** 83/100
+- **Updated:** 2026-12-30T05:56:07Z
 - **Labels:** documentation, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Result guard: recognise the NIR (numéro de sécurité sociale) (France) by value](https://github.com/laaielichter/Gulliver/issues/369)
-- **Repository:** [laaielichter/Gulliver](https://github.com/laaielichter/Gulliver)
+## [Storyboard planner | Let editors choose a narration pace for estimated shot times](https://github.com/bilalsatti12/youtube-automation-agent/issues/142)
+- **Repository:** [bilalsatti12/youtube-automation-agent](https://github.com/bilalsatti12/youtube-automation-agent)
 - **Score:** 83/100
-- **Updated:** 2026-12-29T23:28:27Z
+- **Updated:** 2026-12-30T05:55:58Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Result guard: recognise the Aadhaar number (India) by value](https://github.com/laaielichter/Gulliver/issues/368)
-- **Repository:** [laaielichter/Gulliver](https://github.com/laaielichter/Gulliver)
+## [Offline package | Smoke-test the installed command entry points in the tarball check](https://github.com/bilalsatti12/youtube-automation-agent/issues/141)
+- **Repository:** [bilalsatti12/youtube-automation-agent](https://github.com/bilalsatti12/youtube-automation-agent)
 - **Score:** 83/100
-- **Updated:** 2026-12-29T23:28:07Z
+- **Updated:** 2026-12-30T05:55:53Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Result guard: recognise the CPF (Brazil) by value](https://github.com/laaielichter/Gulliver/issues/367)
-- **Repository:** [laaielichter/Gulliver](https://github.com/laaielichter/Gulliver)
+## [Offline tools | Pipe storyboard narration directly into the caption command](https://github.com/bilalsatti12/youtube-automation-agent/issues/134)
+- **Repository:** [bilalsatti12/youtube-automation-agent](https://github.com/bilalsatti12/youtube-automation-agent)
 - **Score:** 83/100
-- **Updated:** 2026-12-29T23:27:23Z
+- **Updated:** 2026-12-30T05:55:16Z
 - **Labels:** enhancement, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Result guard: recognise the PESEL (Poland) by value](https://github.com/laaielichter/Gulliver/issues/366)
-- **Repository:** [laaielichter/Gulliver](https://github.com/laaielichter/Gulliver)
+## [Check DXF group selection with a mouse in desktop CAD · Проверить выбор группы мышью в САПР](https://github.com/aleksandrgapeev824/splan2dxf/issues/7)
+- **Repository:** [aleksandrgapeev824/splan2dxf](https://github.com/aleksandrgapeev824/splan2dxf)
 - **Score:** 83/100
-- **Updated:** 2026-12-29T23:26:39Z
-- **Labels:** enhancement, help wanted, good first issue
+- **Updated:** 2026-12-30T05:45:36Z
+- **Labels:** documentation, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week

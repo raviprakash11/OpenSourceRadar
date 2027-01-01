@@ -1,56 +1,186 @@
 # OpenSourceRadar report
 
-Generated: 2027-01-01T17:19:13.519454+00:00
-Unique issues discovered: 219
+Generated: 2027-01-01T23:31:34.056414+00:00
+Unique issues discovered: 201
 Repositories checked for funding metadata: 12
 
-## [[Docs]: Update supported local models seems old/outdated](https://github.com/topoteretes/cognee/issues/7149)
-- **Repository:** [topoteretes/cognee](https://github.com/topoteretes/cognee)
+## [[good first issue, hacktoberfest] 🍜 Add new Community Note Line #24 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36859)
+- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
+- **Score:** 99/100
+- **Updated:** 2027-01-01T23:10:56Z
+- **Labels:** documentation, help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
+- **Comments:** 1
+- **Stars:** 4091
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
+
+## [Registry mounts that a user adds to kind.yaml can be dropped without a message](https://github.com/devantler-tech/ksail/issues/9313)
+- **Repository:** [devantler-tech/ksail](https://github.com/devantler-tech/ksail)
+- **Score:** 98/100
+- **Updated:** 2027-01-01T23:20:52Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 3
+- **Stars:** 170
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [devantler-tech, devantler]
+
+## [[GFQL][Lean] Can we count two-hop paths across a whole graph without enumerating them?](https://github.com/graphistry/pygraphistry/issues/3475)
+- **Repository:** [graphistry/pygraphistry](https://github.com/graphistry/pygraphistry)
 - **Score:** 95/100
-- **Updated:** 2027-01-01T17:12:29Z
-- **Labels:** documentation, good first issue, help wanted
-- **Comments:** 7
-- **Stars:** 34354
+- **Updated:** 2027-01-01T23:29:46Z
+- **Labels:** help wanted, ai-friendly, good first issue, lean
+- **Comments:** 3
+- **Stars:** 2597
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Hunt: follow one section of the guide word for word on your system](https://github.com/LeoBernazzoli/co-op/issues/878)
-- **Repository:** [LeoBernazzoli/co-op](https://github.com/LeoBernazzoli/co-op)
+## [Averages are added up in the predictive data](https://github.com/valtoryn/warehouse-robotics/issues/627)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
 - **Score:** 95/100
-- **Updated:** 2027-01-01T17:07:47Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 5
-- **Stars:** 1014
+- **Updated:** 2027-01-01T23:25:59Z
+- **Labels:** bug, good first issue, help wanted, python, area: fleet, in progress
+- **Comments:** 4
+- **Stars:** 11
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Match Arduino integer rounding when map uses a descending output range](https://github.com/vuppurohith10-lab/codnivo/issues/34)
-- **Repository:** [vuppurohith10-lab/codnivo](https://github.com/vuppurohith10-lab/codnivo)
+## [Which MCP updates would break your client? Open pilot for 20 developers and testers](https://github.com/Paraphern/rugsnare/issues/62)
+- **Repository:** [Paraphern/rugsnare](https://github.com/Paraphern/rugsnare)
+- **Score:** 95/100
+- **Updated:** 2027-01-01T23:07:50Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 6
+- **Stars:** 6
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[Feature][Connector] Add connectors for these datasources](https://github.com/apache/seatunnel/issues/10443)
+- **Repository:** [apache/seatunnel](https://github.com/apache/seatunnel)
+- **Score:** 95/100
+- **Updated:** 2027-01-01T19:41:49Z
+- **Labels:** help wanted, good first issue, feature
+- **Comments:** 76
+- **Stars:** 9939
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [[GFQL][Lean] Why does one histogram and a gather give the two-hop degree product?](https://github.com/graphistry/pygraphistry/issues/3474)
+- **Repository:** [graphistry/pygraphistry](https://github.com/graphistry/pygraphistry)
 - **Score:** 91/100
-- **Updated:** 2027-01-01T17:18:01Z
-- **Labels:** bug, help wanted, good first issue, priority: low
-- **Comments:** 1
-- **Stars:** 2
+- **Updated:** 2027-01-01T23:28:20Z
+- **Labels:** help wanted, ai-friendly, good first issue, lean
+- **Comments:** 2
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [cli: use no-install in generated local reproduction commands](https://github.com/waqas-rashid1/agent-tape/issues/37)
-- **Repository:** [waqas-rashid1/agent-tape](https://github.com/waqas-rashid1/agent-tape)
+## [[GFQL][Lean] When can a two-hop count skip both endpoint checks?](https://github.com/graphistry/pygraphistry/issues/3473)
+- **Repository:** [graphistry/pygraphistry](https://github.com/graphistry/pygraphistry)
 - **Score:** 91/100
-- **Updated:** 2027-01-01T17:03:21Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 3
+- **Updated:** 2027-01-01T23:27:58Z
+- **Labels:** help wanted, ai-friendly, good first issue, lean
+- **Comments:** 2
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [New kind: Quake PAK archive (.pak)](https://github.com/matrixlolz/whatsinside/issues/14)
-- **Repository:** [matrixlolz/whatsinside](https://github.com/matrixlolz/whatsinside)
+## [Run the vulnerability scan even when a license check fails](https://github.com/valtoryn/warehouse-robotics/issues/301)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
 - **Score:** 91/100
-- **Updated:** 2027-01-01T17:02:11Z
-- **Labels:** help wanted, good first issue, new kind
+- **Updated:** 2027-01-01T23:26:06Z
+- **Labels:** bug, good first issue, help wanted, python, area: tools, in progress
+- **Comments:** 2
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [benchmark_twin_platform.py ignores its arguments and has no tests](https://github.com/valtoryn/warehouse-robotics/issues/478)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
+- **Score:** 91/100
+- **Updated:** 2027-01-01T23:26:04Z
+- **Labels:** bug, good first issue, help wanted, python, area: tools, in progress
 - **Comments:** 1
-- **Stars:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Respect the reduced motion setting on the web pages](https://github.com/valtoryn/warehouse-robotics/issues/483)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
+- **Score:** 91/100
+- **Updated:** 2027-01-01T23:26:03Z
+- **Labels:** enhancement, good first issue, help wanted, area: web, in progress
+- **Comments:** 2
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [The deployment check does not read the values of the deployment files](https://github.com/valtoryn/warehouse-robotics/issues/524)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
+- **Score:** 91/100
+- **Updated:** 2027-01-01T23:26:02Z
+- **Labels:** bug, good first issue, help wanted, python, area: tools, in progress
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add unit tests for tools/run_fleet_sim.py](https://github.com/valtoryn/warehouse-robotics/issues/225)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
+- **Score:** 91/100
+- **Updated:** 2027-01-01T23:26:00Z
+- **Labels:** enhancement, good first issue, help wanted, python, roadmap, area: tools, in progress
+- **Comments:** 2
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Capacity plan ignores the working hours](https://github.com/valtoryn/warehouse-robotics/issues/628)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
+- **Score:** 91/100
+- **Updated:** 2027-01-01T23:25:58Z
+- **Labels:** bug, good first issue, help wanted, python, area: fleet, in progress
+- **Comments:** 2
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Number nodes and edges in one sequence in the state message](https://github.com/valtoryn/warehouse-robotics/issues/326)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
+- **Score:** 91/100
+- **Updated:** 2027-01-01T23:25:57Z
+- **Labels:** bug, good first issue, help wanted, python, area: vda5050, in progress
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
+- **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
+- **Score:** 91/100
+- **Updated:** 2027-01-01T22:20:33Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 290
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Add 20-case-insensitive-key-drift broken target to examples/verify-broken-targets](https://github.com/ArulSrivastva/Sagad/issues/115)
+- **Repository:** [ArulSrivastva/Sagad](https://github.com/ArulSrivastva/Sagad)
+- **Score:** 91/100
+- **Updated:** 2027-01-01T22:02:46Z
+- **Labels:** enhancement, help wanted, good first issue, wocs, level 1, Easy, SWoC27
+- **Comments:** 1
+- **Stars:** 11
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Amazon ECR login instructions show --region on for dual-stack registry hosts](https://github.com/SteelCrab/podbag/issues/533)
+- **Repository:** [SteelCrab/podbag](https://github.com/SteelCrab/podbag)
+- **Score:** 91/100
+- **Updated:** 2027-01-01T18:20:04Z
+- **Labels:** bug, help wanted, good first issue
+- **Comments:** 1
+- **Stars:** 28
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
@@ -74,26 +204,6 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Feature]:  Introduce a theme switcher](https://github.com/DevHomes/Chibi-World/issues/2)
-- **Repository:** [DevHomes/Chibi-World](https://github.com/DevHomes/Chibi-World)
-- **Score:** 90/100
-- **Updated:** 2027-01-01T17:15:41Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 3
-- **Stars:** 1
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Try Murmury with OpenAI, Gemini, Grok, Groq, Mistral or OpenRouter and report](https://github.com/GianlucaBave/murmury/issues/3)
-- **Repository:** [GianlucaBave/murmury](https://github.com/GianlucaBave/murmury)
-- **Score:** 90/100
-- **Updated:** 2027-01-01T17:10:56Z
-- **Labels:** help wanted, good first issue, level 1
-- **Comments:** 12
-- **Stars:** 48
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
 ## [[ci-maintainer] Print test sometimes hangs, blocking merges and releases](https://github.com/projectbluefin/ps-printer-app/issues/376)
 - **Repository:** [projectbluefin/ps-printer-app](https://github.com/projectbluefin/ps-printer-app)
 - **Score:** 90/100
@@ -104,152 +214,42 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [HP print filter can read past its memory when a later page uses another color format](https://github.com/projectbluefin/hplip-printer-app/issues/521)
-- **Repository:** [projectbluefin/hplip-printer-app](https://github.com/projectbluefin/hplip-printer-app)
-- **Score:** 90/100
-- **Updated:** 2027-01-01T16:25:37Z
-- **Labels:** good first issue, help wanted, triage/accepted, kind/bug, approved-direction, stage/010-actionable
-- **Comments:** 5
-- **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Explain a result without readable text](https://github.com/Tejo0507/anyface/issues/476)
-- **Repository:** [Tejo0507/anyface](https://github.com/Tejo0507/anyface)
+## [Benchmark tools accept zero and negative numbers](https://github.com/valtoryn/warehouse-robotics/issues/476)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
 - **Score:** 86/100
-- **Updated:** 2027-01-01T17:17:36Z
-- **Labels:** enhancement, help wanted, good first issue, interface: web, up-for-grabs, beginner friendly
+- **Updated:** 2027-01-01T23:26:05Z
+- **Labels:** bug, good first issue, help wanted, python, area: tools, in progress
 - **Comments:** 1
-- **Stars:** 36
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Good First Issue]: Add unit tests for navigation.js URL & CLI prefix resolution](https://github.com/QuantumTechCoder/AstraForxBrowser/issues/5)
-- **Repository:** [QuantumTechCoder/AstraForxBrowser](https://github.com/QuantumTechCoder/AstraForxBrowser)
+## [Text fields of the v2 API accept lists, numbers and any length](https://github.com/valtoryn/warehouse-robotics/issues/404)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
 - **Score:** 86/100
-- **Updated:** 2027-01-01T17:17:24Z
-- **Labels:** help wanted, good first issue
+- **Updated:** 2027-01-01T23:26:03Z
+- **Labels:** bug, good first issue, help wanted, python, area: api, in progress
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [What-if simulation ignores unknown lanes and robots](https://github.com/valtoryn/warehouse-robotics/issues/504)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
+- **Score:** 86/100
+- **Updated:** 2027-01-01T23:26:01Z
+- **Labels:** bug, good first issue, help wanted, python, area: fleet, in progress
+- **Comments:** 1
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [One stopped robot breaks the operations pages](https://github.com/valtoryn/warehouse-robotics/issues/616)
+- **Repository:** [valtoryn/warehouse-robotics](https://github.com/valtoryn/warehouse-robotics)
+- **Score:** 86/100
+- **Updated:** 2027-01-01T23:26:00Z
+- **Labels:** bug, good first issue, help wanted, python, area: api, in progress
 - **Comments:** 2
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [get_available_library_documents lacks HTTP coverage for pagination and literal wildcard searches](https://github.com/LearningCircuit/local-deep-research/issues/12482)
-- **Repository:** [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research)
-- **Score:** 86/100
-- **Updated:** 2027-01-01T17:13:09Z
-- **Labels:** help wanted, good first issue, priority: low, tests, severity:suggested, from-review-extraction
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Find the label that aria-labelledby points to](https://github.com/matrixlolz/whofits/issues/40)
-- **Repository:** [matrixlolz/whofits](https://github.com/matrixlolz/whofits)
-- **Score:** 86/100
-- **Updated:** 2027-01-01T17:01:23Z
-- **Labels:** accessibility, help wanted, good first issue, tool
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Check the README screenshots before the site moves to its own domain](https://github.com/hannahro15/open-source-discovery-platform/issues/379)
-- **Repository:** [hannahro15/open-source-discovery-platform](https://github.com/hannahro15/open-source-discovery-platform)
-- **Score:** 83/100
-- **Updated:** 2027-01-01T17:08:25Z
-- **Labels:** documentation, help wanted, good first issue, Should Have, MVP 1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Fill in the README's Features section, with a screenshot of each page](https://github.com/hannahro15/open-source-discovery-platform/issues/381)
-- **Repository:** [hannahro15/open-source-discovery-platform](https://github.com/hannahro15/open-source-discovery-platform)
-- **Score:** 83/100
-- **Updated:** 2027-01-01T17:08:23Z
-- **Labels:** documentation, help wanted, good first issue, Should Have, MVP 1
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add CircleCI and Bitbucket Pipelines templates under examples/ci/](https://github.com/ArulSrivastva/Sagad/issues/103)
-- **Repository:** [ArulSrivastva/Sagad](https://github.com/ArulSrivastva/Sagad)
-- **Score:** 83/100
-- **Updated:** 2027-01-01T16:20:18Z
-- **Labels:** documentation, help wanted, good first issue, wocs, level 1, Easy, SWoC27
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Try it on a real Raspberry Pi](https://github.com/corvio-music/corvio-pi/issues/1)
-- **Repository:** [corvio-music/corvio-pi](https://github.com/corvio-music/corvio-pi)
-- **Score:** 83/100
-- **Updated:** 2027-01-01T14:16:37Z
-- **Labels:** good first issue, help wanted, hardware
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[Starter · Environment] Intel macOS public DevOps synthetic smoke / Intel Mac 离线交付验收](https://github.com/hpoenixf/fundlix-devops/issues/57)
-- **Repository:** [hpoenixf/fundlix-devops](https://github.com/hpoenixf/fundlix-devops)
-- **Score:** 83/100
-- **Updated:** 2027-01-01T01:07:47Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Enable more revive linter rules](https://github.com/jaegertracing/jaeger/issues/5506)
-- **Repository:** [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger)
-- **Score:** 82/100
-- **Updated:** 2027-01-01T13:43:39Z
-- **Labels:** help wanted, good first issue, allow-multiple-prs
-- **Comments:** 46
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Collect reproducible contention results on macOS and Windows](https://github.com/SOFTCHELL/alvionta-core/issues/3)
-- **Repository:** [SOFTCHELL/alvionta-core](https://github.com/SOFTCHELL/alvionta-core)
-- **Score:** 78/100
-- **Updated:** 2027-01-01T17:18:34Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Limit or turn off the hat-syslog archives (syslog.db.<n>)](https://github.com/meeb/tubesync/issues/1740)
-- **Repository:** [meeb/tubesync](https://github.com/meeb/tubesync)
-- **Score:** 78/100
-- **Updated:** 2027-01-01T17:18:30Z
-- **Labels:** enhancement, help wanted, good first issue, wishlist
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Say how long a function may run](https://github.com/Tejo0507/anyface/issues/511)
-- **Repository:** [Tejo0507/anyface](https://github.com/Tejo0507/anyface)
-- **Score:** 78/100
-- **Updated:** 2027-01-01T17:17:07Z
-- **Labels:** enhancement, help wanted, good first issue, interface: web, up-for-grabs, beginner friendly
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Line up the filter boxes, and stop the project cards moving as the page loads](https://github.com/hannahro15/open-source-discovery-platform/issues/436)
-- **Repository:** [hannahro15/open-source-discovery-platform](https://github.com/hannahro15/open-source-discovery-platform)
-- **Score:** 78/100
-- **Updated:** 2027-01-01T17:08:21Z
-- **Labels:** bug, help wanted, good first issue, ui, Should Have, MVP 1, css
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata

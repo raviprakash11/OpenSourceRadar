@@ -1,224 +1,214 @@
 # OpenSourceRadar report
 
-Generated: 2027-01-02T05:58:24.678953+00:00
-Unique issues discovered: 212
+Generated: 2027-01-02T13:33:00.039677+00:00
+Unique issues discovered: 216
 Repositories checked for funding metadata: 12
 
-## [See your project's dependencies as a galaxy](https://github.com/neomjs/neo/issues/25179)
-- **Repository:** [neomjs/neo](https://github.com/neomjs/neo)
-- **Score:** 100/100
-- **Updated:** 2027-01-02T05:02:50Z
-- **Labels:** enhancement, help wanted, good first issue, ai, examples
-- **Comments:** 7
-- **Stars:** 3369
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: [tobiu]
-
-## [[good first issue, hacktoberfest] 🍢 Add new Dialect Entry 494 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36875)
-- **Repository:** [lingdojo/kana-dojo](https://github.com/lingdojo/kana-dojo)
+## [Tests: cover principal map forms (Service, Federated, CanonicalUser)](https://github.com/gravion-ux/iamosiac/issues/11)
+- **Repository:** [gravion-ux/iamosiac](https://github.com/gravion-ux/iamosiac)
 - **Score:** 99/100
-- **Updated:** 2027-01-02T05:55:52Z
-- **Labels:** help wanted, good first issue, hacktoberfest, community, low hanging fruit, up-for-grabs, first-timers-only, good-first-issue
-- **Comments:** 1
-- **Stars:** 4091
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
-- **Funding signals:** github: # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: kanadojo # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: kanadojo; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
-
-## [[Umbrella][Improve] Migrate Connector/Transform Validation to Declarative OptionRule — Claim & Tracking](https://github.com/apache/seatunnel/issues/11007)
-- **Repository:** [apache/seatunnel](https://github.com/apache/seatunnel)
-- **Score:** 95/100
-- **Updated:** 2027-01-02T05:07:10Z
+- **Updated:** 2027-01-02T08:15:51Z
 - **Labels:** help wanted, good first issue
-- **Comments:** 240
-- **Stars:** 9940
+- **Comments:** 1
+- **Stars:** 8
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [gravion-ux]
+
+## [HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛](https://github.com/XHToken/spark-ace-harness/issues/7)
+- **Repository:** [XHToken/spark-ace-harness](https://github.com/XHToken/spark-ace-harness)
+- **Score:** 95/100
+- **Updated:** 2027-01-02T13:23:36Z
+- **Labels:** good first issue, help wanted, area/community, bounty, effort/unknown, HER Hack-Astron, priority/p2, reward, risk/unknown, triage/core
+- **Comments:** 111
+- **Stars:** 245
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
 ## [[Feature][Connector] Add connectors for these datasources](https://github.com/apache/seatunnel/issues/10443)
 - **Repository:** [apache/seatunnel](https://github.com/apache/seatunnel)
 - **Score:** 95/100
-- **Updated:** 2027-01-02T00:04:09Z
+- **Updated:** 2027-01-02T08:53:32Z
 - **Labels:** help wanted, good first issue, feature
-- **Comments:** 77
-- **Stars:** not checked
+- **Comments:** 78
+- **Stars:** 9940
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Verify browser GFQL on mobile, Firefox and Safari](https://github.com/graphistry/pygraphistry/issues/3504)
-- **Repository:** [graphistry/pygraphistry](https://github.com/graphistry/pygraphistry)
-- **Score:** 91/100
-- **Updated:** 2027-01-02T05:54:16Z
-- **Labels:** enhancement, help wanted, p3, gfql, good first issue
-- **Comments:** 1
-- **Stars:** 2597
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Add examples/ sample MCP client configs and preflight CI walkthrough](https://github.com/anjalisrgi/mcp-doctor/issues/8)
-- **Repository:** [anjalisrgi/mcp-doctor](https://github.com/anjalisrgi/mcp-doctor)
-- **Score:** 91/100
-- **Updated:** 2027-01-02T05:52:03Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 1
-- **Stars:** 0
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Test two 7/16 scores that lead to different decisions](https://github.com/yoomi-labs/yoomi/issues/51)
-- **Repository:** [yoomi-labs/yoomi](https://github.com/yoomi-labs/yoomi)
-- **Score:** 91/100
-- **Updated:** 2027-01-02T05:51:44Z
+## [Reject a zero or negative --tap-timeout in `ksail workload mirror`](https://github.com/devantler-tech/ksail/issues/9773)
+- **Repository:** [devantler-tech/ksail](https://github.com/devantler-tech/ksail)
+- **Score:** 94/100
+- **Updated:** 2027-01-02T13:21:10Z
 - **Labels:** help wanted, good first issue
 - **Comments:** 1
-- **Stars:** 10
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
+- **Stars:** 170
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [devantler-tech, devantler]
 
-## [Contributor Guide: How to Add a New Language Parser & Resolver](https://github.com/roshankumar0036singh/gographctx/issues/179)
-- **Repository:** [roshankumar0036singh/gographctx](https://github.com/roshankumar0036singh/gographctx)
+## [A consent narrative that says consent is a condition of purchase passes the check that asks for the opposite](https://github.com/sentdm-examples/10dlc-onboarding/issues/6)
+- **Repository:** [sentdm-examples/10dlc-onboarding](https://github.com/sentdm-examples/10dlc-onboarding)
 - **Score:** 91/100
-- **Updated:** 2027-01-02T05:50:01Z
-- **Labels:** documentation, help wanted, good first issue, Easy, SWoC27
-- **Comments:** 2
-- **Stars:** 25
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [[HERO DEMO — ANIMATED] Real Multi-Step Production Agent Crash, Mid-Task Resume & Zero Duplicate Tool Calls](https://github.com/FaultPlane/FaultPlane/issues/489)
-- **Repository:** [FaultPlane/FaultPlane](https://github.com/FaultPlane/FaultPlane)
-- **Score:** 91/100
-- **Updated:** 2027-01-02T05:45:09Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 2
-- **Stars:** 6
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Make a 10-second launch video for a Lovablood app with Bloodyframes](https://github.com/adirbenyossef/lovablood/issues/140)
-- **Repository:** [adirbenyossef/lovablood](https://github.com/adirbenyossef/lovablood)
-- **Score:** 91/100
-- **Updated:** 2027-01-02T05:38:43Z
-- **Labels:** enhancement, help wanted, good first issue
+- **Updated:** 2027-01-02T13:27:10Z
+- **Labels:** bug, good first issue, help wanted, typescript
 - **Comments:** 1
-- **Stars:** 17
+- **Stars:** 9
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Test that co_applicant_2_name maps to CoApplicant2 in a JSON manifest](https://github.com/modelpath-dev/Facematch/issues/160)
-- **Repository:** [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch)
+## [Use AWS S3 with rullst-media's S3 adapter](https://github.com/Rullst/Rullst/issues/816)
+- **Repository:** [Rullst/Rullst](https://github.com/Rullst/Rullst)
 - **Score:** 91/100
-- **Updated:** 2027-01-02T05:31:25Z
-- **Labels:** enhancement, help wanted, good first issue
+- **Updated:** 2027-01-02T12:29:36Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** 23
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week, public funding metadata detected; verify details
+- **Funding signals:** github: [Rullst, venelouis] # Replace with up to 4 GitHub Sponsors-enabled usernames e.g., [user1, user2]; patreon: # Replace with a single Patreon username; open_collective: # Replace with a single Open Collective username; ko_fi: venelouis # Replace with a single Ko-fi username; tidelift: # Replace with a single Tidelift platform-name/package-name e.g., npm/babel; community_bridge: # Replace with a single Community Bridge project-name e.g., cloud-foundry; liberapay: venelouis # Replace with a single Liberapay username; issuehunt: # Replace with a single IssueHunt username; lfx_crowdfunding: # Replace with a single LFX Crowdfunding project-name e.g., cloud-foundry; polar: # Replace with a single Polar username; buy_me_a_coffee: # Replace with a single Buy Me a Coffee username; thanks_dev: # Replace with a single thanks.dev username; custom: [PIX = ajuda@creio.eu] # Replace with up to 4 custom sponsorship URLs e.g., ['link1', 'link2']
+
+## [Explain when Deposits shows the undeposited payments summary](https://github.com/ChurchCRM/docs.churchcrm.io/issues/864)
+- **Repository:** [ChurchCRM/docs.churchcrm.io](https://github.com/ChurchCRM/docs.churchcrm.io)
+- **Score:** 91/100
+- **Updated:** 2027-01-02T11:54:59Z
+- **Labels:** good first issue, help wanted, follow-up
 - **Comments:** 1
 - **Stars:** 2
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Dependency Dashboard](https://github.com/uPortal-Project/uPortal/issues/1874)
-- **Repository:** [uPortal-Project/uPortal](https://github.com/uPortal-Project/uPortal)
+## [Clarify that imported Giving History cannot be deposited](https://github.com/ChurchCRM/docs.churchcrm.io/issues/862)
+- **Repository:** [ChurchCRM/docs.churchcrm.io](https://github.com/ChurchCRM/docs.churchcrm.io)
 - **Score:** 91/100
-- **Updated:** 2027-01-01T22:20:33Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 2
-- **Stars:** 290
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Amazon ECR login instructions show --region on for dual-stack registry hosts](https://github.com/SteelCrab/podbag/issues/533)
-- **Repository:** [SteelCrab/podbag](https://github.com/SteelCrab/podbag)
-- **Score:** 91/100
-- **Updated:** 2027-01-01T18:20:04Z
-- **Labels:** bug, help wanted, good first issue
+- **Updated:** 2027-01-02T11:53:26Z
+- **Labels:** good first issue, help wanted, follow-up
 - **Comments:** 1
-- **Stars:** 28
+- **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[ci-maintainer] Print test sometimes hangs, blocking merges and releases](https://github.com/projectbluefin/ps-printer-app/issues/376)
-- **Repository:** [projectbluefin/ps-printer-app](https://github.com/projectbluefin/ps-printer-app)
+## [Watcher & CLI Polish: Git Branch-Switch Debouncing, Symlink Cycle Guards, and `--quiet` Mode](https://github.com/roshankumar0036singh/gographctx/issues/80)
+- **Repository:** [roshankumar0036singh/gographctx](https://github.com/roshankumar0036singh/gographctx)
 - **Score:** 90/100
-- **Updated:** 2027-01-02T04:53:28Z
-- **Labels:** good first issue, help wanted, triage/accepted, kind/bug, approved-direction, stage/010-actionable, ci, agent/ci-maintainer
-- **Comments:** 12
-- **Stars:** not checked
+- **Updated:** 2027-01-02T13:17:07Z
+- **Labels:** bug, help wanted, good first issue, Easy, cli, woc-2027, SWoC
+- **Comments:** 6
+- **Stars:** 30
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [[Orchestration] Integrate Real-Time Passive Outbound Health Diagnostics for Immediate Active-Standby Failover Redirection](https://github.com/FaultPlane/FaultPlane/issues/176)
-- **Repository:** [FaultPlane/FaultPlane](https://github.com/FaultPlane/FaultPlane)
+## [Doxygen @param with its text on the next line is copied verbatim](https://github.com/DiegoCraft26/blood-bindgen/issues/603)
+- **Repository:** [DiegoCraft26/blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen)
 - **Score:** 86/100
-- **Updated:** 2027-01-02T05:51:06Z
-- **Labels:** enhancement, help wanted, good first issue, core-backend
+- **Updated:** 2027-01-02T13:27:34Z
+- **Labels:** bug, help wanted, good first issue
+- **Comments:** 2
+- **Stars:** 3
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [MCP JSON-RPC 2.0 Protocol Conformance & Error Code Test Suite](https://github.com/roshankumar0036singh/gographctx/issues/153)
+- **Repository:** [roshankumar0036singh/gographctx](https://github.com/roshankumar0036singh/gographctx)
+- **Score:** 86/100
+- **Updated:** 2027-01-02T13:16:59Z
+- **Labels:** enhancement, help wanted, good first issue, Easy, mcp, SWoC27
+- **Comments:** 2
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Explain which properties are available in email and SMS opt-out settings](https://github.com/ChurchCRM/docs.churchcrm.io/issues/856)
+- **Repository:** [ChurchCRM/docs.churchcrm.io](https://github.com/ChurchCRM/docs.churchcrm.io)
+- **Score:** 86/100
+- **Updated:** 2027-01-02T11:55:47Z
+- **Labels:** good first issue, help wanted, follow-up
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Write unit tests for the rounds API route](https://github.com/The-OpenGrant/OpenGrant/issues/4)
-- **Repository:** [The-OpenGrant/OpenGrant](https://github.com/The-OpenGrant/OpenGrant)
-- **Score:** 86/100
-- **Updated:** 2027-01-02T05:46:57Z
-- **Labels:** help wanted, good first issue
-- **Comments:** 1
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Check four check-digit formulas against an official source (Japan, Thailand, Israel, Saudi Arabia)](https://github.com/automize-co-za/piistrip/issues/15)
-- **Repository:** [automize-co-za/piistrip](https://github.com/automize-co-za/piistrip)
+## [Check every instruction file against the registry](https://github.com/himanshu231204/mutex-ai/issues/11)
+- **Repository:** [himanshu231204/mutex-ai](https://github.com/himanshu231204/mutex-ai)
 - **Score:** 83/100
-- **Updated:** 2027-01-02T05:54:30Z
-- **Labels:** good first issue, help wanted
+- **Updated:** 2027-01-02T13:32:02Z
+- **Labels:** help wanted, good first issue, kind: verification
 - **Comments:** 0
-- **Stars:** not checked
+- **Stars:** 1
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Document the JSON report format](https://github.com/sssalty3412/dataflow-csv-check/issues/13)
-- **Repository:** [sssalty3412/dataflow-csv-check](https://github.com/sssalty3412/dataflow-csv-check)
+## [Explain how to recover from “Skipping document with malformed S3 URL.”](https://github.com/modelpath-dev/Facematch/issues/168)
+- **Repository:** [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch)
 - **Score:** 83/100
-- **Updated:** 2027-01-02T05:53:54Z
+- **Updated:** 2027-01-02T13:20:37Z
 - **Labels:** documentation, help wanted, good first issue
 - **Comments:** 0
+- **Stars:** 2
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [First pull request: teach Oopsie an answer: How often should I change my password?](https://github.com/ultradevx/oopsdex/issues/1969)
+- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
+- **Score:** 83/100
+- **Updated:** 2027-01-02T13:15:12Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** 7
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [First pull request: teach Oopsie an answer: Which browser extensions can I trust?](https://github.com/ultradevx/oopsdex/issues/1974)
+- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
+- **Score:** 83/100
+- **Updated:** 2027-01-02T13:15:08Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Add 23-default-boolean-flip broken target to examples/verify-broken-targets](https://github.com/ArulSrivastva/Sagad/issues/146)
-- **Repository:** [ArulSrivastva/Sagad](https://github.com/ArulSrivastva/Sagad)
+## [First pull request: teach Oopsie an answer: Is this job offer a scam?](https://github.com/ultradevx/oopsdex/issues/1975)
+- **Repository:** [ultradevx/oopsdex](https://github.com/ultradevx/oopsdex)
 - **Score:** 83/100
-- **Updated:** 2027-01-02T05:51:29Z
-- **Labels:** enhancement, help wanted, good first issue, wocs, level 1, Easy, SWoC27
+- **Updated:** 2027-01-02T13:15:06Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Send real e-mail through AWS SES](https://github.com/Rullst/Rullst/issues/813)
+- **Repository:** [Rullst/Rullst](https://github.com/Rullst/Rullst)
+- **Score:** 83/100
+- **Updated:** 2027-01-02T12:29:34Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Validate AWS Cognito sign-in with a real account](https://github.com/Rullst/Rullst/issues/807)
+- **Repository:** [Rullst/Rullst](https://github.com/Rullst/Rullst)
+- **Score:** 83/100
+- **Updated:** 2027-01-02T12:29:29Z
+- **Labels:** help wanted, good first issue
+- **Comments:** 0
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [Update the Deposit Editor button names throughout the finance guide](https://github.com/ChurchCRM/docs.churchcrm.io/issues/863)
+- **Repository:** [ChurchCRM/docs.churchcrm.io](https://github.com/ChurchCRM/docs.churchcrm.io)
+- **Score:** 83/100
+- **Updated:** 2027-01-02T11:54:09Z
+- **Labels:** good first issue, help wanted, follow-up
 - **Comments:** 1
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Clarify unreleased features in the README](https://github.com/sssalty3412/dataflow-csv-check/issues/11)
-- **Repository:** [sssalty3412/dataflow-csv-check](https://github.com/sssalty3412/dataflow-csv-check)
+## [[Docs] Add Cloud Burst, RBAC & TLS/mTLS deployment guide to docs.html](https://github.com/sRiSh-JaNa-tech/ComputeFabric/issues/43)
+- **Repository:** [sRiSh-JaNa-tech/ComputeFabric](https://github.com/sRiSh-JaNa-tech/ComputeFabric)
 - **Score:** 83/100
-- **Updated:** 2027-01-02T05:50:02Z
-- **Labels:** documentation, help wanted, good first issue
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [verify_install.py and README reference stale v1.0.0-rc.1 tag](https://github.com/aaryapatel9/StepPrint/issues/40)
-- **Repository:** [aaryapatel9/StepPrint](https://github.com/aaryapatel9/StepPrint)
-- **Score:** 83/100
-- **Updated:** 2027-01-02T05:47:31Z
-- **Labels:** bug, documentation, help wanted, good first issue, difficulty: beginner
-- **Comments:** 0
-- **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
-- **Funding signals:** No public funding signal found in checked metadata
-
-## [Opening an app returns invalid_response when adb fails, and hides the Android reason](https://github.com/codewarnab/emuly/issues/183)
-- **Repository:** [codewarnab/emuly](https://github.com/codewarnab/emuly)
-- **Score:** 83/100
-- **Updated:** 2027-01-02T05:46:33Z
-- **Labels:** bug, help wanted, good first issue, agent-api, runner, dashboard
+- **Updated:** 2027-01-02T11:04:21Z
+- **Labels:** documentation, help wanted, good first issue, swoc, level-1, frontend
 - **Comments:** 0
 - **Stars:** not checked
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
@@ -234,22 +224,32 @@ Repositories checked for funding metadata: 12
 - **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Add Slack webhook URL and Mailgun API key patterns to _SECRET_RULES](https://github.com/anjalisrgi/envguard/issues/12)
-- **Repository:** [anjalisrgi/envguard](https://github.com/anjalisrgi/envguard)
-- **Score:** 83/100
-- **Updated:** 2027-01-02T05:11:19Z
-- **Labels:** enhancement, help wanted, good first issue
-- **Comments:** 0
+## [Enable more revive linter rules](https://github.com/jaegertracing/jaeger/issues/5506)
+- **Repository:** [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger)
+- **Score:** 82/100
+- **Updated:** 2027-01-02T13:28:30Z
+- **Labels:** help wanted, good first issue, allow-multiple-prs
+- **Comments:** 48
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, has community discussion, has multiple comments, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
 
-## [Docs: add a GCP (GKE) rightsizing and cost worked example](https://github.com/Subhasis0007/sre-command-center/issues/34)
-- **Repository:** [Subhasis0007/sre-command-center](https://github.com/Subhasis0007/sre-command-center)
-- **Score:** 83/100
-- **Updated:** 2027-01-02T00:53:28Z
-- **Labels:** documentation, help wanted, good first issue
+## [GUI: add Japanese and Simplified Chinese translations](https://github.com/Higangssh/hyperbutler/issues/1)
+- **Repository:** [Higangssh/hyperbutler](https://github.com/Higangssh/hyperbutler)
+- **Score:** 80/100
+- **Updated:** 2027-01-02T13:30:42Z
+- **Labels:** enhancement, help wanted, good first issue
+- **Comments:** 4
+- **Stars:** not checked
+- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, has community discussion, has multiple comments, matches preferred technology keywords, updated in the last week, may already be assigned; verify before investing time
+- **Funding signals:** No public funding signal found in checked metadata
+
+## [XML <returnvalue> and <errorcode> tags in C doc comments are copied verbatim](https://github.com/DiegoCraft26/blood-bindgen/issues/820)
+- **Repository:** [DiegoCraft26/blood-bindgen](https://github.com/DiegoCraft26/blood-bindgen)
+- **Score:** 78/100
+- **Updated:** 2027-01-02T13:29:52Z
+- **Labels:** bug, help wanted, good first issue
 - **Comments:** 0
 - **Stars:** not checked
-- **Why it ranked:** labelled good first issue, maintainer requests help, may suit a docs/example contribution, matches preferred technology keywords, updated in the last week
+- **Why it ranked:** labelled good first issue, maintainer requests help, matches preferred technology keywords, updated in the last week
 - **Funding signals:** No public funding signal found in checked metadata
